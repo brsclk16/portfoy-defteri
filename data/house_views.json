@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-27",
+ "updatedAt": "2026-12-01",
  "note": "Büyük varlık yöneticilerinin yayımlanmış görünümlerinden derlendi. Duruş: 1 olumlu/ağırlık artır, 0 nötr, -1 olumsuz/ağırlık azalt. Her görüş kendi yayın tarihindedir; her görüşün geçerlilik tarihi (validUntil) yayının ufkuna göre konur; geçenler 'eski' sayılır ve uzlaşıya katılmaz. Kaynak bağlantıları birincil yayın ya da yayını aktaran haber/uygulayıcı sayfasıdır (tür alanında belirtilir). Bu kurumların kısa vadeli görünümleri sık yanılır; sitede her görüş, yayın tarihinden bu yana temanın gerçekte ne yaptığıyla karnelenir.",
  "themes": {
   "us_eq": {
@@ -138,34 +138,18 @@
    "id": "blackrock",
    "n": "BlackRock",
    "brand": "iShares",
-   "pub": "BlackRock Investment Institute Market Take",
-   "date": "2026-11-23",
+   "pub": "Weekly market commentary | BlackRock Investment Institute",
+   "date": "2026-11-30",
    "type": "otomatik: kaynak metninden özet",
-   "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications/weekly-commentary",
-   "views": {
-    "ust_mid": [
-     1,
-     "Cazip gelir sağlaması ve oran dalgalanmalarına karşı daha fazla koruma sunması nedeniyle kısa ve orta vadeli ABD devlet tahvilleri tercih edilmektedir."
-    ],
-    "short_bonds": [
-     1,
-     "Cazip gelir sağlaması ve oran dalgalanmalarına karşı daha fazla koruma sunması nedeniyle kısa ve orta vadeli ABD devlet tahvilleri tercih edilmektedir."
-    ]
-   },
-   "strengths": [
-    "ABD ekonomisi, güçlü istihdam ve ücret artışlarıyla desteklenerek direncini korumaktadır.",
-    "Orta Doğu enerji şokunun ABD enflasyonu üzerindeki etkisinin zirveye ulaştığı düşünülmektedir.",
-    "Düşen enerji fiyatları ve yavaşlayan yapay zeka sermaye harcaması büyümesi enflasyon baskılarını hafifletmeye yardımcı olabilmektedir."
-   ],
+   "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+   "views": {},
+   "strengths": [],
    "risks": [
-    "Güçlü ücret büyümesi çekirdek hizmetler enflasyonunun maliyetini yüksek tutmaya devam etmektedir.",
-    "Nasdaq, sağlam Nvidia kazançlarına ve Anthropic'in halka arzına rağmen yapay zeka duyarlılığını yükseltemeyerek ayı piyasası bölgesine %10 düşüş kaydetmiştir.",
-    "Piyasalar, Fed'in gelecek yıl boyunca yapabileceği öngörülen oran artışlarında aşırı fiyatlama yapmaktadır.",
-    "Çekirdek fiyat baskılarının kalıcılığı ve ekim ayı PCE verileri Fed'in sıkılaştırma hamlelerini masada tutabilmektedir."
+    "Yatırım yapmak riskler içerir."
    ],
-   "validUntil": "2027-02-23",
+   "validUntil": "2027-03-02",
    "horizon": "taktik görüş, bir sonraki yeniden dengelemeye kadar",
-   "context": "ABD ekonomik büyümesinin enflasyon soğurken dirençli kalması beklenmekte, ancak çekirdek fiyat baskılarının sürmesi nedeniyle görünüm net değildir.",
+   "context": "Metin, 2027 Küresel Görünümü'nün lansmanını duyuran pazarlama materyali niteliğinde olup, yapay zeka, küresel ekonomi, faiz oranları, çeşitlendirme ve jeopolitika gibi gelecek döneme dair sorulara odaklanmakta ve belirli bir varlık sınıfı için yatırım tavsiyesi veya duruşu içermemektedir.",
    "auto": true
   },
   {
@@ -301,48 +285,23 @@
    "id": "statestreet",
    "n": "State Street",
    "brand": "SPDR",
-   "pub": "Street Signals: Taking stock of 2026 (CEO Ron O'Hanley)",
-   "date": "2026-01-15",
-   "type": "CEO söyleşisi (dağılım raporu değil)",
-   "url": "https://www.statestreet.com/content/statestreet/us/en/insights/street-signals-taking-stock-of-2026",
-   "views": {
-    "us_eq": [
-     0,
-     "Temeller iyi ama 'hiçbir şey sonsuza kadar büyümez'"
-    ],
-    "em_eq": [
-     1,
-     "ABD'ye göre düşük değerleme, güçlü kurumlar"
-    ],
-    "ai_infra": [
-     1,
-     "AI ile birlikte elektrik ve şebeke yatırımı"
-    ],
-    "healthcare": [
-     1,
-     "Yaşlanan ekonomilerde sağlık teknolojisi"
-    ],
-    "gold": [
-     1,
-     "Çeşitlendirme için değerli metaller"
-    ],
-    "ust_mid": [
-     1,
-     "Tahvil ağırlığı 2008'den beri en düşük; gözden kaçıyor"
-    ]
-   },
+   "pub": "Global Market Outlook 2027",
+   "date": "2026-11-30",
+   "type": "otomatik: kaynak metninden özet",
+   "url": "https://www.ssga.com/us/en/intermediary/insights/global-market-outlook",
+   "views": {},
    "strengths": [
-    "Dayanıklı ABD ekonomisi",
-    "Yeniden küreselleşme: ticaret çökmüyor, yön değiştiriyor"
+    "Yüksek getiriler tahvillerin cazibesini artırıyor"
    ],
    "risks": [
-    "Gümrük belirsizliği",
-    "Artan bütçe açıkları",
-    "Fed bağımsızlığının aşınması",
-    "Değerlemeler"
+    "Borç ve enflasyon mali sınırları test ediyor",
+    "Piyasa konsantrasyonu riski",
+    "Piyasa dalgalanmaları ve faiz oranlarındaki artışlar borç menkul kıymetlerinin değerini düşürebilir"
    ],
-   "validUntil": "2026-12-31",
-   "horizon": "2026 değerlendirmesi"
+   "validUntil": "2027-06-01",
+   "horizon": "2026 değerlendirmesi",
+   "context": "Yayın, 2027 yılı küresel ekonomisi ve finans piyasaları için makroekonomi, jeopolitik, hisse senetleri, sabit getirili menkul kıymetler ve alternatifler konularındaki görünüm ve temaları incelemektedir.",
+   "auto": true
   },
   {
    "id": "pimco",
@@ -381,26 +340,24 @@
    "id": "amundi",
    "n": "Amundi",
    "brand": "Amundi (ETF'leri çoğunlukla Avrupa borsalarında, UCITS)",
-   "pub": "Amundi Research Center",
-   "date": "2026-11-09",
+   "pub": "Investment Research | Amundi Research Center",
+   "date": "2026-12-01",
    "type": "otomatik: kaynak metninden özet",
    "url": "https://research-center.amundi.com/",
-   "views": {
-    "us_eq": [
-     -1,
-     "ABD teknolojisinden ve büyük sermaye harcamaları incelemesinden uzaklaşma (rotasyon) görülmüştür."
-    ]
-   },
+   "views": {},
    "strengths": [
-    "Sabit gelir ve seçilmiş hisse senedi piyasalarında beklenen getirilerin iyileşmesi"
+    "Sabit getirili varlıklar ve seçilmiş hisse senedi piyasalarında beklenen getirilerin iyileşmesi.",
+    "Piyasa dalgalanmalarında sabırlı ve çeşitlendirilmiş yatırım yaklaşımı."
    ],
    "risks": [
-    "ABD teknoloji sektöründeki büyük sermaye harcamalarına yönelik incelemeler",
-    "ABD ara seçim sonuçlarının piyasalara olası etkileri"
+    "Düzensiz ekonomik dayanıklılık.",
+    "Katı (yapışkan) enflasyon.",
+    "Merkez bankası sıkılaştırması ve teknoloji odaklı satış dalgalanmaları.",
+    "Yapay zeka (AI) yatırım endişeleri."
    ],
-   "validUntil": "2027-11-09",
+   "validUntil": "2027-12-01",
    "horizon": "2026 yıllık görünümü",
-   "context": "Metin, sermaye piyasalarındaki son kaymaları, para politikası ve varlık sınıflarına ilişkin makro kanaatleri ele almaktadır.",
+   "context": "Metin, Amundi Research Center'ın 2026 Aralık dönemi küresel yatırım görünümünü ve ekonomik direnç, enflasyon, merkez bankası politikaları ile yapay zeka gündemini ele almaktadır.",
    "auto": true
   },
   {
@@ -943,34 +900,103 @@
    "id": "blackrock",
    "n": "BlackRock",
    "archivedAt": "2026-11-27"
+  },
+  {
+   "date": "2026-11-23",
+   "pub": "BlackRock Investment Institute Market Take",
+   "views": {
+    "ust_mid": [
+     1,
+     "Cazip gelir sağlaması ve oran dalgalanmalarına karşı daha fazla koruma sunması nedeniyle kısa ve orta vadeli ABD devlet tahvilleri tercih edilmektedir."
+    ],
+    "short_bonds": [
+     1,
+     "Cazip gelir sağlaması ve oran dalgalanmalarına karşı daha fazla koruma sunması nedeniyle kısa ve orta vadeli ABD devlet tahvilleri tercih edilmektedir."
+    ]
+   },
+   "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications/weekly-commentary",
+   "type": "otomatik: kaynak metninden özet",
+   "id": "blackrock",
+   "n": "BlackRock",
+   "archivedAt": "2026-12-01"
+  },
+  {
+   "date": "2026-01-15",
+   "pub": "Street Signals: Taking stock of 2026 (CEO Ron O'Hanley)",
+   "views": {
+    "us_eq": [
+     0,
+     "Temeller iyi ama 'hiçbir şey sonsuza kadar büyümez'"
+    ],
+    "em_eq": [
+     1,
+     "ABD'ye göre düşük değerleme, güçlü kurumlar"
+    ],
+    "ai_infra": [
+     1,
+     "AI ile birlikte elektrik ve şebeke yatırımı"
+    ],
+    "healthcare": [
+     1,
+     "Yaşlanan ekonomilerde sağlık teknolojisi"
+    ],
+    "gold": [
+     1,
+     "Çeşitlendirme için değerli metaller"
+    ],
+    "ust_mid": [
+     1,
+     "Tahvil ağırlığı 2008'den beri en düşük; gözden kaçıyor"
+    ]
+   },
+   "url": "https://www.statestreet.com/content/statestreet/us/en/insights/street-signals-taking-stock-of-2026",
+   "type": "CEO söyleşisi (dağılım raporu değil)",
+   "id": "statestreet",
+   "n": "State Street",
+   "archivedAt": "2026-12-01"
+  },
+  {
+   "date": "2026-11-09",
+   "pub": "Amundi Research Center",
+   "views": {
+    "us_eq": [
+     -1,
+     "ABD teknolojisinden ve büyük sermaye harcamaları incelemesinden uzaklaşma (rotasyon) görülmüştür."
+    ]
+   },
+   "url": "https://research-center.amundi.com/",
+   "type": "otomatik: kaynak metninden özet",
+   "id": "amundi",
+   "n": "Amundi",
+   "archivedAt": "2026-12-01"
   }
  ],
  "autoRun": {
-  "at": "2026-11-27T12:57:37Z",
+  "at": "2026-12-01T21:45:07Z",
   "log": {
-   "blackrock": "güncellendi → 2026-11-23 (2 görüş)",
+   "fidelity": "değişmedi: https://institutional.fidelity.com/advisors/insights/topics/market-commentary: tarih okunamadı | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
+   "bny": "değişmedi: https://www.bny.com/assets/investments/imemea/pdfs/emea_fp_checkpoints_dec26.pdf: HTTPError HTTP Error 404: Not Found | https://www.bny.com/assets/investments/imemea/pdfs/emea_fp_checkpoints_nov26.pdf: HTTPError HTTP Error 404: Not Found | https://www.bny.com/assets/investments/imemea/pdfs/emea_fp_checkpoints_oct26.pdf: HTTPError HTTP Error 404: Not Found | https://www.bny.com/assets/investments/imemea/pdfs/emea_fp_checkpoints_sep26.pdf: HTTPError HTTP Error 404: Not Found | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
+   "blackrock": "güncellendi → 2026-11-30 (0 görüş)",
    "vanguard": "değişmedi: https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html: yeni değil (2026-10-21 ≤ 2026-10-21) | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
    "jpmorgan": "değişmedi: https://am.jpmorgan.com/us/en/asset-management/adv/insights/portfolio-insights/ltcma/: yeni değil (2026-09-01 ≤ 2026-10-01) | https://am.jpmorgan.com/jp/en/asset-management/institutional/insights/portfolio-insights/ltcma/executive-summary/: yeni değil (2026-10-01 ≤ 2026-10-01) | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
    "goldman": "değişmedi: https://am.gs.com/en-us/advisors/insights/article/investment-outlook: HTTPError HTTP Error 404: Not Found | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
-   "statestreet": "değişmedi: https://www.ssga.com/us/en/intermediary/insights/global-market-outlook: tarih geçersiz/eski: 2025-11-30 | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
+   "statestreet": "güncellendi → 2026-11-30 (0 görüş)",
    "pimco": "değişmedi: https://www.pimco.com/us/en/insights/cyclical-outlook: HTTPError HTTP Error 404: Not Found | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
-   "amundi": "değişmedi: https://research-center.amundi.com/: tarih geçersiz/eski: 2027-01-01 | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
-   "capitalgroup": "değişmedi: https://www.capitalgroup.com/individual/insights/categories/outlook.html: yeni değil (2026-06-24 ≤ 2026-06-24) | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
-   "fidelity": "süre doldu, bir sonraki çalışmaya kaldı",
-   "bny": "süre doldu, bir sonraki çalışmaya kaldı"
+   "amundi": "güncellendi → 2026-12-01 (0 görüş)",
+   "capitalgroup": "süre doldu, bir sonraki çalışmaya kaldı"
   },
   "checked": {
-   "blackrock": "2026-11-27T12:47:48Z",
-   "vanguard": "2026-11-27T12:49:03Z",
-   "jpmorgan": "2026-11-27T12:52:49Z",
-   "goldman": "2026-11-27T12:53:25Z",
-   "statestreet": "2026-11-27T12:54:37Z",
-   "pimco": "2026-11-27T12:55:13Z",
-   "amundi": "2026-11-27T12:56:25Z",
+   "blackrock": "2026-12-01T21:38:05Z",
+   "vanguard": "2026-12-01T21:40:09Z",
+   "jpmorgan": "2026-12-01T21:42:46Z",
+   "goldman": "2026-12-01T21:43:22Z",
+   "statestreet": "2026-12-01T21:43:54Z",
+   "pimco": "2026-12-01T21:44:34Z",
+   "amundi": "2026-12-01T21:45:07Z",
    "capitalgroup": "2026-11-27T12:57:37Z",
-   "fidelity": "2026-11-24T14:08:15Z",
-   "bny": "2026-11-24T14:08:53Z"
+   "fidelity": "2026-12-01T21:35:05Z",
+   "bny": "2026-12-01T21:35:43Z"
   },
-  "sec": 664
+  "sec": 667
  }
 }
