@@ -1,29 +1,38 @@
 {
- "publishedAt": "2026-11-30T06:05:00Z",
- "asOf": "2026-11-27",
- "title": "Cuma tam yeşil kapandı; yeni haftada ISM ve Credo bilançosu öne çıkıyor",
+ "publishedAt": "2026-12-01T06:05:00Z",
+ "asOf": "2026-11-30",
+ "title": "Çipler toparlanmayı sürdürdü; gözler bugün ISM imalat ve Credo bilançosunda",
  "sections": [
-  {"h": "Dün", "items": [
-   "Son işlem günü (27 Kasım Cuma) portföyün tamamı artıda kapandı: CRDO %8,22, DELL %6,7, SLV %6,2 ile en güçlü hareketler.",
-   "Çip tarafında SOXX %4,76, AMD %4,56, SMH %4,17 yükseldi; COPX %4,57 ile bakırdaki sert toparlanmaya eşlik etti.",
-   "En zayıf kalanlar AGNG %0,31 ve XBI %1,21; S&P 500 aynı gün %1,60 yükseldi, yani portföyün büyük kısmı endeksin üzerinde.",
-   "Hafta sonu Actions haber akışı güncellenmedi; veriler Cuma kapanışına ait."
-  ]},
-  {"h": "Bugün", "items": [
-   "Yarın (1 Aralık) 18:00 TRT: ABD ISM imalat PMI (Kasım; beklenti 55,2, önceki 55,5) — döngüsel talep sinyali olarak COPX, SMH ve SOXX için önemli.",
-   "Yarın 23:30 TRT (saat tahmini): Credo Q2 FY27 bilançosu, HBK beklentisi 1,31 $ — doğrudan CRDO pozisyonunu ilgilendiriyor.",
-   "Nvidia CEO'su Jensen Huang 1 ve 3 Aralık'ta Kongre'de ifade verecek; SMH/SOXX'te oynaklık kaynağı olabilir.",
-   "4 Aralık'ta tarım dışı istihdam, 9 Aralık'ta Fed kararı ve Broadcom bilançosu takvimde."
-  ]},
-  {"h": "Teknik durum", "items": [
-   "Alım bölgesinde: COPX 61,34 $ (bölge 61,12–61,48, stop 57,28), DELL 316,96 $ (316,55–318,45, stop 272,82), IAU 68,54 $ (68,54–68,95, stop 66,49).",
-   "SOXX 134,07 $ ile alım bölgesinin (129,38–133,38) hemen üzerinde, RSI 22 ile aşırı satım bölgesinde; stop 111,86.",
-   "AGNG (40,84 $, RSI 61) ve XBI (158,50 $, RSI 58) bölgenin üzerinde, TP1'e yakın: AGNG TP1 41,55, XBI TP1 162,89.",
-   "Hiçbir enstrüman stop seviyesine %3'ten yakın değil."
-  ]},
-  {"h": "Beklenti → gerçekleşen", "items": [
-   "Dell rekor sipariş defteri ve geri alım haberi: beklenti olumlu → fiyat beklenen yönde (DELL +%6,7).",
-   "Nvidia'nın Güneydoğu Asya sunucu sevkiyatlarını askıya alması: beklenti olumsuz → fiyat ters yönde (SMH +%4,2, SOXX +%4,8)."
-  ]}
+  {
+   "h": "Dün",
+   "items": [
+    "En güçlü hareketler: VRT +%5,05, CRDO +%4,21, DELL +%3,61; çip ETF'leri SOXX +%2,86, SMH +%2,08.",
+    "En zayıflar: SLV −%1,52, ASML −%0,73, AGNG −%0,71, IAU −%0,61.",
+    "S&P 500 (SPY) +%0,63 ile kapattı; portföydeki teknoloji ağırlıklı pozisyonlar endeksin belirgin üzerinde kaldı."
+   ]
+  },
+  {
+   "h": "Bugün",
+   "items": [
+    "18:00 TRT: ABD ISM imalat PMI (Kasım; beklenti 55,2, önceki 55,5) — döngüsel talebe duyarlı COPX ile SMH/SOXX için yön verici.",
+    "23:30 TRT (saat tahmini): Credo Q2 FY27 bilançosu — HBK beklentisi 1,31 $, gelir ~542 mln $; doğrudan CRDO pozisyonunu ilgilendiriyor.",
+    "Bu hafta: 4 Aralık'ta tarım dışı istihdam; 9 Aralık'ta Fed kararı ve Broadcom bilançosu (SMH/SOXX)."
+   ]
+  },
+  {
+   "h": "Teknik durum",
+   "items": [
+    "SLV alım bölgesinde: 38,80 $ (bölge 38,77–39,01 $, stop 36,58 $, TP1 42,71 $, RSI 35).",
+    "VRT alım bölgesinde: 187,74 $ (bölge 180,72–186,72 $, stop 166,57 $, TP1 206,88 $).",
+    "SOXX'te RSI 24 ile aşırı satım bölgesi sürüyor (fiyat 137,91 $, bölge 129,38–133,38 $); stop'a %3'ten yakın enstrüman yok."
+   ]
+  },
+  {
+   "h": "Beklenti → gerçekleşen",
+   "items": [
+    "Dell Rekor Yapay Zeka Sipariş Defteri ve Geri Alım Programıyla Sıçradı: beklenti olumlu → fiyat beklenen yönde (DELL +%6,7)",
+    "Hollanda'dan ABD'nin Çip Kısıtlamalarına Karşı ASML'ye Destek: beklenti olumlu → fiyat beklenen yönde (ASML −%0,7, SMH +%2,1, SOXX +%2,9)"
+   ]
+  }
  ]
 }
