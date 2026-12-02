@@ -1,1 +1,1 @@
-{"at":"2026-12-01T10:02:03Z","ok":15,"errs":{"XAUUSD<XAUUSD=X>":"XAUUSD=X: HTTP Error 404: Not Found"},"merge":"15 fiyat işlendi, asOf=2026-11-30\n","markets":{"tr":25,"vix":27,"uup":29.83}}
+{"at":"2026-12-02T11:46:38Z","ok":15,"errs":{"XAUUSD<XAUUSD=X>":"XAUUSD=X: HTTP Error 404: Not Found"},"merge":"15 fiyat işlendi, asOf=2026-12-01\n"}
