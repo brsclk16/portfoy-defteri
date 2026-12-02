@@ -1,37 +1,37 @@
 {
- "publishedAt": "2026-12-01T06:05:00Z",
+ "publishedAt": "2026-12-02T06:05:00Z",
  "asOf": "2026-11-30",
- "title": "Çipler toparlanmayı sürdürdü; gözler bugün ISM imalat ve Credo bilançosunda",
+ "title": "Credo beklentiyi aştı ama marj endişesi öne çıktı; gözler Cuma'daki istihdamda",
  "sections": [
   {
    "h": "Dün",
    "items": [
-    "En güçlü hareketler: VRT +%5,05, CRDO +%4,21, DELL +%3,61; çip ETF'leri SOXX +%2,86, SMH +%2,08.",
-    "En zayıflar: SLV −%1,52, ASML −%0,73, AGNG −%0,71, IAU −%0,61.",
-    "S&P 500 (SPY) +%0,63 ile kapattı; portföydeki teknoloji ağırlıklı pozisyonlar endeksin belirgin üzerinde kaldı."
+    "En iyi: VRT %+5,05, CRDO %+4,21, DELL %+3,61; çip fonları SOXX %+2,86, SMH %+2,08 (30 Kasım kapanışı).",
+    "En zayıf: SLV %-1,52, ASML %-0,73, AGNG %-0,71, IAU %-0,61.",
+    "S&P 500 (SPY) %+0,63 ile kapandı; portföydeki teknoloji ağırlıklı pozisyonların çoğu endeksin üzerinde."
    ]
   },
   {
    "h": "Bugün",
    "items": [
-    "18:00 TRT: ABD ISM imalat PMI (Kasım; beklenti 55,2, önceki 55,5) — döngüsel talebe duyarlı COPX ile SMH/SOXX için yön verici.",
-    "23:30 TRT (saat tahmini): Credo Q2 FY27 bilançosu — HBK beklentisi 1,31 $, gelir ~542 mln $; doğrudan CRDO pozisyonunu ilgilendiriyor.",
-    "Bu hafta: 4 Aralık'ta tarım dışı istihdam; 9 Aralık'ta Fed kararı ve Broadcom bilançosu (SMH/SOXX)."
+    "Bugün 16:15 TRT ABD ADP özel sektör istihdamı (beklenti 80 bin); Cuma 16:30 TRT tarım dışı istihdam (beklenti 92 bin) — faiz beklentileri üzerinden tüm büyüme pozisyonlarını ilgilendiriyor.",
+    "CRDO dün akşam bilançoyu açıkladı; hisse seans sonrası düştü, bugünkü açılış CRDO pozisyonu için kritik.",
+    "Huang'ın Kongre ifadesi ve Lutnick'in Senato ifadesinden çekilmesi NVDA üzerinden SMH/SOXX'u etkileyebilir; 9 Aralık'ta Fed kararı ve AVGO bilançosu var."
    ]
   },
   {
    "h": "Teknik durum",
    "items": [
-    "SLV alım bölgesinde: 38,80 $ (bölge 38,77–39,01 $, stop 36,58 $, TP1 42,71 $, RSI 35).",
-    "VRT alım bölgesinde: 187,74 $ (bölge 180,72–186,72 $, stop 166,57 $, TP1 206,88 $).",
-    "SOXX'te RSI 24 ile aşırı satım bölgesi sürüyor (fiyat 137,91 $, bölge 129,38–133,38 $); stop'a %3'ten yakın enstrüman yok."
+    "VRT alım bölgesinde: 187,74 $ (bölge 180,72–186,72, stop 166,57, TP1 206,88).",
+    "SLV alım bölgesinde: 38,80 $ (bölge 38,77–39,01, stop 36,58, TP1 42,71).",
+    "SOXX'ta RSI 24 ile aşırı satım bölgesinde (137,91 $); stop'a %3'ten yakın enstrüman yok."
    ]
   },
   {
    "h": "Beklenti → gerçekleşen",
    "items": [
-    "Dell Rekor Yapay Zeka Sipariş Defteri ve Geri Alım Programıyla Sıçradı: beklenti olumlu → fiyat beklenen yönde (DELL +%6,7)",
-    "Hollanda'dan ABD'nin Çip Kısıtlamalarına Karşı ASML'ye Destek: beklenti olumlu → fiyat beklenen yönde (ASML −%0,7, SMH +%2,1, SOXX +%2,9)"
+    "Credo bilançosu (Q2 FY27): HBK beklenti 1,28 → 1,36 (+%6,3, beklentinin üstünde).",
+    "ABD ISM İmalat PMI (Kasım): beklenti 55 → 55,4; JOLTS iş ilanları beklenti 7,44 M → 7,74 M."
    ]
   }
  ]

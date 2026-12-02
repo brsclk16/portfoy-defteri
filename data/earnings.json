@@ -1,6 +1,53 @@
 {
- "updatedAt": "2026-11-25T06:00:00Z",
+ "updatedAt": "2026-12-02T05:55:46Z",
  "cards": [
+  {
+   "id": "CRDO-2027Q2",
+   "t": "CRDO",
+   "company": "Credo Technology",
+   "date": "2026-12-01",
+   "quarter": "Q2 FY27",
+   "time": "piyasa sonrası",
+   "eps": {
+    "act": 1.36,
+    "est": 1.28,
+    "surprisePct": 6.3
+   },
+   "rev": {
+    "act": 0.54,
+    "est": 0.532,
+    "unit": "mlr $",
+    "yoy": 101.5,
+    "surprisePct": 1.6
+   },
+   "guidance": "Şirket 3. çeyrek için görünüm paylaştı; kaynaklar görünümü farklı yorumladı (bir kısmı güçlü, bir kısmı beklentinin altında buldu) ve marj daralması öne çıktı.",
+   "highlights": [
+    "Gelir yıllık %101,5, çeyreklik %12,8 artışla 540,2 milyon $'a ulaştı.",
+    "Düzeltilmiş HBK 1,36 $ ile tahminin 0,08 $ üzerinde geldi.",
+    "Marj daralması ve görünüm yorumları nedeniyle hisse seans sonrası düştü."
+   ],
+   "affects": [
+    {
+     "t": "CRDO",
+     "note": "doğrudan pozisyon"
+    }
+   ],
+   "summary": "Gelir ve HBK beklentiyi aştı, büyüme yıllık bazda iki katına çıktı. Buna rağmen marj daralması ve görünüme ilişkin endişeler seans sonrası satışa yol açtı.",
+   "sources": [
+    {
+     "title": "Nasdaq — Credo 2. çeyrek FY27 sonuçları",
+     "url": "https://www.nasdaq.com/articles/credo-technology-group-holding-ltd-reports-second-quarter-fiscal-year-2027-financial"
+    },
+    {
+     "title": "SEC 8-K — Credo Technology",
+     "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/crdo-20261201.htm"
+    },
+    {
+     "title": "Seeking Alpha — Credo Non-GAAP EPS $1.36 beats",
+     "url": "https://seekingalpha.com/news/4678328-credo-technology-non-gaap-eps-of-1_36-beats-by-0_08-revenue-of-540_2m-beats-by-8_25m"
+    }
+   ]
+  },
   {
    "id": "DELL-2027Q3",
    "t": "DELL",
