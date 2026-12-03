@@ -375,6 +375,45 @@
   ],
   "CRDO": [
    {
+    "q": "Q2 2027",
+    "date": "2026-12-01",
+    "tone": "olumlu",
+    "toneChg": "benzer",
+    "summary": "Credo, ikinci mali çeyrekte 540,2 milyon dolarlık rekor gelirle kendi verdiği aralığın üst sınırını aştı; büyüme yıllık bazda iki katı buldu. Yönetim, AEC kablolarındaki güçlü talebe ek olarak ZeroFlap optikleri ve OmniConnect gibi yeni ürün ailelerini milyar dolarlık iş kolları olarak konumlandırdı. Ancak büyümenin önemli kısmının tek bir müşteriye (xAI) bağlı olması ve optik ürünlerin marjı aşağı çekeceği uyarısı dikkat çekti.",
+    "guidance": "Üçüncü çeyrek (Q3 2027) için 645-655 milyon dolar gelir (bir önceki çeyreğe göre yaklaşık %20 artış), %65-67 GAAP dışı brüt marj ve 100-105 milyon dolar GAAP dışı faaliyet gideri öngörülüyor. Tüm 2027 mali yılı için %85'in üzerinde gelir büyümesi beklentisi korundu.",
+    "highlights": [
+     "Gelir 540,2 milyon dolar: çeyreklik %13, yıllık %102 artış; GAAP dışı hisse başı kâr 1,36 dolar (bir yıl önce 0,67 dolar)",
+     "GAAP dışı brüt marj %67,6, faaliyet marjı %48,6; serbest nakit akışı 121,8 milyon dolar, nakit ve kısa vadeli yatırımlar 872,6 milyon dolar",
+     "Çeyrekte yaklaşık 1 milyon AEC kablosu sevk edildi; stoklar ikinci yarıdaki artışa hazırlık için 84,2 milyon dolar artarak 397,2 milyon dolara çıktı",
+     "ZeroFlap optikleri bir büyük GPU sağlayıcısı, bir hiper ölçekli müşteri ve iki neo-bulut şirketinde onay sürecini tamamladı; yönetim bunu ikinci milyar dolarlık iş kolu olarak görüyor"
+    ],
+    "qa": [
+     "Brüt marj: Analistler optik payının artmasının etkisini sordu; CFO yeni ürünlerin düşük marjla başladığını ve Q3-Q4'te marjı baskılayacağını, hacim arttıkça toparlanma beklediğini söyledi.",
+     "Müşteri yoğunlaşması ve stok: Talebi hızlanan müşterinin xAI olduğu ve gelirin yaklaşık %50'sini oluşturduğu açıklandı; yönetim 12 aylık tahminlere dayanarak müşterilerde fazla stok birikmesi görmediğini belirtti.",
+     "Ürün kırılımı: CEO, 2027 mali yılında optik gelirin daha küçük bir tabandan on katın üzerinde, AEC gelirinin ise yaklaşık %50-60 büyümesini beklediğini aktardı.",
+     "OmniConnect: 2028 mali yılı içinde yıllık 1 milyar dolarlık gelir hızı hedefi teyit edildi, ancak zamanlama ve 2028 gelir rehberliği verilmedi."
+    ],
+    "risks": [
+     "Aşırı müşteri yoğunlaşması: tek müşteri gelirin yaklaşık yarısını oluşturuyor, talep zamanlamasındaki kayma sonuçları sert etkileyebilir",
+     "Optik ürün karmasının yakın vadede brüt marjı baskılaması",
+     "Gümrük tarifeleri: rehberlik mevcut tarife düzenini varsayıyor ve yönetim bunu belirsiz olarak niteliyor"
+    ],
+    "sources": [
+     {
+      "title": "Credo Q2 FY2027 basın bülteni (SEC 8-K Ex. 99.1)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001807794/000162828026076473/credoq22027ex-991.htm"
+     },
+     {
+      "title": "Credo Tech (CRDO) Q2 2027 Earnings Call Transcript - Yahoo Finance (Motley Fool)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/credo-tech-crdo-q2-2027-174346251.html"
+     },
+     {
+      "title": "Credo Technology Group Q2 Earnings Call Highlights - MarketBeat",
+      "url": "https://www.marketbeat.com/instant-alerts/transcript-credo-technology-group-q2-earnings-call-highlights-2026-12-01/"
+     }
+    ]
+   },
+   {
     "q": "Q1 2027",
     "date": "2026-09-01",
     "tone": "olumlu",
@@ -1833,5 +1872,5 @@
    }
   ]
  },
- "updatedAt": "2026-11-26T07:40:52Z"
+ "updatedAt": "2026-12-03T08:00:00Z"
 }
