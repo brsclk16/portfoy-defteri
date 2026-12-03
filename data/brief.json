@@ -1,37 +1,38 @@
 {
- "publishedAt": "2026-12-02T06:05:00Z",
- "asOf": "2026-11-30",
- "title": "Credo beklentiyi aştı ama marj endişesi öne çıktı; gözler Cuma'daki istihdamda",
+ "publishedAt": "2026-12-03T06:05:00Z",
+ "asOf": "2026-12-02",
+ "title": "Çipler Huang–Çin baskısıyla geriledi, metaller ve biyoteknoloji tuttu",
  "sections": [
   {
    "h": "Dün",
    "items": [
-    "En iyi: VRT %+5,05, CRDO %+4,21, DELL %+3,61; çip fonları SOXX %+2,86, SMH %+2,08 (30 Kasım kapanışı).",
-    "En zayıf: SLV %-1,52, ASML %-0,73, AGNG %-0,71, IAU %-0,61.",
-    "S&P 500 (SPY) %+0,63 ile kapandı; portföydeki teknoloji ağırlıklı pozisyonların çoğu endeksin üzerinde."
+    "S&P 500 (SPY) %0,15 yükselirken portföyde ayrışma vardı: SLV +%2,2, XBI +%1,87, IAU +%1,0 ve AGNG +%0,77 ile günün öne çıkanları oldu.",
+    "En sert düşüş CRDO'da (−%6,01): bilanço sonrası müşteri yoğunlaşması kaygısı öne çıktı.",
+    "Yarı iletken ETF'leri SOXX −%2,24 ve SMH −%2,2 kaybetti; Jensen Huang'ın Kongre'deki ifadesi ve Çin'e çip sevkiyatı itirafı sektöre baskı yaptı. VRT −%1,6, ASML −%1,49, AMD −%1,05."
    ]
   },
   {
    "h": "Bugün",
    "items": [
-    "Bugün 16:15 TRT ABD ADP özel sektör istihdamı (beklenti 80 bin); Cuma 16:30 TRT tarım dışı istihdam (beklenti 92 bin) — faiz beklentileri üzerinden tüm büyüme pozisyonlarını ilgilendiriyor.",
-    "CRDO dün akşam bilançoyu açıkladı; hisse seans sonrası düştü, bugünkü açılış CRDO pozisyonu için kritik.",
-    "Huang'ın Kongre ifadesi ve Lutnick'in Senato ifadesinden çekilmesi NVDA üzerinden SMH/SOXX'u etkileyebilir; 9 Aralık'ta Fed kararı ve AVGO bilançosu var."
+    "Bugün 16:30 TRT'de ABD haftalık işsizlik başvuruları, 18:00'de ISM hizmet PMI (beklenti 54,6) var; faiz beklentileri üzerinden tüm portföyü, özellikle altın/gümüş (IAU, SLV) ve çip ETF'lerini etkileyebilir.",
+    "Yarın 16:30 TRT'de Kasım tarım dışı istihdam (beklenti 92 bin, işsizlik %4,1) açıklanacak; 9 Aralık Fed kararı öncesindeki son büyük veri.",
+    "Türkiye Kasım TÜFE bugün 10:00'da açıklanıyor; TL mevduat karşılaştırmasını ve reel getiri hesaplarını etkiler."
    ]
   },
   {
    "h": "Teknik durum",
    "items": [
-    "VRT alım bölgesinde: 187,74 $ (bölge 180,72–186,72, stop 166,57, TP1 206,88).",
-    "SLV alım bölgesinde: 38,80 $ (bölge 38,77–39,01, stop 36,58, TP1 42,71).",
-    "SOXX'ta RSI 24 ile aşırı satım bölgesinde (137,91 $); stop'a %3'ten yakın enstrüman yok."
+    "Alım bölgesinde ya da stop'a %3'ten yakın enstrüman yok; 12 enstrümanın tamamı alım bölgelerinin üzerinde.",
+    "SOXX'ta RSI 26 ile aşırı satım bölgesinde (141,61 $; bölge 129,38–133,38, stop 112,73).",
+    "XBI 163,35 $ ile RSI 63; ilk hedef 169,89 $'a (52 haftalık zirve) yaklaşıyor. AGNG 40,59 $ ile ilk hedef 41,56 $'a yakın."
    ]
   },
   {
    "h": "Beklenti → gerçekleşen",
    "items": [
-    "Credo bilançosu (Q2 FY27): HBK beklenti 1,28 → 1,36 (+%6,3, beklentinin üstünde).",
-    "ABD ISM İmalat PMI (Kasım): beklenti 55 → 55,4; JOLTS iş ilanları beklenti 7,44 M → 7,74 M."
+    "Credo bilançosu (Q2 FY27): HBK beklenti 1,28 → 1,36 (+%6,3, beklentinin üstünde) · CRDO −%2,8.",
+    "ABD ISM İmalat PMI (Kasım): beklenti 55 → 55,4; JOLTS 7,44 M → 7,74 M · SOXX +%5,0, SMH +%4,0, COPX +%1,4.",
+    "Huang'ın Çin'e çip sevkiyatını kabul etmesi: beklenti olumsuz → fiyat beklenen yönde (SMH −%1,6, SOXX −%1,6)."
    ]
   }
  ]
