@@ -1,828 +1,910 @@
 {
- "reports": [
-  {
-   "id": "2026-W48",
-   "weekEnd": "2026-11-27",
-   "range": "23–27 Kasım 2026",
-   "publishedAt": "2026-11-27T22:40:35Z",
-   "title": "Huang'ın dönüşüyle sert toparlanma: Credo %15,7, AMD yerinde saydı",
-   "movers": [
+  "reports": [
     {
-     "t": "CRDO",
-     "pct": 15.73
+      "id": "2026-W49",
+      "weekEnd": "2026-12-04",
+      "range": "30 Kasım – 4 Aralık 2026",
+      "publishedAt": "2026-12-04T22:40:00Z",
+      "title": "OpenAI ve Huang gölgesi: Dell %12 yükseldi, Credo %11,5 düştü",
+      "movers": [
+        {
+          "t": "DELL",
+          "pct": 12.06
+        },
+        {
+          "t": "VRT",
+          "pct": 7.18
+        },
+        {
+          "t": "AMD",
+          "pct": 6.27
+        },
+        {
+          "t": "SLV",
+          "pct": 5.89
+        },
+        {
+          "t": "IAU",
+          "pct": 3.78
+        },
+        {
+          "t": "XBI",
+          "pct": 3.76
+        },
+        {
+          "t": "COPX",
+          "pct": 3.57
+        },
+        {
+          "t": "SOXX",
+          "pct": 2.63
+        },
+        {
+          "t": "AGNG",
+          "pct": 0.71
+        },
+        {
+          "t": "SMH",
+          "pct": 0.17
+        },
+        {
+          "t": "ASML",
+          "pct": -0.19
+        },
+        {
+          "t": "CRDO",
+          "pct": -11.53
+        }
+      ],
+      "summary": [
+        "Haftanın ilk dört günü AI altyapı hisseleri için güçlü geçti, ancak cuma günü gelen sert satış kazancın önemli bölümünü sildi. S&P 500 (SPY) haftayı yatay kapattı (-%0,03). Eşit ağırlıklı portföy ortalaması ise yaklaşık %2,9 yükseldi ve endeksin yaklaşık 2,9 puan önüne geçti. 12 enstrümandan 10'u artıda kapattı. En iyi performansı %12,1 ile Dell, en kötüsünü -%11,5 ile Credo gösterdi. Perşembe akşamı Wall Street Journal, OpenAI'ın yıllıklandırılmış gelirinin kasımda yaklaşık 50 milyar $'da yatay kaldığını ve iç hedefin yaklaşık %20 altında olduğunu yazdı. Ardından cuma günü AI zinciri topluca düştü: SOXX -%6,6, SMH -%6,0, Credo -%10,0, AMD -%8,0, Vertiv -%6,8, Dell -%5,6. Aynı gün açıklanan kasım istihdam raporu da zayıftı (tarım dışı istihdam -6 bin, beklenti yaklaşık +86-90 bin) ve SPY'ı -%1,5 aşağı çekti.",
+        "Yarı iletkenlerde iki fon ayrıştı: SOXX %2,6 yükselirken SMH yalnızca %0,2 kazandı. Bunun temel nedeni muhtemelen Nvidia'nın SMH'deki daha yüksek ağırlığı. Jensen Huang Senato'daki oturumda, şirket çiplerinin Çin'e yönlendirildiğini yemin altında kabul etti. Kongre de Nvidia çipleri ve ASML ekipmanlarının Çin'e satışına yönelik daha sıkı kısıtlamalar hazırlıyor. Bellek tarafındaki olumlu haberler (Goldman'ın Micron'u 'Al'a yükseltmesi, DRAM fiyatlarının üst üste sekizinci ay artması) SOXX'u destekledi. ASML'nin yatay (-%0,2) kapanması da aynı ihracat riskine bağlanabilir. AI altyapı tarafında Dell (+%12,1), Vertiv (+%7,2) ve AMD (+%6,3) güçlü başladı ve cuma kaybına rağmen haftayı artıda kapattı. Credo ise beklentiyi aşan bilançoya rağmen marj rehberliğindeki gerileme ve cumanın satışıyla haftanın kaybedeni oldu. Biyotek (XBI +%3,8) istikrarlı biçimde yükseldi ve cuma günü neredeyse hiç kaybetmedi (-%0,1). AGNG (+%0,7) ise cuma günü %1,3 yükselerek 52 haftalık zirvesine yaklaştı. Değerli metaller haftanın ikinci yarısında hızlandı: ons altın %3,8 artışla 3.809 $'a çıktı (IAU +%3,8), SLV %5,9 yükseldi. Zayıf istihdam verisi sonrası tahvil faizlerinin ve doların gerilemesi bu hareketi destekledi. Bakır madencileri (COPX +%3,6) dört gün yükseldi, cuma günü -%1,3 geriledi.",
+        "Dolar/TL %0,45 artışla 50,97'ye çıktı ve TL bazındaki getirileri biraz artırdı. TL bazında SPY yaklaşık %0,4, eşit ağırlıklı portföy ortalaması ise yaklaşık %3,3 kazandırdı. Dell TL'de %12,6, altın fonu IAU %4,3 yükselirken Credo TL bazında da -%11,1 kaybettirdi. Çeşitlendirme bu hafta beklenen şekilde çalıştı. Cuma günü AI hisseleri %6-10 düşerken IAU (+%1,2), SLV (+%0,5) ve AGNG (+%1,3) yükseldi, XBI ise yatay kaldı. Böylece metal ve sağlık bacağı, AI bacağındaki sert düşüşü kısmen dengeledi. Yine de cuma günkü hareket, portföyün yarısından fazlasının aynı 'AI harcama döngüsü' anlatısına bağlı olduğunu ve tek bir haberin bu grubu birlikte düşürebildiğini gösteriyor."
+      ],
+      "highlights": [
+        "Credo: 1 Aralık'ta açıklanan 2027 mali yılı 2. çeyrek sonuçlarında gelir yıllık %101,5 artışla 540,2 milyon $'a, düzeltilmiş HBK 1,36 $'a çıktı. 3. çeyrek gelir rehberliği 645–655 milyon $ ile güçlü olsa da düzeltilmiş brüt marj rehberliği (%65–67) bu çeyrekteki %67,6'nın altında kaldı. Hisse kapanış sonrası işlemlerde yaklaşık %6 düştü ve cuma satışıyla haftayı -%11,5 ile kapattı; 52 haftalık zirvesinin yaklaşık üçte birinde (102 $) işlem görüyor.",
+        "OpenAI / AI harcama kaygısı: WSJ'ye göre OpenAI'ın yıllıklandırılmış geliri kasımda yaklaşık 50 milyar $ ile iki ay öncesiyle aynı düzeyde kaldı ve çeyrek için iç hedefin yaklaşık %20 altında. Habere göre GPT-6.2'nin zayıf karşılanması ve kurumsal tarafta artan rekabet bunda etkili oldu. Cuma günü Nvidia -%7,8, Broadcom -%7,8, AMD -%8,0 düştü.",
+        "Nvidia ve Çin: Jensen Huang Senato oturumunda çiplerin Çin'e yönlendirildiğini kabul etti; Senatör Warren suç duyurusu talep etti. Kongre'de Nvidia çipleri ve ASML ekipmanlarına yönelik ek Çin kısıtlamaları gündemde. Hollanda Başbakanı Jetten ise önerilen ABD kısıtlamalarını 'aşırı mantıksız' olarak nitelendirdi. ASML ayrıca Hollanda'daki planlı işten çıkarmaları 1.300'den 441'e indirdi.",
+        "AMD: Waymo ile robotaksilerde gömülü x86 işlemciler için çok yıllı ortaklık ve HPE ile genişletilen AI altyapı iş birliği duyuruldu. Hisse cuma günkü -%8,0'a rağmen haftayı %6,3 artıda kapattı.",
+        "Makro: Kasımda tarım dışı istihdam 6 bin azaldı; önceki iki ay toplam 78 bin aşağı revize edildi. İşsizlik oranı, işgücünün küçülmesiyle %4,0'a geriledi; saatlik kazançlar aylık %0,2 arttı. Buna karşın ISM hizmet endeksi 55,8 ile beklentinin (54,6) üzerinde geldi. ABD 10 yıllık faizi yaklaşık %5,04'e geriledi.",
+        "Sağlık: FDA, Novo Nordisk'in hap formundaki Ozempic'inin 25 mg'lık yüksek dozunu onayladı. Biogen'in litifilimab'ı sistemik lupusta başarısız oldu, ancak kutanöz lupusta hedefe ulaştı ve 'Çığır Açan Tedavi' statüsü aldı. Merck KGaA yaklaşık 11,3 milyar $'lık Bio-Techne satın alımını tamamladı."
+      ],
+      "nextWeek": [
+        "8 Aralık (Pzt): ABD dış ticaret dengesi (önceki -105 milyar $). Doları ve dolayısıyla metal fiyatlarını etkileyebilir.",
+        "9 Aralık (Çar) 22:00 TSİ: Fed faiz kararı ve basın toplantısı. Takvim beklentisi, faizin %4,00'ten %4,25'e çıkarılması yönünde. Zayıf istihdam verisi artırım sonrasına ilişkin beklentileri yumuşattı. Kararın tonu tüm portföyü, özellikle yüksek çarpanlı AI hisselerini (CRDO, VRT, AMD) ve altın/gümüşü ilgilendiriyor.",
+        "9 Aralık (Çar) kapanış sonrası: Broadcom 2026 mali yılı 4. çeyrek bilançosu (HBK beklentisi yaklaşık 3,89 $, gelir beklentisi yaklaşık 35,6 milyar $). Broadcom SMH/SOXX'un büyük holdinglerinden biri. Özel AI çipi ve ağ geliri yorumları, OpenAI haberinin ardından Credo ve AI ağ zinciri için ilk somut test olacak.",
+        "10 Aralık (Per): TCMB yılın son PPK kararı (tarih teyit edilmeli). Kur üzerinden portföyün TL değerini etkiler. Aynı gün ABD haftalık işsizlik başvuruları açıklanacak (önceki 181 bin).",
+        "Ufukta: Micron bilançosu 15–17 Aralık civarında (veri kaynaklarında tarih farklı görünüyor). Bellek döngüsünün SOXX/SMH için önemi bu hafta yine görüldü."
+      ],
+      "watch": [
+        "AI harcama anlatısı kırılgan: tek bir OpenAI haberi cuma günü portföyün AI bacağını %6-10 düşürdü. Broadcom bilançosu bu kaygıyı ya yatıştırabilir ya da derinleştirebilir. CRDO, VRT, DELL ve AMD aynı yöne birlikte hareket ediyor.",
+        "Çin ihracat kısıtlamaları: Kongre'deki yeni düzenleme girişimi ve Nvidia'ya yönelik soruşturmalar SMH/SOXX'un en büyük holdingi ile ASML için hukuki ve ticari risk taşıyor. ABD–Hollanda gerginliği ASML'nin Çin satışlarını doğrudan etkileyebilir.",
+        "Fed faiz artırımı: 10 yıllık faizin %5 civarında olduğu bir ortamda Fed'in artırıma gitmesi, değerleme çarpanlarını ve dolar üzerinden altın/gümüşü baskılayabilir. Öte yandan zayıflayan istihdam, Fed'in sonrasında daha temkinli bir dil kullanma olasılığını artırıyor."
+      ]
     },
     {
-     "t": "DELL",
-     "pct": 14.01
+      "id": "2026-W48",
+      "weekEnd": "2026-11-27",
+      "range": "23–27 Kasım 2026",
+      "publishedAt": "2026-11-27T22:40:35Z",
+      "title": "Huang'ın dönüşüyle sert toparlanma: Credo %15,7, AMD yerinde saydı",
+      "movers": [
+        {
+          "t": "CRDO",
+          "pct": 15.73
+        },
+        {
+          "t": "DELL",
+          "pct": 14.01
+        },
+        {
+          "t": "XBI",
+          "pct": 13.07
+        },
+        {
+          "t": "SMH",
+          "pct": 10.0
+        },
+        {
+          "t": "COPX",
+          "pct": 8.89
+        },
+        {
+          "t": "SOXX",
+          "pct": 8.65
+        },
+        {
+          "t": "VRT",
+          "pct": 7.5
+        },
+        {
+          "t": "SLV",
+          "pct": 6.57
+        },
+        {
+          "t": "AGNG",
+          "pct": 5.23
+        },
+        {
+          "t": "ASML",
+          "pct": 4.71
+        },
+        {
+          "t": "IAU",
+          "pct": 3.49
+        },
+        {
+          "t": "AMD",
+          "pct": 0.04
+        }
+      ],
+      "summary": [
+        "Önceki haftanın tasfiyesinden sonra bu kısa tatil haftasında 12 enstrümanın tamamı artıda kapattı. S&P 500 (SPY) %5,6 yükseldi; eşit ağırlıklı portföy ortalaması yaklaşık %8,2 ile endeksin 2,6 puan önüne geçti. Yine de bu, bir önceki haftadaki yaklaşık %15,8'lik kaybın ancak yarısını telafi ediyor. En iyi performansı %15,7 ile Credo (CRDO), en zayıfını yatay (+%0,04) kapanışla AMD gösterdi. Hareketin neredeyse tamamı pazartesi geldi: Nvidia yönetim kurulunun Jensen Huang'ı CEO olarak geri getirmesiyle SPY %4,7, SMH %15,0, Credo %22,6, Dell %20,5 yükseldi. Salı günü kazancın bir kısmı geri verildi (SMH -%7,3, Credo -%13,1). Perşembe Şükran Günü tatili ve cuma yarım gün işlemle hafta yeniden yükselişle bitti.",
+        "Yarı iletkenlerde (SMH +%10,0, SOXX +%8,7) toparlanmayı yönetim belirsizliğinin azalması getirdi, ama Çin kaynaklı riskler azalmadı. Yeni ABD ihracat kuralları sonrasında Nvidia, Malezya, Singapur, Tayland ve Endonezya'ya sunucu sevkiyatını durdurdu. Bloomberg ise yasaklı Blackwell çiplerinin Şanghay'da bir veri merkezinde kurulu olduğunu ortaya çıkardı. Hollanda hükümetinin ASML'ye yönelik önerilen MATCH Act kısıtlamalarına karşı çıkacağını açıklamasına rağmen ASML %4,7 ile sınırlı kaldı. AMD'de, OpenAI ve Meta varantlarını da kapsayan 337 milyon hisselik satış kaydı ve Erste Group'un notu 'Tut'a indirmesi yükselişi sildi. AI altyapı tarafında Dell (+%14,0) güçlü bilançoyla, Vertiv (+%7,5) ve Credo genel toparlanmayla yükseldi. Biyotek (XBI +%13,1) haftanın sürprizi oldu: sektör pazartesi %5,0, salı ise teknoloji satılırken %6,6 yükseldi. Bu, AI'dan sağlığa dönüşün ve süren satın alma/lisans anlaşmalarının (Lilly–LoQus23, AbbVie–Disco) etkisi gibi görünüyor. AGNG de %5,2 yükseldi. Metaller de toparlandı: ons altın %3,7 artışla 3.668 $'a çıktı (IAU +%3,5), SLV %6,6, COPX %8,9 yükseldi. Ancak 25 Kasım'da 3. çeyrek büyümesi %4,3'e revize edildi ve çekirdek PCE yıllık %3,3 ile Kasım 2023'ten beri en yüksek seviyeye çıktı; bu veriler Aralık'ta faiz artırımı beklentisini canlı tutuyor.",
+        "Dolar/TL %0,5 artışla 50,75'e çıktı ve TL bazındaki getirileri biraz artırdı. TL bazında SPY yaklaşık %6,1, eşit ağırlıklı portföy ortalaması yaklaşık %8,7 kazandırdı; Credo TL'de %16,3, Dell %14,6 yükselirken AMD yalnızca %0,5 getirdi. Çeşitlendirme bu hafta ters yönden çalıştı: önceki hafta her şey birlikte düşmüştü, bu hafta her şey birlikte yükseldi. Bu, portföyün büyük kısmının aynı 'risk iştahı + faiz' etkenine bağlı olduğunu yeniden gösteriyor. Ayrışma yalnızca salı günü görüldü: AI hisseleri sert düşerken XBI ve AGNG yükseldi, altın ise sınırlı düştü. Sağlık bacağı bu hafta da portföyün en istikrarlı parçasıydı."
+      ],
+      "highlights": [
+        "Nvidia: Yönetim kurulu 23 Kasım'da Jensen Huang'ı oybirliğiyle yeniden CEO ve başkan olarak atadı; Başkan Trump kurulu 'ikna ettiğini' söyledi. Hisse tek günde %30'dan fazla yükseldi, ancak S&P kredi notunu olası indirim için izlemeye aldı (Moody's Aa1 notunu korudu). Blackwell çiplerinin Şanghay'da tespit edilmesi ve Güneydoğu Asya sevkiyatlarının durdurulması SMH/SOXX'un en büyük holdingi için hukuki ve ticari riski canlı tutuyor.",
+        "Dell: 3. çeyrekte geliri yıllık bazda iki katından fazla arttı; AI sunucu geliri %291 artışla 22 milyar $'a, sipariş birikimi ise rekor 132,3 milyar $'a çıktı. Şirket 25 milyar $'lık hisse geri alımını onayladı ve yıllık tahminini yükseltti. Buna rağmen UBS hedef fiyatı 500 $'dan 365 $'a indirdi; Güneydoğu Asya sevkiyat durdurması da yeni bir belirsizlik.",
+        "AMD: Haftayı yatay kapattı (+%0,04). OpenAI ve Meta'ya verilen varantlarla ilgili hisseleri de kapsayan 337 milyon hisselik satış kaydı ve Erste Group'un değerleme gerekçesiyle not indirimi baskı yarattı; cuma günü %4,6'lık yükseliş haftalık kaybı kapattı.",
+        "ASML: Hollanda hükümeti, Çin satışlarını kısıtlamayı amaçlayan ABD MATCH Act önerisine direneceğini açıkladı; CEO Christophe Fouquet de sert kontrollerin Çin'in yerli üretimini hızlandıracağı uyarısında bulundu. Bernstein 'Al' tavsiyesini sürdürdü. Hisse %4,7 yükseldi.",
+        "Vertiv ve Credo: Vertiv 800 VDC güç ürün ailesini raf, pod ve veri salonu seviyesine genişletti (+%7,5). Credo, 1 Aralık bilançosu öncesinde pazartesi %22,6 yükseldi, Stifel'in hedef fiyat indirimine rağmen haftayı %15,7 artıda bitirdi.",
+        "AGNG ve XBI holdingleri: Eli Lilly, Huntington hastalığına yönelik MSH3 inhibitörü geliştiren LoQus23'ü 725 milyon $'a varan bir anlaşmayla alıyor; AbbVie'nin Rinvoq'u nonsegmental vitiligoda ilk ağızdan sistemik tedavi olarak FDA onayı aldı. Novo Nordisk ve Lilly, GLP-1 ilaçlarına göz riski uyarısı ekleyecek."
+      ],
+      "nextWeek": [
+        "1 Aralık Salı, ABD kapanış sonrası (TR saatiyle 2 Aralık 01:00 civarı): Credo 2. çeyrek (FY27) bilançosu. Beklenti hisse başı ~1,31 $ ve ~542 milyon $ gelir. Haftanın en iyi performansını gösteren ve en oynak pozisyon olan CRDO için doğrudan, Vertiv ve SMH için de AI ağ talebine dair bir sinyal.",
+        "1 Aralık Salı: ABD ISM imalat endeksi (beklenti 55,2, önceki 55,5) ve JOLTS iş ilanları. Sanayi döngüsü COPX ve yarı iletken fonlarını (SMH/SOXX) ilgilendiriyor.",
+        "2–3 Aralık: ADP özel sektör istihdamı (önceki 86 bin), haftalık işsizlik başvuruları (önceki 189 bin) ve ISM hizmet endeksi (beklenti 54,5). Güçlü veriler, faiz artırımı beklentisini pekiştirerek IAU/SLV ve büyüme hisselerine baskı yapabilir.",
+        "4 Aralık Cuma: Kasım tarım dışı istihdam raporu (beklenti 90 bin, önceki 165 bin; işsizlik beklentisi %4,1). 8–9 Aralık Fed toplantısı öncesindeki son büyük veri olduğu için tüm portföyü ilgilendiriyor. Aynı gün Başkan Trump TSMC'nin Arizona fabrika genişlemesinin temel atma törenine katılacak.",
+        "Hafta içinde: Jensen Huang'ın Kongre'deki görüşmesi bekleniyor. Nvidia'yla ilgili yeni bir hukuki gelişme SMH, SOXX, Dell ve Credo'yu birlikte hareket ettirebilir. Erken not: 9 Aralık'ta Fed kararı ve Broadcom bilançosu, 10 Aralık'ta TCMB faiz kararı var."
+      ],
+      "watch": [
+        "Enflasyon ve Fed: Çekirdek PCE'nin yıllık %3,3'e çıkması ve 3. çeyrek büyümesinin %4,3'e revize edilmesiyle piyasa 9 Aralık'ta çeyrek puan artırım fiyatlıyor; Fed üyesi Waller'ın yarım puanı destekleyebileceğine işaret ettiği belirtiliyor. Daha sert bir sinyal AI hisselerini ve değerli metalleri bir önceki haftadaki gibi aynı anda baskılayabilir.",
+        "İhracat kontrolleri ve Çin: Güneydoğu Asya'ya sunucu sevkiyatının durması (yeni kuralın 90 günlük süresi işliyor), Kongre'deki MATCH Act tartışması ve Blackwell çiplerinin Çin'de bulunması; Nvidia, AMD, ASML ve Dell üzerinden portföyün yarı iletken/AI ağırlığını doğrudan etkiliyor.",
+        "Oynaklık: Pazartesi %15, salı %-7 gibi günlük hareketler SMH'de; Credo ve Dell'de ise %20'yi aşan günlük salınımlar görüldü. Toparlanma henüz önceki haftanın kaybını kapatmadı; Credo bilançosu ya da istihdam verisi gibi tek bir olay haftalık sonucu kolayca tersine çevirebilir.",
+        "Kurumsal 13F verisinde (30 Eylül itibarıyla) Capital Research'ün Credo pozisyonunu yaklaşık 4,2 katına, UBS'in 2,4 katına çıkardığı, Fidelity'nin AMD pozisyonunu iki katına çıkardığı görülüyor. Bu alımlar sert düşüş öncesinde yapıldığı için bir sonraki dönem açıklamaları ilgiyle izlenmeli."
+      ]
     },
     {
-     "t": "XBI",
-     "pct": 13.07
+      "id": "2026-W47",
+      "weekEnd": "2026-11-20",
+      "range": "16–20 Kasım 2026",
+      "publishedAt": "2026-11-20T22:40:42Z",
+      "title": "AI satışı derinleşti: Çipler %17 düştü, altın da tampon olmadı",
+      "movers": [
+        {
+          "t": "AGNG",
+          "pct": -5.61
+        },
+        {
+          "t": "XBI",
+          "pct": -7.37
+        },
+        {
+          "t": "IAU",
+          "pct": -9.24
+        },
+        {
+          "t": "ASML",
+          "pct": -14.97
+        },
+        {
+          "t": "SLV",
+          "pct": -16.45
+        },
+        {
+          "t": "SOXX",
+          "pct": -17.18
+        },
+        {
+          "t": "SMH",
+          "pct": -17.74
+        },
+        {
+          "t": "VRT",
+          "pct": -18.13
+        },
+        {
+          "t": "COPX",
+          "pct": -18.83
+        },
+        {
+          "t": "DELL",
+          "pct": -19.61
+        },
+        {
+          "t": "AMD",
+          "pct": -20.25
+        },
+        {
+          "t": "CRDO",
+          "pct": -24.25
+        }
+      ],
+      "summary": [
+        "Hafta, yapay zekâ temalı hisselerde sert bir tasfiyeye dönüştü ve 12 enstrümanın tamamı ekside kapattı. S&P 500 (SPY) yedi işlem günü üst üste düşerek haftayı %8,7 kayıpla bitirdi; cuma günkü %3,9'luk düşüşle endeks rekorunun %10'dan fazla altına inip teknik düzeltmeye girdi, Nasdaq ise yılbaşından bu yana kazancının tamamını geri verdi. Eşit ağırlıklı portföy ortalaması yaklaşık %15,8 geriledi; yani endeksin yaklaşık 7 puan gerisinde kalındı. En az kaybeden %5,6 düşüşle AGNG, en çok kaybeden %24,3 düşüşle Credo (CRDO) oldu. Kayıpların büyük kısmı cuma günü geldi: SMH tek günde %10,7, AMD %13,3, Credo %15,2 düştü.",
+        "Yarı iletkenlerde (SMH -%17,7, SOXX -%17,2) baskı birkaç kaynaktan birleşti: ABD'nin Çinli şirketlerin üçüncü ülkelerdeki veri merkezleri üzerinden çiplere uzaktan erişimini kısıtlayan yeni ihracat kuralları, TSMC ve Samsung'un bazı Çin sevkiyatlarını askıya alması, Nvidia'da yönetim krizinin hukuki boyuta taşınması (Kaliforniya Başsavcılığı'nın celbi, cuma günü olası bir SEC incelemesi haberleri) ve AMD'yi Çin bağlantılarıyla suçlayan açığa satış raporu. Nvidia'nın 115,8 milyar $'lık rekor çeyrek geliri bile havayı değiştiremedi; ASML %15 geriledi. AI altyapı cephesinde Dell %19,6, Vertiv %18,1, Credo %24,3 kaybetti; tarihin en büyük halka arzı olan Anthropic'in ikinci gününde %9 civarı düşmesi 'AI harcaması zirve mi yaptı' sorusunu büyüttü. Biyotek (XBI -%7,4) ve AGNG (-%5,6) piyasayla birlikte düştü ama görece dirençli kaldı. Değerli metaller de koruma sağlamadı: 18 Kasım'da yayımlanan Fed tutanaklarında katılımcıların neredeyse tamamının yeni faiz artırımlarını uygun görmesi, Aralık artırım olasılığını %90'ın üzerine taşıdı; dolar endeksi Nisan 2025'ten beri en yüksek seviyeye çıkarken 10 yıllık getiri %5 civarında kaldı. Ons altın %9,3 düşüşle 3.524 $'a indi (14 ayın en düşüğü), IAU %9,2, SLV %16,5 geriledi. Bakır fiyatının LME'de yedi ayın dibine inmesiyle COPX %18,8 kaybetti.",
+        "Dolar/TL %0,4 artışla 50,54'e çıktı; kurdaki bu sınırlı artış kayıpları çok az hafifletti. TL bazında SPY yaklaşık %8,3, eşit ağırlıklı portföy ortalaması yaklaşık %15,5 kaybettirdi; Credo TL'de %24,0, AMD %19,9 düşerken en az kaybeden AGNG oldu (-%5,2). Çeşitlendirme bu hafta neredeyse hiç çalışmadı: AI hisselerindeki çöküşe yükselen faiz ve güçlenen dolar eşlik edince altın, gümüş ve bakır da aynı yönde, hatta bazıları hisselerden sert düştü. Görece koruma yalnızca sağlık tarafından (AGNG, XBI) geldi. Bu tablo, portföyün AI altyapısı ve metaller ağırlığının 'yükselen reel faiz + risk iştahında çöküş' senaryosuna karşı ortak bir zaafı olduğunu gösteriyor."
+      ],
+      "highlights": [
+        "Nvidia: 3. çeyrekte 115,8 milyar $ ile rekor gelir açıkladı ve beklentileri yükseltti; ancak yönetim kurulu Jensen Huang'ın geri dönüşünü reddetti, geçici CEO Colette Kress Çin'e H200 satışlarını durdurdu, Moody's kredi görünümünü pozitiften durağana çekti. Kaliforniya Başsavcılığı Çin bağlantıları ve yatırımcıların yanıltılmış olabileceği iddiasıyla celp gönderdi; cuma günü olası SEC muhasebe incelemesi haberleriyle hisse yaklaşık %14 düştü.",
+        "AMD: Hafta %20,3 geriledi. Hunterbrook'un, AMD ürünlerini kara listedeki bir Çinli sunucu üreticisiyle ilişkilendiren açığa satış raporu perşembe %7,7, cuma %13,3'lük düşüşlerin başlıca nedeni oldu. Çarşamba ise OpenAI'ın AMD GPU IP'sinde %14'e varan verim artışı açıklaması ve Core Scientific'in Teksas veri merkezinde ana kiracılık haberiyle hisse %5,3 yükselmişti.",
+        "Anthropic: 83 $'dan fiyatlanan halka arzla 81,3 milyar $ toplayarak tarihin en büyük halka arzını yaptı (yaklaşık 1,41 trilyon $ değerleme). İlk gün %17 yükselen hisse cuma %9 civarı düştü; Asya'da SoftBank %15 geriledi, Tayvan borsası on yılların en kötü haftasını yaşadı.",
+        "Vertiv ve Credo: Vertiv, Infineon ile üç yıllık güç yarı iletkeni tedarik anlaşması ve Solenis ile sıvı soğutma ortaklığı duyurdu; Evercore 325 $ hedefini korudu, buna rağmen hisse %18,1 düştü. Credo, Marvell ile kablo teknolojisi patent davasını uzlaşmayla kapattı; yine de haftayı %24,3 kayıpla bitirdi.",
+        "AGNG holdingleri: Eli Lilly, Calytrix Bio'yu 1,5 milyar $'a kadar nakitle alıyor, Stipple Bio ile 5,9 milyar $'lık onkoloji ortaklığı kurdu ve Pennsylvania'da 3,5 milyar $'lık obezite ilacı fabrikasının inşasına başladı. Merck üç Faz 3 kan kanseri çalışmasını (nemtabrutinib) durdurdu, ancak sac-TMT mide-yemek borusu kanserinde Faz 3'te genel sağkalım hedefine ulaştı. CVS'nin GLP-1 fiyat baskısı raporu sektör için olumsuz bir not oldu.",
+        "Metaller: Fed tutanakları sonrası altın 3.700 $'ın altını gördü; Tudor, Druckenmiller'ın ardından bakır madencilerini satıp altın ve gümüş pozisyonunu artırdı. UBS bakırdaki satışın uzun vadede fırsat olabileceğini, LME'de 12.000 $/ton seviyesini teknik destek olarak gördüğünü belirtti."
+      ],
+      "nextWeek": [
+        "24 Kasım Salı, ABD kapanış sonrası (TR saatiyle 25 Kasım gece): Dell 3. çeyrek (FY27) bilançosu. Beklenti hisse başı ~6,63 $ ve ~50,6 milyar $ gelir; 95 milyar $'lık AI sunucu siparişinin gelire dönüşüp dönüşmediği, AI harcamasına dair kaygıların ortasında DELL'in yanı sıra Vertiv, Credo, AMD ve SMH/SOXX için de önemli bir sinyal olacak.",
+        "24 Kasım Salı: ABD Conference Board tüketici güveni (beklenti 92,0, önceki 91,7). Hisse satışının tüketiciye yansıyıp yansımadığını gösterecek.",
+        "25 Kasım Çarşamba: ABD dayanıklı mal siparişleri (beklenti %0,0, önceki %1,9) ve haftalık işsizlik başvuruları (önceki 203 bin). Güçlü veri, 9 Aralık Fed toplantısında faiz artırımı beklentisini pekiştirerek altın (IAU), gümüş (SLV) ve büyüme hisselerine baskı yapabilir.",
+        "26 Kasım Perşembe ABD piyasaları Şükran Günü nedeniyle kapalı, 27 Kasım Cuma yarım gün. Düşük işlem hacmi, zaten yüksek olan oynaklığı (VIX 30'un üzerinde) büyütebilir.",
+        "Bir sonraki hafta için erken not: 1 Aralık'ta Credo bilançosu (beklenti hisse başı 1,31 $, gelir ~542 milyon $) ve ISM imalat endeksi; 4 Aralık'ta Kasım istihdam raporu."
+      ],
+      "watch": [
+        "Fed'in Aralık'ta faiz artırması neredeyse tamamen fiyatlanmış durumda; 50 baz puan ya da 2027 için daha sert bir sinyal, hem AI hisselerini hem de altın/gümüşü aynı anda baskılamayı sürdürebilir.",
+        "Nvidia ve AMD'deki hukuki riskler (Kaliforniya celbi, olası SEC incelemesi, Çin bağlantılı açığa satış iddiaları) ve genişleyen ihracat kısıtlamaları, SMH/SOXX'taki en büyük ağırlıklar üzerinden portföyü doğrudan etkiliyor; yeni haber akışı ani hareketlere yol açabilir.",
+        "AI altyapı talebine dair sorgulama: Anthropic'in halka arz sonrası düşüşü, Google'ın çip sevkiyatlarını kısacağına dair doğrulanmamış haberler ve Trump'ın yurt dışında veri merkezi kuran şirketlere vergi tehdidi, Dell, Vertiv ve Credo için değerleme baskısını uzatabilir.",
+        "Kurumsal 13F verisinde (30 Eylül itibarıyla) Capital Research'ün Credo pozisyonunu yaklaşık 4,2 katına, Fidelity'nin AMD pozisyonunu iki katına çıkardığı görülüyor; bu fonların sert düşüşte nasıl davrandığı bir sonraki dönem açıklamalarında izlenmeli."
+      ]
     },
     {
-     "t": "SMH",
-     "pct": 10.0
+      "id": "2026-W46",
+      "weekEnd": "2026-11-13",
+      "range": "9–13 Kasım 2026",
+      "publishedAt": "2026-11-13T22:40:40Z",
+      "title": "Nvidia'da Huang şoku AMD'yi uçurdu, altın 4 gün üst üste düştü",
+      "movers": [
+        {
+          "t": "AMD",
+          "pct": 18.5
+        },
+        {
+          "t": "VRT",
+          "pct": 10.49
+        },
+        {
+          "t": "CRDO",
+          "pct": 9.39
+        },
+        {
+          "t": "SOXX",
+          "pct": 9.12
+        },
+        {
+          "t": "SMH",
+          "pct": 4.68
+        },
+        {
+          "t": "ASML",
+          "pct": 4.52
+        },
+        {
+          "t": "DELL",
+          "pct": 4.48
+        },
+        {
+          "t": "AGNG",
+          "pct": 2.18
+        },
+        {
+          "t": "XBI",
+          "pct": -0.74
+        },
+        {
+          "t": "COPX",
+          "pct": -2.79
+        },
+        {
+          "t": "IAU",
+          "pct": -4.63
+        },
+        {
+          "t": "SLV",
+          "pct": -5.82
+        }
+      ],
+      "summary": [
+        "Geçen haftaki sert satışın ardından çipler toparlandı ama haftanın hikâyesi Nvidia'daki liderlik krizi oldu. Kurucu CEO Jensen Huang hakkında başlatılan soruşturma, 12 Kasım'da istifasıyla sonuçlandı; yatırımcılar bu boşluğun rakiplere yarayacağını fiyatladı. 12 enstrümanın 8'i artıda kapattı: en iyisi %18,5 ile AMD, en kötüsü %5,8 kayıpla gümüş (SLV) oldu. S&P 500 (SPY) haftayı %2,4 artıyla kapatırken eşit ağırlıklı portföy ortalaması yaklaşık %4,1 yükseldi; yani endeksin yaklaşık 1,7 puan önüne geçildi. Ancak haftanın son iki günü yarı iletkenlerde kâr realizasyonu geldi ve kazançların bir kısmı geri verildi.",
+        "Yarı iletkenlerde ayrışma belirgindi: Nvidia'nın ağırlığı yüksek olan SMH %4,7 ile sınırlı kalırken SOXX %9,1 kazandı. AMD, Oppenheimer ve William Blair'in not artışları, Google Cloud anlaşması ve Nvidia'dan kayacağı düşünülen talep beklentisiyle perşembe 582 $'a kadar çıktı; cuma %8,6 düşse de haftayı %18,5 artıda bitirdi. ASML %4,5 yükseldi. AI altyapı tarafında Vertiv %10,5, Credo %9,4, Dell %4,5 kazandı; CoreWeave'in 2026 gelir tahminini yükseltmesi çarşamba günü veri merkezi tedarikçilerinde güçlü bir alım getirdi (Dell o gün %12,9 yükseldi), ama hafta sonuna doğru veri merkezi projelerine yönelik siyasi tepki ve SoftBank'ın güç ekipmanı değer düşüklüğü kaygıları geri döndü. Biyotekte XBI %0,7 geriledi; AGNG ise Eli Lilly'nin satış tahminini yükseltmesi ve Merck'teki olumlu klinik/düzenleyici haberlerle %2,2 kazandı. Değerli metaller haftanın kaybedeni oldu: ABD'de Ekim TÜFE'si beklentinin üzerinde gelince (aylık %0,4; çekirdek %0,3, beklenti %0,2) ve Fed Guvernörü Waller Aralık'ta faiz artırımını, hatta 50 baz puanı açıkça gündeme getirince tahvil getirileri ve dolar yükseldi; ons altın dört gün üst üste düşerek %4,9 kayıpla 3.879 $'a indi. IAU %4,6, SLV %5,8 geriledi. Bakır madencileri (COPX) %2,8 kaybetti.",
+        "Dolar/TL %0,5 yükselerek 50,36'ya çıktı. TL bazında SPY yaklaşık %2,9, eşit ağırlıklı portföy ortalaması yaklaşık %4,6 kazandırdı; AMD TL'de %19,0, Vertiv %11,0 getirirken gümüş %5,4, altın fonu %4,2 kaybettirdi. Çeşitlendirme bu hafta geçen haftanın tersine çalıştı: hisse tarafı toparlanırken metaller, faiz artırımı beklentisinin güçlenmesiyle aşağı yönlü ayrıştı. Bu tablo, altın ve gümüşün her ortamda değil, özellikle faiz beklentisi sabitken ya da düşerken hisselere karşı tampon olduğunu hatırlatıyor; reel faizler yükselirken iki taraf aynı anda da zayıflayabilir."
+      ],
+      "highlights": [
+        "Nvidia: Jensen Huang, bir Çin istihbaratı bağlantılı olduğu iddia edilen kişiyle ilişkisine dair soruşturmanın ardından 12 Kasım'da istifa etti; CFO Colette Kress geçici CEO, Harvey C. Jones yönetim kurulu başkanı oldu. 11–12 Kasım'da 9 kurum Nvidia notunu düşürdü (Bernstein, Evercore, Baird, KeyBanc, Oppenheimer vb.); hedef fiyatlar çoğunlukla 300–500 $ bandından 180–280 $ bandına çekildi. Skandal, Çin'e gelişmiş çip ihracatına ek kısıtlama tartışmasını da yeniden alevlendirdi.",
+        "AMD: Hafta %18,5 yükseldi. Oppenheimer notu 'Outperform'a çekip 600 $ hedef verdi, William Blair da 'Outperform'a yükseltti; BofA hedefini 650 $'dan 700 $'a çıkardı. 5. nesil EPYC işlemcilerin Google Cloud TPU altyapısında kullanılması ve DRAM kullanımını yarıya indiren yeni yazılım/donanım çözümü haftanın şirket haberleri oldu.",
+        "Vertiv: Yıllık temettüsünü %60 artırarak hisse başına 0,25 $'dan 0,40 $'a çıkardı (çeyreklik 0,10 $, 17 Aralık'ta ödenecek); 1,45 milyar $'lık UtilityInnovation Group satın alımını tamamladı ve Infineon ile yeni yarı iletken tedarik anlaşması imzaladı.",
+        "AI talebine dair veriler güçlü kaldı: CoreWeave 2026 gelir ve faaliyet kârı tahminini yükseltip yatırım bütçesini artırdı; TSMC'nin Ekim satışları hem aylık hem yıllık bazda arttı. Bu iki haber, çarşamba günkü çip rallisinin ana tetikleyicisi oldu.",
+        "Sağlık: Eli Lilly 2026 satış tahminini 92 milyar $'a kadar yükseltti ve 3,4 milyar $'lık yeni üretim tesisinin temelini attı; Merck'in efinopegdutide adayı MASH'te Faz 2'de olumlu sonuç verdi, ENFLONSIA aşısı için AB'de olumlu CHMP görüşü çıktı. FDA'nın GLP-1 ürünlerine görme kaybı uyarısı eklemesi Lilly ve Novo hisselerini etkilemedi.",
+        "Bakır: Teck'in Kanada'daki Highland Valley Copper madenindeki grev genişleyerek limana uzandı; Hudbay ise Copper Mountain'daki iyileşmeyle maliyet beklentisini düşürdü. Buna rağmen faiz kaygısı ağır bastı ve COPX haftayı %2,8 ekside kapattı."
+      ],
+      "nextWeek": [
+        "17 Kasım Salı, ABD piyasa kapanışı sonrası (TR saatiyle 18 Kasım gece 00:20 civarı): Nvidia 3. çeyrek bilançosu. Huang sonrası ilk sınav; gelir beklentisi yaklaşık 111 milyar $. SMH ve SOXX'taki en büyük ağırlıklardan biri olduğu için doğrudan, AMD, ASML, Credo, Vertiv ve Dell için ise AI harcama sinyali olarak dolaylı önemli.",
+        "17 Kasım Salı: ABD Ekim perakende satışları. Tüketimdeki güç, Aralık faiz artırımı beklentisini besleyebilir; altın (IAU), gümüş (SLV) ve değerlemesi yüksek büyüme hisseleri için önemli.",
+        "18 Kasım Çarşamba: FOMC toplantı tutanakları. Waller'ın 50 baz puan açıklamasının ardından kurulda ne kadar geniş bir artırım eğilimi olduğu görülecek; metaller ve çip ETF'leri faiz yoluna duyarlı.",
+        "19–20 Kasım: Haftalık işsizlik başvuruları ve Michigan tüketici güveni (nihai; beklenti 51). Enflasyon beklentisi bileşeni Fed fiyatlamasını etkileyebilir.",
+        "23 Kasım Pazartesi (hafta sonrası): Dell bilançosu; 30 Kasım'da Credo. Nvidia'nın mesajı, bu iki AI altyapı hissesinin bilanço öncesi seyrini belirleyecek."
+      ],
+      "watch": [
+        "Nvidia belirsizliği iki yönlü: liderlik boşluğu ve olası yeni ihracat kısıtlamaları SMH/SOXX'u baskılayabilir; aynı gelişme AMD'ye talep kayması beklentisi yaratıyor. AMD'nin bir haftada %18,5 yükselip cuma %8,6 geri vermesi oynaklığın çok yüksek olduğunu gösteriyor.",
+        "Fed artık faiz indirimi değil artırımı tartışıyor. Aralık'ta 50 baz puanlık bir artırım ihtimali hem altın/gümüş hem de yüksek değerlemeli AI hisseleri için aynı anda olumsuz olabilir; bu, portföydeki çeşitlendirmenin tampon etkisini zayıflatır.",
+        "Veri merkezlerine yönelik siyasi ve yerel tepki (ara seçim sonrası oylamalar, SoftBank'ın Ohio projesini yeniden değerlendirmesi) Vertiv, Dell ve Credo için talep tarafındaki en önemli risk olmaya devam ediyor.",
+        "13F: Fidelity (FMR) 3. çeyrekte AMD payını %108,5 artırarak 53,3 milyon hisseye (yaklaşık 29,5 milyar $) çıkardı; Capital Research Global Investors da Credo payını %324 artırdı. Büyük kurumların AI tedarikçilerine ilgisi güçlü, ama bu veriler 30 Eylül itibarıyla ve son oynaklığı yansıtmıyor."
+      ]
     },
     {
-     "t": "COPX",
-     "pct": 8.89
+      "id": "2026-W45",
+      "weekEnd": "2026-11-06",
+      "range": "2–6 Kasım 2026",
+      "publishedAt": "2026-11-06T22:47:37Z",
+      "title": "Seçim sonrası AI satışı: çipler 2020'den beri en kötü günü yaşadı",
+      "movers": [
+        {
+          "t": "SLV",
+          "pct": 5.11
+        },
+        {
+          "t": "IAU",
+          "pct": 4.76
+        },
+        {
+          "t": "AGNG",
+          "pct": 1.97
+        },
+        {
+          "t": "COPX",
+          "pct": -0.92
+        },
+        {
+          "t": "XBI",
+          "pct": -2.42
+        },
+        {
+          "t": "ASML",
+          "pct": -9.01
+        },
+        {
+          "t": "AMD",
+          "pct": -11.05
+        },
+        {
+          "t": "SMH",
+          "pct": -11.25
+        },
+        {
+          "t": "SOXX",
+          "pct": -13.13
+        },
+        {
+          "t": "CRDO",
+          "pct": -20.28
+        },
+        {
+          "t": "VRT",
+          "pct": -21.35
+        },
+        {
+          "t": "DELL",
+          "pct": -22.56
+        }
+      ],
+      "summary": [
+        "Haftanın tek konusu ABD ara seçimleri sonrası AI ve çip hisselerindeki sert satış oldu. Demokratların Kongre'nin iki kanadını da kazanması ve veri merkezi projelerinin oylamalarda büyük ölçüde reddedilmesi çarşamba günü veri merkezi tedarikçilerini vurdu; perşembe ise satış tüm çip sektörüne yayıldı ve PHLX Yarı İletken Endeksi %12,25 düşerek Mart 2020'den bu yana en kötü gününü yaşadı. Cuma günü güçlü istihdam verisiyle kısmi bir tepki alımı geldi ama haftayı kurtarmaya yetmedi. 12 enstrümanın yalnızca 3'ü artıda kapattı: en iyisi %5,1 ile gümüş (SLV), en kötüsü %22,6 kayıpla Dell oldu. S&P 500 (SPY) haftayı %2,7 eksi kapatırken eşit ağırlıklı portföy ortalaması yaklaşık %8,3 geriledi; yani endeksin yaklaşık 5,6 puan gerisinde kalındı.",
+        "AI altyapısı tarafı haftanın en ağır kaybını yaşadı: Dell %22,6, Vertiv %21,4, Credo %20,3 düştü. Üçü de çarşamba ve perşembe günlerinde üst üste çift haneli ya da çift haneye yakın kayıplar verdi (Vertiv çarşamba yaklaşık %13, perşembe yaklaşık %14; Dell sırasıyla yaklaşık %10 ve %14; Credo yaklaşık %11 ve %17). Satışın arkasında seçimle gelen düzenleme kaygısı (veri merkezi inşaatının yavaşlayabileceği endişesi), yılın en çok kazandıranlarında kâr realizasyonu ve yüksek değerlemeler bir arada gösteriliyor. Yarı iletkenlerde SOXX %13,1, SMH %11,3, AMD %11,1, ASML %9,0 kaybetti. AMD'nin rekor çeyrek sonuçları (gelir %45 artışla 13,38 milyar $, veri merkezi %97 artışla 8,5 milyar $) salı akşamı gelse de perşembe hisse %15'in üzerinde düştü; cuma %11 toparlandı. Biyotekte XBI %2,4 geriledi (perşembe yaklaşık %6 düştü, Moderna'nın grip aşısı onayı ve güçlü çeyreği kısmen destek verdi); AGNG ise %2,0 artıyla sağlık tarafında ayrıştı. Metaller haftanın kazananı oldu: seçim sonuçlarının geldiği çarşamba ons altın tek günde %4,1 yükseldi ve haftayı %4,8 artıyla 4.072 $'da kapattı; IAU %4,8, SLV %5,1 kazandı. Bakır madencileri (COPX) %0,9 ile sınırlı kayıpla dalgalı bir hafta geçirdi.",
+        "Dolar/TL %0,4 yükselerek 50,14'e çıktı. TL bazında SPY yaklaşık %2,3, eşit ağırlıklı portföy ortalaması ise yaklaşık %8,0 kaybettirdi; gümüş TL'de %5,6, altın fonu %5,2 kazandırırken Dell %22,2, Vertiv %21,0 kaybettirdi. Çeşitlendirme bu hafta önceki iki haftanın aksine işe yaradı: Fed'in Aralık'ta faiz artırabileceği beklentisi sürse de altın ve gümüş, hisse satışının en sert olduğu günlerde yükselerek gerçek bir tampon oldu; sağlık tarafı (AGNG) da artıda kaldı. Yine de portföyün yarısından fazlasının AI temasına bağlı olması, tek bir siyasi olayın ortalamayı endeksin çok altına çekebildiğini gösterdi."
+      ],
+      "highlights": [
+        "Çip sektöründe tarihi gün: PHLX Yarı İletken Endeksi 5 Kasım'da %12,25 düşerek Mart 2020'den bu yana en büyük günlük kaybını yaşadı; SOXX %12,2, SMH %11,2, Micron %17,5 geriledi. Aynı gün S&P 500 %4'ün üzerinde, Nasdaq %5,5 düştü ve piyasa değerinden yaklaşık 3 trilyon $ silindi.",
+        "Veri merkezi oylamaları: Ara seçimlerde Demokratlar iki meclisi de kazanırken, veri merkezi projeleriyle ilgili yerel oylamaların biri hariç tamamında seçmen projelere karşı çıktı. Goldman Sachs, ABD'de planlanan veri merkezi kapasitesinin yaklaşık %45'inin yeni seçilen valilerin olası kısıtlamalarıyla karşılaşabileceğini tahmin ediyor.",
+        "AMD: 3. çeyrek geliri yıllık %45 artışla 13,38 milyar $'a, veri merkezi geliri %97 artışla 8,5 milyar $'a çıktı; oyun gelirleri ise yaklaşık %40 düştü. Sonuçlar beklentiyi aşsa da hisse sektör satışıyla haftayı %11,1 eksi kapattı.",
+        "Marvell, optik bileşen üreticisi Lumentum'u tamamı hisseyle yaklaşık 115 milyar $'a satın alacağını açıkladı; seyrelme ve finansman kaygısıyla Marvell hissesi pazartesi %13 düştü. Haftanın başındaki bu satış, sektördeki gerginliğin ilk işaretiydi.",
+        "Moderna: FDA mRNA tabanlı mevsimsel grip aşısını 50 yaş üstü için onayladı; şirket 3. çeyrekte beklentileri aşıp kâra geçti ve 2026 gelir büyüme beklentisini %15–25'e yükseltti. Hisse haftayı yaklaşık %15 artıda kapattı (XBI holdingi).",
+        "Novo Nordisk Wegovy hapının güçlü satışlarıyla 3. çeyrekte beklentileri aşıp yıllık görünümünü yükseltti; Eli Lilly ise Hims & Hers ile obezite ilaçlarına erişim ortaklığı kurdu (ikisi de AGNG holdingi). Not: SOXX bu hafta 3'e 1 pay bölünmesi yaptı; fiyatın yaklaşık üçte birine inmesi kayıp değildir, haftalık getiri bölünmeye göre düzeltilerek hesaplandı."
+      ],
+      "nextWeek": [
+        "10 Kasım Salı 16:30 TSİ – ABD Ekim enflasyonu (TÜFE): Cuma günkü güçlü istihdam verisi (165 bin yeni iş, işsizlik %4,1) Aralık'ta faiz artırımı beklentisini güçlendirdi; yüksek bir TÜFE hem büyüme hisselerine (SMH, SOXX, AMD) hem de faiz getirmeyen altın ve gümüşe (IAU, SLV) baskı yapabilir.",
+        "10 Kasım Salı (kapanış sonrası) – CoreWeave bilançosu: AI bulut kiralama tarafındaki harcama iştahı, seçim sonrası sorgulanan veri merkezi yatırımlarının ilk testi; Vertiv, Dell, Credo ve AMD için yön verici olabilir.",
+        "12 Kasım Perşembe (kapanış sonrası) – Applied Materials (beklenti HBK ~4,06 $) ve Cisco (~1,15 $) bilançoları: Çip ekipmanı siparişleri ASML ve çip fonları (SMH, SOXX) için, Cisco'nun AI ağ talebi ise Credo için önemli. Aynı gün Nebius (açılış öncesi) ve Cerebras (kapanış sonrası) da sonuç açıklıyor.",
+        "12 Kasım Perşembe – Hudbay Minerals (COPX holdingi, beklenti HBK ~0,36 $) ve Twist Bioscience (XBI holdingi) bilançoları; ayrıca haftalık işsizlik başvuruları (önceki 189 bin).",
+        "13 Kasım Cuma 16:30 TSİ – ABD Ekim üretici fiyatları (ÜFE): TÜFE ile birlikte Fed'in Aralık kararına dair beklentiyi şekillendirecek; metaller ve faize duyarlı büyüme hisseleri için önemli.",
+        "17 Kasım Salı (bir sonraki hafta) – Nvidia bilançosu: SMH ve SOXX'un en büyük holdinglerinden biri; seçim sonrası AI talebine dair en kritik veri olacak, hafta boyunca beklenti fiyatlaması görülebilir."
+      ],
+      "watch": [
+        "Düzenleme riski: Yeni Kongre ve valilerin veri merkezi inşaatına getirebileceği kısıtlamalar netleşene kadar Vertiv, Dell ve Credo'da oynaklık yüksek kalabilir; bu üç hisse 52 haftalık zirvelerinin %45–61 altında.",
+        "Fed ve faizler: 10 yıllık ABD tahvil faizi %4,86'ya çıktı ve piyasa Aralık'ta artırımı ağırlıklı olarak fiyatlıyor. Bu hafta altın bu baskıya rağmen yükseldi; ancak enflasyon verisi sürpriz yaparsa metallerdeki tampon etkisi zayıflayabilir.",
+        "Yoğunlaşma: Portföyün 12 enstrümanından 7'si (SMH, SOXX, AMD, ASML, CRDO, VRT, DELL) AI temasına bağlı ve bu hafta hepsi aynı yönde %9–23 düştü. Cuma günkü tepki alımının kalıcı olup olmadığı ve sert günlerin tekrarlanıp tekrarlanmadığı izlenmeli."
+      ]
     },
     {
-     "t": "SOXX",
-     "pct": 8.65
+      "id": "2026-W44",
+      "weekEnd": "2026-10-30",
+      "range": "26–30 Ekim 2026",
+      "publishedAt": "2026-10-30T22:42:30Z",
+      "title": "Vertiv %20 uçtu; Intel'in cuma çöküşü çip kazançlarını sildi",
+      "movers": [
+        {
+          "t": "VRT",
+          "pct": 19.69
+        },
+        {
+          "t": "XBI",
+          "pct": 4.25
+        },
+        {
+          "t": "CRDO",
+          "pct": 2.56
+        },
+        {
+          "t": "AGNG",
+          "pct": 2.4
+        },
+        {
+          "t": "ASML",
+          "pct": -0.42
+        },
+        {
+          "t": "SMH",
+          "pct": -0.83
+        },
+        {
+          "t": "SOXX",
+          "pct": -1.4
+        },
+        {
+          "t": "COPX",
+          "pct": -1.74
+        },
+        {
+          "t": "AMD",
+          "pct": -2.25
+        },
+        {
+          "t": "IAU",
+          "pct": -2.94
+        },
+        {
+          "t": "DELL",
+          "pct": -7.12
+        },
+        {
+          "t": "SLV",
+          "pct": -8.52
+        }
+      ],
+      "summary": [
+        "Hafta iki ayrı parçadan oluştu. Pazartesiden perşembeye AI tarafı güçlü bir toparlanma yaşadı: perşembe kapanışında SMH %6,5, SOXX %7,5, AMD %9,6, Vertiv %26,6 artıdaydı. Cuma günü ise Intel'in nakit yakacağını açıklamasıyla hissenin tarihinin en sert günlük düşüşünü (yaklaşık %29) yaşaması küresel bir çip satışını tetikledi; Amazon'un gelecek yıl için daha yüksek yatırım harcaması sinyali de AI harcamalarının finansmanı kaygısını yeniden alevlendirdi. Sonuçta 12 enstrümanın 4'ü artıda kapattı. En iyisi %19,7 ile Vertiv, en kötüsü %8,5 kayıpla gümüş (SLV) oldu. S&P 500 (SPY) haftayı %0,6 eksi kapatırken eşit ağırlıklı portföy ortalaması yaklaşık %0,3 artıda kaldı; yani endeksin yaklaşık 0,9 puan önünde bitirildi, bunun büyük kısmı Vertiv'den geldi.",
+        "Yarı iletkenlerde cuma tek başına haftayı belirledi: SOXX o gün %8,2, SMH %6,9, AMD %10,8, ASML %6,6 düştü; haftalık bazda SMH %0,8, SOXX %1,4, AMD %2,3, ASML %0,4 ekside kaldı. Talep tarafındaki haberler (SK Hynix'in rekor kârı, Meta'nın AI finansmanı için büyük kaynak araması, Nvidia–Anthropic veri merkezi kredisi) olumluydu; satışın kaynağı Intel'e özgü sorunlar ve sektörün yüksek değerlemesiydi. AI altyapısında ayrışma belirgindi: Vertiv, organik siparişlerini iki katından fazla artırdığı ve yıllık beklentisini yükselttiği güçlü 3. çeyrekle çarşamba %16,5 yükseldi; cuma %5,4 düşse de haftanın açık ara lideri oldu. Dell ise salı %7,5 yükseldikten sonra Intel'in zayıf PC talebi uyarısıyla cuma %10,8 düşüp haftayı %7,1 eksi kapattı. Credo salı %10,8'lik sıçramanın ardından cuma %8,6 geriledi ama haftayı %2,6 artıda bitirdi. Biyotekte XBI %4,3, AGNG %2,4 yükseldi; Eli Lilly'nin %39'luk gelir artışı ve cuma günü savunmacı sektörlere yönelim sağlığı destekledi. Metallerde tablo zayıftı: Fed faizi %3,75–4,00'te tuttu ama iki üye artırım yönünde oy kullandı ve piyasa Aralık'ta artırımı büyük olasılık olarak fiyatlıyor. Bu, faiz getirmeyen metallere baskı yaptı: ons altın %3,2 düşerek 3.884 $'a indi (IAU −%2,9, cuma 52 haftanın en düşüğünü gördü), gümüş %8,5 kaybetti. Bakır madencileri (COPX) perşembeye kadar %3,8 artıdayken cuma %5,4 düşerek haftayı %1,7 eksi kapattı.",
+        "Dolar/TL %0,5 yükselerek 49,95'e çıktı. TL bazında SPY yaklaşık yatay (−%0,04), eşit ağırlıklı portföy ortalaması ise yaklaşık %0,8 artıda; Vertiv TL'de %20,3, XBI %4,8 kazandırırken gümüş %8,0, Dell %6,6 kaybettirdi. Çeşitlendirme bu hafta yine kısmen çalıştı: cuma günkü çip satışında sağlık tarafı (AGNG cuma da artıda kapattı) tampon görevi gördü. Altın ise Fed'in sıkı duruşu nedeniyle üst üste ikinci hafta koruma sağlamadı ve AI satışıyla aynı gün düştü. Portföyün AI'a bağlı yarısında kayıpların yine tek bir günde toplandığı, ancak şirkete özgü güçlü bir sonuçla (Vertiv) bunun dengelenebildiği görüldü."
+      ],
+      "highlights": [
+        "Vertiv: 3. çeyrekte net satışlar %61 artışla 4,31 milyar $'a, düzeltilmiş hisse başı kâr %78 artışla 2,21 $'a çıktı; organik siparişler iki katından fazla arttı. 2026 satış beklentisi 650 milyon $ yükseltilerek 14,45–14,85 milyar $'a çekildi; hisse çarşamba %16,5 yükseldi.",
+        "Intel: Zayıf PC pazarı, üretim sorunları ve yüksek yatırım harcaması nedeniyle bu yıl nakit yakacağını açıkladı; hisse cuma yaklaşık %29 düşerek tarihinin en kötü gününü yaşadı ve SOXX'u %8,2, SMH'ı %6,9 aşağı çekti.",
+        "AMD ve Dell: Cuma günü ikisi de %10,8 düştü. AMD perşembe kapanışında haftalık %9,6 artıdaydı; Dell'de ise Intel'in PC uyarısı sunucu ve PC tarafına doğrudan yansıdı (HP de yaklaşık %9 geriledi).",
+        "Eli Lilly (AGNG/XBI tarafı): 3. çeyrek geliri Mounjaro ve Zepbound talebiyle %39 artarak 24,4 milyar $'a ulaştı; Biogen de gelirini %11 artırdı. Cuma günü sağlık sektörü yükselen az sayıdaki gruptan biriydi.",
+        "Fed: Faiz 10-2 oyla %3,75–4,00'te sabit tutuldu; Lisa Cook ve Beth Hammack 25 baz puan artırım istedi. Vadeli piyasalar Aralık toplantısında artırım olasılığını yaklaşık %83 olarak fiyatladı; bu, altın ve gümüş üzerindeki baskının temel nedeni oldu.",
+        "Bakır: Teck'in Kanada'daki en büyük bakır madeni Highland Valley'de grev başladı; arz tarafını destekleyen bu habere rağmen COPX cuma genel satışa katılarak %5,4 düştü."
+      ],
+      "nextWeek": [
+        "2 Kasım (Pzt): ABD ISM imalat endeksi (önceki 54,5) — COPX, SMH/SOXX ve metaller için büyüme sinyali; güçlü veri Fed artırım beklentisini de besleyebilir.",
+        "3 Kasım (Salı): AMD 3. çeyrek bilançosu (kapanış sonrası) — cuma %10,8 düşen AMD ve ağırlığı yüksek olduğu SMH/SOXX için haftanın ana olayı; Intel sonrası veri merkezi ve PC talebine dair yorumlar kritik.",
+        "3 Kasım (Salı): ABD ara seçimleri ve Türkiye Ekim enflasyonu — seçim sonucu sağlık politikası (XBI, AGNG) ve genel risk iştahı açısından, TÜFE ise TL ve TCMB beklentileri açısından önemli.",
+        "4 Kasım (Çarş): Novo Nordisk bilançosu, ISM hizmet ve ADP istihdamı; Hudbay Minerals bilançosu — Novo AGNG/XBI tarafındaki obezite ilacı rekabeti için, Hudbay COPX için izlenecek.",
+        "6 Kasım (Cuma): ABD tarım dışı istihdam ve işsizlik oranı (önceki 29 bin, %4,2) ile Moderna bilançosu — istihdam verisi Aralık faiz artırımı olasılığını ve dolayısıyla altın/gümüşü doğrudan etkileyebilir."
+      ],
+      "watch": [
+        "Faiz artırımı riski: Fed'de iki üyenin artırım yönünde oy kullanması ve piyasanın Aralık'ı büyük olasılıkla fiyatlaması hem yüksek değerlemeli AI hisselerini hem de altın/gümüşü aynı anda baskılıyor; iki koruma ayağının birlikte zayıflaması çeşitlendirmeyi sınırlıyor.",
+        "Değerli metallerde dip arayışı: IAU cuma 52 haftanın en düşüğünü gördü, SLV 52 haftalık dibine (42,51 $) yaklaşık %5 uzaklıkta; ons altın 4.000 $'ın altında kalıcılaşıyor.",
+        "Yoğunlaşma riski: Portföyün yarıdan fazlası AI temasına bağlı ve son iki haftada kayıplar tek günlere (23 Ekim perşembe, 30 Ekim cuma) yığıldı. AMD bilançosu bu kırılganlığı yeniden test edecek.",
+        "Vertiv'in sert yükselişi: Hisse bir haftada %20 değer kazandı ve portföy içindeki ağırlığı kendiliğinden arttı; cuma günkü %5,4'lük geri çekilme, güçlü sonuca rağmen sektör satışlarından etkilenebildiğini gösterdi."
+      ]
     },
     {
-     "t": "VRT",
-     "pct": 7.5
+      "id": "2026-W43",
+      "weekEnd": "2026-10-23",
+      "range": "19–23 Ekim 2026",
+      "publishedAt": "2026-10-23T22:40:14Z",
+      "title": "Meta'nın harcama planı AI'ı yine vurdu; sağlık öne çıktı, Credo %13 düştü",
+      "movers": [
+        {
+          "t": "XBI",
+          "pct": 3.62
+        },
+        {
+          "t": "AGNG",
+          "pct": 3.23
+        },
+        {
+          "t": "DELL",
+          "pct": 1.05
+        },
+        {
+          "t": "AMD",
+          "pct": -2.26
+        },
+        {
+          "t": "SMH",
+          "pct": -2.33
+        },
+        {
+          "t": "SOXX",
+          "pct": -3.08
+        },
+        {
+          "t": "IAU",
+          "pct": -4.07
+        },
+        {
+          "t": "ASML",
+          "pct": -4.25
+        },
+        {
+          "t": "SLV",
+          "pct": -5.42
+        },
+        {
+          "t": "VRT",
+          "pct": -5.86
+        },
+        {
+          "t": "COPX",
+          "pct": -8.61
+        },
+        {
+          "t": "CRDO",
+          "pct": -13.21
+        }
+      ],
+      "summary": [
+        "Hafta, ilk üç gün toparlanma ile başladı ama perşembe günü sert bir satışla bozuldu. Meta'nın 3. çeyrek sonuçlarında yapay zekâ harcamalarını daha da artırma planı ve bunun nasıl finanse edileceği sorusu, İran kaynaklı petrol yükselişiyle aynı güne denk geldi; Nasdaq 100 perşembe yaklaşık %2,9 düşerek dört ayın en kötü gününü yaşadı. 12 enstrümanın 3'ü artıda kapattı: en iyisi %3,6 ile XBI, onu %3,2 ile AGNG izledi. En kötüsü %13,2 kayıpla Credo oldu. S&P 500 (SPY) haftayı yalnızca %0,4 eksi kapatırken eşit ağırlıklı portföy ortalaması yaklaşık %3,4 geriledi; yani endeksin yaklaşık 3 puan gerisinde kalındı.",
+        "Yarı iletkenlerde SMH %2,3, SOXX %3,1, AMD %2,3, ASML %4,3 geriledi; kayıpların neredeyse tamamı perşembe geldi (SMH −%6,0, AMD −%8,1, ASML −%6,9). Talep tarafında haberler olumsuz değildi: ASML yıllık gelir beklentisinin alt bandını 44–45 milyar €'ya yükseltti, TSMC rekor kârın ardından ABD'de yeni kapasite seçeneklerini konuştu. Sorun yine değerleme ve finansmandı. AI altyapısında Dell, Super Micro'nun güçlü ön sonuçlarıyla salı-çarşamba yükselip haftayı %1,1 artıda bitirdi; Vertiv ise Nvidia ile modüler AI fabrikası duyurusuna rağmen Meta haberiyle perşembe %7,8 düştü ve haftayı %5,9 eksi kapattı. Credo'da perşembe (−%10,7) ve cuma (−%9,5) üst üste sert kayıplar yaşandı; cuma günkü düşüşte MaxLinear CEO'sunun 1.6T aktif elektrik kablosu pazarının %20–30'unu hedeflediğini söylemesi, yani Credo'nun neredeyse tek başına hâkim olduğu alanda rekabet kaygısı belirleyici oldu. Sağlıkta tablo daha iyiydi: XBI pazartesi-salı %6'ya yakın yükselip Moderna-Merck melanom aşısı verisinin beklentiyi karşılamamasıyla son üç günde bir kısmını geri verdi; AGNG, Eli Lilly ve Merck haberleriyle haftayı %3,2 artıda kapattı. Metallerde ons altın %4,2 düşüp Temmuz'dan bu yana ilk kez 4.000 $'ın altına indi (IAU −%4,1); petroldeki yükseliş Fed'in daha sıkı kalacağı beklentisini güçlendirdi. Gümüş (SLV) %5,4, bakır madencileri (COPX) %8,6 kaybetti; Southern Copper rekor çeyrek açıklamasına rağmen perşembe %7 civarı düştü.",
+        "Dolar/TL %0,4 yükselerek 49,69'a çıktı; TL bazında kayıplar bu kadar hafifledi. TL'de SPY yaklaşık yatay (−%0,1), XBI %4,0, AGNG %3,6 artıda; Credo %12,9, COPX %8,3 ekside, eşit ağırlıklı portföy ortalaması TL'de yaklaşık %3,1 eksi. Çeşitlendirme bu hafta kısmen çalıştı: sağlık tarafı (XBI ve AGNG) AI satışına karşı gerçek bir tampon oldu. Buna karşılık altın, faiz artırımı beklentisi ve güçlü petrol nedeniyle bu kez koruma sağlamadı, hatta gümüş ve bakırla birlikte düştü. Portföyün yarıdan fazlasının AI temasına bağlı olması, perşembe gibi günlerde kayıpların aynı anda geldiğini bir kez daha gösterdi."
+      ],
+      "highlights": [
+        "Meta: Gelir beklentiyi aşsa da daha yüksek yatırım harcaması planı hisseyi perşembe yaklaşık %7 düşürdü; satış GE Vernova (−%11), Vertiv (−%7,8), Eaton gibi güç ekipmanı şirketlerine de yayıldı.",
+        "ASML: Güçlü sipariş ve marj artışıyla 2026 gelir beklentisini 44–45 milyar €'ya çekti; buna rağmen hisse perşembe %6,9 düşüp haftayı %4,3 eksi kapattı.",
+        "Credo: MaxLinear, Credo'nun pazarın yaklaşık %93–99'una sahip olduğu 1.6T aktif elektrik kablosu (AEC) segmentinde %20–30 pay hedeflediğini açıkladı; hisse cuma sabah 6 ayın dibini gördü. Aynı hafta bir yöneticinin yaklaşık 4,75 milyon $'lık hisse satışı da bildirildi.",
+        "Dell / Super Micro: Super Micro'nun beklentinin çok üzerindeki ön satış rakamları AI sunucu talebine güveni artırdı; Dell çarşamba %5,3 yükseldi, perşembe %6,8 geri verdi, haftayı %1,1 artıda bitirdi.",
+        "Moderna–Merck: Melanom aşısı Faz 3'te nüks veya ölüm riskini %42 azalttı, ancak yüksek beklentiyi aşamadı ve iki hisse de sert düştü; XBI bu haberden sonra iki gün geriledi ama haftayı yine %3,6 artıda kapattı.",
+        "Bakır: Southern Copper üst üste ikinci çeyrekte rekor satış ve net kâr açıkladı, 2026 için 918 bin ton üretim bekliyor; Hudbay ile Mitsubishi Arizona'daki Copper World projesine onay verdi. Buna karşın bakır fiyatındaki geri çekilmeyle COPX haftayı %8,6 eksi kapattı."
+      ],
+      "nextWeek": [
+        "27 Ekim (Salı): ABD dayanıklı mal siparişleri (beklenti %1,6) ve Conference Board tüketici güveni (beklenti 80,5) — genel risk iştahı ve faiz beklentileri için.",
+        "28 Ekim (Çarşamba): Fed faiz kararı (%4,00; piyasada değişiklik beklenmiyor, Aralık'ta artırım olasılığı yüksek fiyatlanıyor). Basın toplantısındaki ton IAU, SLV ve değerlemesi yüksek AI hisseleri için haftanın ana belirleyicisi.",
+        "28 Ekim: Vertiv 3. çeyrek bilançosu (açılış öncesi, HBK beklentisi ~1,85 $) — doğrudan VRT pozisyonu ve Meta sonrası AI altyapı talebine dair ilk somut cevap; aynı gün Biogen (XBI).",
+        "29 Ekim (Perşembe): Intel bilançosu (kapanış sonrası; SMH/SOXX), Eli Lilly ve Merck (AGNG), Teck Resources (COPX); ayrıca ABD PCE enflasyon verisi bekleniyor.",
+        "Hafta içinde Microsoft, Alphabet ve Amazon sonuçları: AI yatırım harcaması planları SMH, SOXX, AMD, Dell, Vertiv ve Credo'nun yönünü doğrudan etkileyecek.",
+        "30 Ekim (Cuma): AbbVie bilançosu — AGNG'nin en büyük holdinglerinden; hafta içinde açıklanan zayıf Faz 3 verisinin ardından boru hattı yorumları önemli."
+      ],
+      "watch": [
+        "Faiz ve petrol: Petroldeki yükseliş ve Fed'in yıl sonuna doğru artırım yapabileceği beklentisi hem büyüme hisselerini hem altını aynı anda baskılıyor; Fed'in mesajı bu iki etkiyi büyütebilir ya da hafifletebilir.",
+        "AI harcamalarının finansmanı: Meta sonrası piyasa, büyük teknoloji şirketlerinin yatırım artışını ödül değil risk olarak okumaya başladı. Microsoft, Alphabet ve Amazon'un mesajları bu algıyı ya pekiştirecek ya da kıracak; portföyün 7 enstrümanı bu temaya bağlı.",
+        "Credo'da rekabet: MaxLinear'ın AEC pazarına girişi, Credo'nun çok yüksek pazar payına dayanan değerlemesi için yeni bir risk; hisse üç haftadır düşüyor.",
+        "Bakırda arz riski: Teck'in Highland Valley madeninde grev bildirimi ve Şili'deki hava kaynaklı üretim aksamaları bakır fiyatını destekleyebilir, ama son haftalarda COPX'i fiyat düşüşü ve genel risk iştahı yönetiyor."
+      ]
     },
     {
-     "t": "SLV",
-     "pct": 6.57
+      "id": "2026-W42",
+      "weekEnd": "2026-10-16",
+      "range": "12–16 Ekim 2026",
+      "publishedAt": "2026-10-16T22:40:54Z",
+      "title": "AI finansman kaygısı ve sıcak enflasyon: Dell %23, Credo %22 düştü",
+      "movers": [
+        {
+          "t": "AGNG",
+          "pct": 3.31
+        },
+        {
+          "t": "IAU",
+          "pct": -0.66
+        },
+        {
+          "t": "SLV",
+          "pct": -5.97
+        },
+        {
+          "t": "XBI",
+          "pct": -6.13
+        },
+        {
+          "t": "COPX",
+          "pct": -6.73
+        },
+        {
+          "t": "ASML",
+          "pct": -7.8
+        },
+        {
+          "t": "SMH",
+          "pct": -10.53
+        },
+        {
+          "t": "SOXX",
+          "pct": -11.8
+        },
+        {
+          "t": "AMD",
+          "pct": -13.05
+        },
+        {
+          "t": "VRT",
+          "pct": -14.98
+        },
+        {
+          "t": "CRDO",
+          "pct": -21.63
+        },
+        {
+          "t": "DELL",
+          "pct": -22.95
+        }
+      ],
+      "summary": [
+        "Portföy açısından yılın en sert haftalarından biri yaşandı. Yapay zekâ yatırımlarının nasıl finanse edileceğine dair soru işaretleri (CoreWeave tahvillerindeki satış, Broadcom CEO'su Hock Tan'ın sermayeye erişim uyarısı) ile beklentinin üzerinde gelen ABD enflasyonu aynı haftaya denk geldi. 12 enstrümandan yalnızca AGNG (+%3,3) artıda kapattı; en kötüsü %23,0 düşüşle Dell oldu, Credo %21,6 ile onu izledi. S&P 500 (SPY) %2,0 gerilerken eşit ağırlıklı portföy ortalaması yaklaşık %9,9 eksi; yani endeksin yaklaşık 8 puan gerisinde. Nasdaq 100 haftayı yaklaşık %5,5 kayıpla, Philadelphia yarı iletken endeksi cuma günü üst üste sekizinci düşüşüyle kapattı.",
+        "Yarı iletkenlerde SMH %10,5, SOXX %11,8 geriledi; AMD %13,1 kaybetti. Satışın kaynağı talep değil finansman ve değerleme kaygısıydı: TSMC 3. çeyrekte geliri %50,9 artışla 46,4 milyar $'a, net kârı %68,7 artışla 23,7 milyar $'a çıkararak rekor kırdı, ASML de rekor kâr açıklayıp 2026 satış tahminini yükseltti; buna rağmen ikisinin hisseleri de düştü (ASML −%7,8). Bellek tarafında Çinli CXMT'nin ilerlemesi ve arz fazlası endişesi Micron ve SK Hynix'i vurdu, bu da SOXX'i SMH'den daha fazla etkiledi. AI altyapısında en ağır darbeyi kaldıraçlı ve değerlemesi yükselmiş isimler aldı: Barclays'in notu düşürmesiyle Dell salı günü %11,3, çarşamba %6,8 düştü; Credo pazartesi %7,3, çarşamba %9,6 kaybetti; Vertiv 21 Ekim'deki bilançosu öncesinde %15,0 geriledi. Para savunmacı sektörlere döndü: AbbVie ve Eli Lilly rekor seviyelere yaklaşırken AGNG %3,3 kazandı; XBI ise cuma günkü %3,6'lık düşüşle haftayı %6,1 eksi kapattı. Metallerde ons altın %0,7, IAU %0,7 geriledi; Fed'in faiz artırabileceği beklentisi altını baskılasa da düşüş sınırlı kaldı. Gümüş (SLV) %6,0, bakır madencileri (COPX) %6,7 düştü; bakırda ABD enflasyonu ve Şili'deki grev riskinin azalması fiyatları aşağı çekti.",
+        "Dolar/TL %0,5 yükselerek 49,52'ye çıktı ve TL bazında kayıpları aynı oranda hafifletti: TL'de SPY yaklaşık %1,5, IAU %0,1 ekside; Dell %22,5, Credo %21,2 kayıpta, eşit ağırlıklı portföy ortalaması TL'de yaklaşık %9,4 eksi. Çeşitlendirme bu hafta yalnızca kısmen işe yaradı: altın ve AGNG tampon görevi gördü, ama biyotek, gümüş ve bakır da genel risk iştahı kaybıyla düştü. 12 enstrümanın 7'sinin yapay zekâ temasına bağlı olması, faiz ve finansman kaygısı aynı anda yükseldiğinde portföyün büyük bölümünün birlikte hareket ettiğini açıkça gösterdi."
+      ],
+      "highlights": [
+        "ABD enflasyonu: Eylül TÜFE yıllık %3,7 ile %3,6 beklentisini aştı (Ağustos %3,4); çekirdek TÜFE aylık %0,3 ile %0,2 beklentinin üzerinde geldi. CME FedWatch'a göre Ekim toplantısında faiz artırımı olasılığı %51,5'e çıktı; 10 yıllık ABD tahvil faizi hafta içinde %5,3'e kadar yükseldi, cuma %5,09'da kapandı.",
+        "CoreWeave: Tahvil getirilerinin %15 civarına çıkması AI altyapısının borçla finansmanını sorgulattı; Nvidia CEO'su Jensen Huang'ın kaygıları önemsiz bulması perşembe kısa bir rahatlama sağladı, ancak cuma CoreWeave yaklaşık %12 düştü ve AMD (−%6,0), Micron, Broadcom da sert geriledi.",
+        "Dell (−%23,0): Barclays notu 'Overweight'tan 'Equal Weight'e indirdi, hedefi 574 $; kurumsal AI harcamalarında anlamlı bir dönüş görmediğini ve donanım büyümesinin önemli kısmının bellek fiyat artışından geldiğini savundu. Hisse 451,5 $ ile analistlerin ortalama hedefi 593 $'ın belirgin altına indi.",
+        "TSMC ve ASML: TSMC altıncı çeyrek üst üste rekor kâr açıkladı ve ileri teknoloji talebinin kapasiteyi aştığını teyit etti. ASML'nin Çin'e satışları çeyreklik %109 arttı, şirket Çin'in yıllık satışlardaki payının ~%20 olmasını bekliyor; Tayvan'ın Çin'e AI çipi ihracatını sıkılaştırma hazırlığı bu açıdan izlenmeli.",
+        "Sağlık rotasyonu: AbbVie–Genmab'in epcoritamab Faz 3 çalışmasında hastalık ilerleme riskini %51 azaltması ve Merck–Moderna'nın kanser aşısı çalışmalarını genişletmesi sektöre ilgiyi artırdı; Moderna yıl başından bu yana yaklaşık yedi kat yükselerek rekor gördü (AGNG, XBI).",
+        "Bakır: Anglo American CEO'su AI ve veri merkezleri kaynaklı bakır kıtlığı nedeniyle teknoloji şirketlerinden yoğun ilgi gördüklerini söyledi; Teck ile planlanan 54 milyar $'lık birleşmede kritik onay Çin'de bekliyor (COPX)."
+      ],
+      "nextWeek": [
+        "20 Ekim (salı, kapanış sonrası): Intuitive Surgical ve Netflix bilançoları — sağlık rotasyonunun sürüp sürmediği açısından AGNG için gösterge niteliğinde.",
+        "21 Ekim (çarşamba): Vertiv 3. çeyrek bilançosu — haftada %15 düşen VRT için doğrudan; veri merkezi sipariş defteri Dell ve Credo'daki AI altyapı kaygılarına da ışık tutacak. Aynı gün kapanış sonrası Lam Research ve Texas Instruments bilançoları SMH/SOXX ve ASML için ekipman ve analog talebi okuması sunacak.",
+        "22 Ekim (perşembe): TCMB faiz kararı (mevcut politika faizi %37) — dolar/TL üzerinden tüm pozisyonların TL getirisini etkiler; aynı gün ABD haftalık işsizlik başvuruları.",
+        "23 Ekim (cuma): Michigan tüketici güveni (beklenti 46,3, önceki 48,1) — 28 Ekim Fed toplantısı öncesinde faiz artırımı beklentilerini şekillendirecek son verilerden; tahvil faizleri çip ve AI altyapı hisselerinin değerlemesini doğrudan etkiliyor.",
+        "Bir sonraki hafta (26–29 Ekim): Southern Copper (26 Ekim) ve Teck (29 Ekim) bilançoları COPX için, Fed kararı (28 Ekim) ise tüm portföy için ana olay."
+      ],
+      "watch": [
+        "Faiz riski: Fed'in 28 Ekim'de faiz artırma olasılığı yarı yarıya fiyatlanıyor; 10 yıllık faizin %5'in üzerinde kalması yüksek çarpanlı çip ve AI altyapı hisselerinde baskıyı sürdürebilir.",
+        "AI finansman zinciri: CoreWeave gibi borçla büyüyen altyapı şirketlerinin kredi maliyetleri izlenmeli; buradaki gerilim Dell, Vertiv, Credo ve AMD'nin müşteri talebine dolaylı olarak yansıyabilir.",
+        "Yoğunlaşma: 12 enstrümanın 7'si aynı temaya bağlı; bu hafta portföy ile S&P 500 arasındaki ~8 puanlık fark, tema bazlı riskin ne kadar büyük olabileceğini gösterdi.",
+        "Çin ve ihracat kısıtları: Tayvan'ın Çin'e AI çipi satışlarını kısıtlama hazırlığı ve Çinli bellek üreticilerinin ilerlemesi hem ASML'nin Çin gelirini hem de SOXX'teki bellek ağırlığını etkileyebilir."
+      ]
     },
     {
-     "t": "AGNG",
-     "pct": 5.23
+      "id": "2026-W41",
+      "weekEnd": "2026-10-09",
+      "range": "5–9 Ekim 2026",
+      "publishedAt": "2026-10-09T22:41:03Z",
+      "title": "Çip fonları %4-5 geriledi; Dell ve altın haftayı artıda bitirdi",
+      "movers": [
+        {
+          "t": "DELL",
+          "pct": 4.24
+        },
+        {
+          "t": "IAU",
+          "pct": 1.18
+        },
+        {
+          "t": "SLV",
+          "pct": 0.07
+        },
+        {
+          "t": "AGNG",
+          "pct": 0.04
+        },
+        {
+          "t": "COPX",
+          "pct": -0.19
+        },
+        {
+          "t": "XBI",
+          "pct": -0.43
+        },
+        {
+          "t": "CRDO",
+          "pct": -0.96
+        },
+        {
+          "t": "VRT",
+          "pct": -3.76
+        },
+        {
+          "t": "AMD",
+          "pct": -4.21
+        },
+        {
+          "t": "SMH",
+          "pct": -4.3
+        },
+        {
+          "t": "ASML",
+          "pct": -4.66
+        },
+        {
+          "t": "SOXX",
+          "pct": -5.01
+        }
+      ],
+      "summary": [
+        "Geçen haftanın tersine bu kez çipler geride kaldı. S&P 500 pazartesi rekor kırdıktan sonra hafta ortasında Fed tutanakları ve yükselen uzun vadeli faizlerle, perşembe de OpenAI'ın gelirinin beklentilerin altında kaldığı haberiyle yapay zekâ hisseleri satış gördü. Portföyün en iyisi %4,2 ile Dell, en kötüsü %5,0 düşüşle SOXX oldu. S&P 500 (SPY) haftayı %1,2 artıda kapatırken 12 enstrümandan yalnızca 4'ü artıda kaldı; eşit ağırlıkla bakıldığında portföy ortalaması yaklaşık %1,5 eksi, yani endeksin yaklaşık 2,7 puan gerisinde.",
+        "Yarı iletkenlerde SMH %4,3, SOXX %5,0 geriledi; ASML (−%4,7) ve AMD (−%4,2) da aynı yolu izledi. Hafta başında Nvidia'nın rekor seviyesi ve Lisa Su'nun 2027'de arzı ciddi artırma planı AMD'yi salı 649,6 dolara taşımıştı; OpenAI'ın yıllıklandırılmış gelirinin 50 milyar dolar civarında olduğu haberi ise yapay zekâ yatırımlarının geri dönüşüne dair soru işaretlerini canlandırdı ve TSMC'nin rekor çeyrek geliri bile düşüşü durdurmadı. Credo, Marvell'in yatırımcı gününde hedeflerini yükseltmesinin desteğiyle kaybını %1,0'de sınırladı. AI altyapısında ayrışma vardı: Mizuho'nun hedef artırımıyla Dell %4,2 yükselirken Vertiv, GLJ Research'ün 'sat' notuyla %3,8 geriledi. Biyotekte XBI %0,4 düştü (Twist'teki %16'lık sert satış ağırlık yaptı, cuma %3'lük toparlanma oldu), AGNG yatay kaldı. Değerli metaller toparlandı: ons altın %1,4 artışla yaklaşık 4.195 dolara çıktı, IAU %1,2 kazandı; gümüş (SLV) ise yatay kaldı. Bakır madencileri (COPX) Şili'deki Centinela grevinin arz kaygılarını artırmasına rağmen hafta ortasındaki risk iştahı kaybıyla %0,2 geriledi, cumadaki %4'lük toparlanmayla kaybın çoğunu sildi.",
+        "Dolar/TL haftada %0,5 yükselerek 49,34'e çıktı; bu, TL bazında tüm pozisyonlara aynı oranda ek getiri olarak yansıdı. TL bazında SPY yaklaşık %1,6, IAU %1,7, Dell %4,7 kazandırırken çip fonlarının kaybı %4 civarına geriledi; eşit ağırlıklı portföy ortalaması TL'de yaklaşık %1,0 eksi. Çeşitlendirme bu hafta beklenen rolü oynadı: altın, gümüş, bakır ve biyotek yatay ya da artıda kalarak çiplerdeki düşüşü kısmen dengeledi. Yine de 12 enstrümanın 7'sinin yapay zekâ temasına bağlı olması, tek bir haberin portföyün büyük bölümünü aynı anda etkileyebildiğini bir kez daha gösterdi."
+      ],
+      "highlights": [
+        "OpenAI: CNBC'nin teyit ettiği habere göre şirket Eylül sonunda yıllıklandırılmış yaklaşık 50 milyar $ gelire ulaştı; piyasa bunu beklentinin altında okudu ve 8 Ekim'de Nasdaq 100 %1,4 düştü. Aynı hafta Broadcom'un OpenAI çipleri için 50 milyar $'ı aşan, SpaceX'in de Nvidia çipi alımı için 40 milyar $'lık borç finansmanı aradığı haberleri geldi (SMH, SOXX, AMD).",
+        "TSMC (SMH/SOXX'in büyük holdingi): 3. çeyrek geliri yıllık %50 artışla rekor 1,49 trilyon NT$'a çıkarak beklentiyi aştı; ancak çip hisseleri aynı gün geriledi.",
+        "Bellek tarafı güçlü: Micron'un DRAM geliri son çeyrekte %343 artışla 39,8 milyar $'a ulaştı; Bernstein bellek fiyatlarının 3. çeyrekte ~%20 arttığını belirtti, D.A. Davidson Micron hedefini 3.000 $'a çıkardı. Öte yandan Micron'un Tayvan'daki sendikası prim anlaşmazlığı nedeniyle grev yetkisi aldı.",
+        "Dell (+%4,2): Mizuho hedef fiyatı 600 $'dan 650 $'a yükseltti; hisse 586 $ ile haftayı kapattı. Buna karşın 3. çeyrekte küresel PC sevkiyatları yıllık %20,1, Dell'in sevkiyatları %25 geriledi; hisseyi taşıyan PC değil sunucu/AI tarafı.",
+        "Vertiv (−%3,8): GLJ Research 188 $ hedef ve 'sat' notuyla kapsama başlarken BMO 'Outperform' ile takibe aldı; şirketin sıvı soğutma ünitesi NVIDIA'nın 'DSX Ready' onayını aldı.",
+        "Sağlık: AbbVie'nin Temab-A ilacı kolorektal ve akciğer kanserinde iki FDA 'çığır açan tedavi' statüsü aldı; şirket 216 milyon $'lık Ar-Ge gideriyle 2026 düzeltilmiş HBK rehberini 13,76–13,96 $'a çekti. Halozyme, Merck'in deri altı Keytruda'sını 8 Avrupa ülkesinde durduran tedbir kararı aldı (AGNG, XBI)."
+      ],
+      "nextWeek": [
+        "14 Ekim Çarşamba 08:00 TSİ: ASML 3. çeyrek bilançosu (rehber 11–12 milyar €, brüt marj %55–57) — doğrudan pozisyon; 2027 sipariş görünürlüğü SMH ve SOXX için de yön belirleyici.",
+        "14 Ekim Çarşamba 15:30 TSİ: ABD Eylül TÜFE (önceki yıllık %3,4, çekirdek aylık %0,3) — Fed'in yıl sonu faiz artırımı beklentisini doğrudan etkiler; IAU, SLV, XBI ve AGNG için kritik.",
+        "15 Ekim Perşembe 09:00 TSİ: TSMC 3. çeyrek bilançosu — gelir zaten açıklandı, odak 4. çeyrek rehberi ve yatırım bütçesinde; SMH, SOXX, AMD ve ASML'yi ilgilendiriyor.",
+        "15 Ekim Perşembe 15:30 TSİ: ABD perakende satışlar (önceki aylık %1,2), ÜFE (önceki yıllık %5,4) ve haftalık işsizlik başvuruları — enflasyon ve talep resmini tamamlayacak.",
+        "İleri bakış: 21 Ekim Vertiv bilançosu, 22 Ekim TCMB faiz kararı (politika faizi %37) ve 28 Ekim Fed kararı."
+      ],
+      "watch": [
+        "Yapay zekâ finansmanı: OpenAI gelir haberi ve büyük çip alımlarının giderek borçla finanse edilmesi, AI harcamalarının sürdürülebilirliği sorusunu gündemde tutuyor. Portföydeki 7 enstrüman bu temaya bağlı; benzer haberler hepsini birlikte etkileyebilir.",
+        "Faiz ve enflasyon: Fed tutanaklarına göre üyelerin çoğu yıl sonuna kadar bir artış daha görüyor; NY Fed anketinde 1 yıllık enflasyon beklentisi %3,9'a çıktı, uzun vadeli faizler 24 yılın zirvesini gördü. Yüksek bir TÜFE hem metalleri hem biyoteği baskılayabilir.",
+        "Bilanço oynaklığı: ASML 52 haftalık zirvesinin (~2.000 $) yaklaşık %11 altında bilançoya giriyor; rehberde hayal kırıklığı çip fonlarına da yansır.",
+        "Petrol ve jeopolitik: İran'ın tanker saldırılarını artırması ve Körfez'deki kasırga riski petrolü yukarı itiyor; bu, enflasyon ve faiz kanalıyla tüm risk varlıklarını etkileyebilir."
+      ]
     },
     {
-     "t": "ASML",
-     "pct": 4.71
+      "id": "2026-W40",
+      "weekEnd": "2026-10-02",
+      "range": "28 Eylül–2 Ekim 2026",
+      "publishedAt": "2026-10-06T07:11:08Z",
+      "title": "ASML ve çip fonları öne çıktı, gümüş ve altın sert geriledi",
+      "movers": [
+        {
+          "t": "ASML",
+          "pct": 7.07
+        },
+        {
+          "t": "SMH",
+          "pct": 3.96
+        },
+        {
+          "t": "CRDO",
+          "pct": 3.64
+        },
+        {
+          "t": "SOXX",
+          "pct": 2.83
+        },
+        {
+          "t": "AMD",
+          "pct": 0.52
+        },
+        {
+          "t": "DELL",
+          "pct": -0.07
+        },
+        {
+          "t": "XBI",
+          "pct": -0.39
+        },
+        {
+          "t": "VRT",
+          "pct": -0.43
+        },
+        {
+          "t": "COPX",
+          "pct": -0.95
+        },
+        {
+          "t": "AGNG",
+          "pct": -2.56
+        },
+        {
+          "t": "IAU",
+          "pct": -3.36
+        },
+        {
+          "t": "SLV",
+          "pct": -5.85
+        }
+      ],
+      "summary": [
+        "Hafta zor başladı ama çip tarafı güçlü bitirdi. Pazartesi petrolün İran gerginliğiyle 100 doları aşması ve tahvil faizlerinin 19 yılın zirvesine çıkması tüm riskli varlıkları baskıladı; perşembe ve cuma gelen zayıf veriler tabloyu tersine çevirdi. Portföyün en iyisi %7,1 ile ASML, en kötüsü %5,9 düşüşle gümüş (SLV) oldu. S&P 500 (SPY) haftayı %0,2 ekside kapatırken 12 enstrümandan 5'i artıda kaldı; eşit ağırlıkla bakıldığında portföy ortalaması yaklaşık %0,4 artı, yani endeksin biraz önünde.",
+        "Yarı iletkenlerde SMH %4,0, SOXX %2,8 yükseldi. Micron'un beklentiyi rahat aşan sonuçları ve 61,5 milyar dolarlık yeni çeyrek rehberi bellek tarafındaki talebin sürdüğünü gösterdi; ASML 14 Ekim bilançosu öncesi ilgiyle haftanın yıldızı oldu. Credo pazartesi yönetici satışlarıyla %9 düştükten sonra hızla toparlanıp haftayı %3,6 artıda bitirdi. AI altyapısında karışık bir hafta vardı: AMD (+%0,5) ve Dell (−%0,1) pazartesi kaybını ancak telafi edebildi, Vertiv %0,4 geride kaldı. Biyotekte XBI %0,4, AGNG %2,6 geriledi; yüksek faiz ve sağlık hisselerindeki zayıflık sürdü. Değerli metaller en zor haftayı yaşadı: ons altın %3,4 düşüşle 4.142 dolara indi, IAU %3,4 kaybetti; faiz artırımı beklentisinin perşembeden itibaren azalması bile metalleri toparlamaya yetmedi. Bakır madencileri (COPX) Çin'de imalat PMI'ının yeniden 50'nin üzerine çıkmasına rağmen %1,0 geriledi, ancak cuma günü %3'lük tepkiyle haftayı kayıplarının bir kısmını geri alarak kapattı.",
+        "Dolar/TL haftada %0,3 yükselerek 49,11'e çıktı; TL bazında tüm pozisyonlara bu kadar ek getiri yansıdı, bu da SPY'ın küçük kaybını TL'de sıfırın biraz üzerine taşıdı. Çeşitlendirme bu hafta beklenen şekilde çalışmadı: faiz şoku hem çipleri hem metalleri aynı anda vurdu, savunma rolündeki altın ve gümüş ise tam tersine kaybın en büyük kaynağı oldu. Haftanın getirisini neredeyse tamamen çip ağırlıklı pozisyonlar taşıdı."
+      ],
+      "highlights": [
+        "Micron (SMH/SOXX'in büyük holdingi): mali 4. çeyrek geliri 54,2 milyar $ ile beklentiyi (%5,6) aştı, yeni çeyrek için 61,5 milyar $ gelir rehberi verdi; hisse ilk tepkide yatay kaldı.",
+        "ASML (+%7,1): 1.744 $'dan 1.867 $'a çıktı; 14 Ekim'deki 3. çeyrek bilançosu öncesi çip ekipmanı hisselerine talep arttı.",
+        "AMD (+%0,5): Fei-Fei Li'nin kurduğu World Labs'i yaklaşık 8,2 milyar $'lık hisse takasıyla alacağını açıkladı; pazartesi %3,6 düşen hisse cuma 633,9 $ ile haftayı artıda kapattı.",
+        "Nvidia hisse geri alım yetkisini 150 milyar $ artırarak 235 milyar $'a çıkardı (SMH ve SOXX'in en büyük pozisyonlarından).",
+        "Vertiv: Wells Fargo 340 $ hedef fiyat ve 'Overweight' notuyla kapsama başladı; hisse 252 $ ile bu hedefin yaklaşık %26 altında.",
+        "Sağlıkta anlaşma trafiği sürdü: Novo, Hengrui'nin ağızdan alınan GLP-1/GIP ilacını 2,6 milyar $'a kadar lisansladı; AstraZeneca Summit Therapeutics'in ~%12'sini 2 milyar $'a aldı (AGNG, XBI)."
+      ],
+      "nextWeek": [
+        "7 Ekim Çarşamba 21:00 TSİ: FOMC tutanakları — faiz artırımı tartışmasının tonu IAU, SLV, XBI ve AGNG için belirleyici.",
+        "9 Ekim Cuma: ABD Michigan tüketici güveni (öncü) — zayıf istihdamın ardından talep tarafına dair ilk sinyal.",
+        "14 Ekim Çarşamba: ASML 3. çeyrek bilançosu (rehber 11–12 milyar €) — doğrudan pozisyon; SMH ve SOXX için de 2027 sipariş görünürlüğü kritik.",
+        "14 Ekim Çarşamba: ABD TÜFE (önceki yıllık %3,4) — 28 Ekim Fed kararı öncesindeki en önemli veri; faize duyarlı tüm pozisyonları etkiler.",
+        "15 Ekim Perşembe: TSMC 3. çeyrek bilançosu — SMH'nin en büyük holdinglerinden; AI çip talebinin teyidi açısından önemli."
+      ],
+      "watch": [
+        "Faiz riski sürüyor: 10 yıllık ABD faizi %5,2–5,3 bandında, 2007'den beri en yüksek bölgede. Zayıf istihdam Ekim artırımı olasılığını düşürdü ama 14 Ekim'deki TÜFE sıcak gelirse metaller ve biyotek yeniden baskı görebilir.",
+        "Çip yoğunlaşması: ASML, SMH, SOXX, AMD ve CRDO birlikte hareket ediyor; ASML'nin bilanço öncesi %7'lik yükselişi beklenti çıtasını yükseltti, rehberde hayal kırıklığı tüm bu pozisyonlara aynı anda yansır.",
+        "Gümüş oynaklığı yüksek: SLV haftada %5,9 düştü ve 52 haftalık zirvesinin (109,8 $) yaklaşık yarısında işlem görüyor; petrol ve faiz haberlerine çok duyarlı.",
+        "Credo'da sert salınımlar: pazartesi %9 düşüş, perşembe-cuma toplam ~%12 yükseliş; yöneticilerin planlı satışları sürüyor."
+      ]
     },
     {
-     "t": "IAU",
-     "pct": 3.49
-    },
-    {
-     "t": "AMD",
-     "pct": 0.04
+      "id": "2026-W39",
+      "weekEnd": "2026-09-25",
+      "range": "21–25 Eylül 2026",
+      "publishedAt": "2026-09-28T12:45:00Z",
+      "title": "Çipler koştu, metaller ve biyotek geride kaldı",
+      "movers": [
+        {
+          "t": "CRDO",
+          "pct": 19.94
+        },
+        {
+          "t": "AMD",
+          "pct": 12.65
+        },
+        {
+          "t": "SOXX",
+          "pct": 7.43
+        },
+        {
+          "t": "SMH",
+          "pct": 5.86
+        },
+        {
+          "t": "VRT",
+          "pct": 1.56
+        },
+        {
+          "t": "AGNG",
+          "pct": -0.08
+        },
+        {
+          "t": "COPX",
+          "pct": -0.63
+        },
+        {
+          "t": "DELL",
+          "pct": -0.91
+        },
+        {
+          "t": "XBI",
+          "pct": -1.08
+        },
+        {
+          "t": "IAU",
+          "pct": -1.91
+        },
+        {
+          "t": "SLV",
+          "pct": -2.99
+        }
+      ],
+      "summary": [
+        "Hafta tamamen yarı iletkenlerin haftasıydı. SOXX %7,4, SMH %5,9 yükseldi; S&P 500'ün %1,3'lük artışının çok üzerinde. Tek hisselerde Credo %19,9 ile Eylül başındaki sert düşüşün önemli bir kısmını geri aldı, AMD %12,7 ile rekor bölgesinde (630 $) haftayı kapattı. Çip tarafındaki bu yükseliş, Trump–Xi görüşmesi öncesindeki temkinliliğe rağmen geldi.",
+        "Savunma tarafı zayıftı. Altın (IAU) %1,9, gümüş (SLV) %3,0 geriledi; ons altın 4.380 $'dan 4.287 $'a indi. XBI %1,1 düştü: Fed'in faiz artırımı ve yüksek tahvil faizleri küçük biyotekleri baskılamaya devam ediyor. Bakır madencileri (COPX) yatay kapattı.",
+        "Dolar/TL haftada %0,4 yükselerek 48,95'e geldi; TL bazında bakınca portföydeki tüm enstrümanlara bu kadar ek getiri yansıdı. Çip ağırlıklı bir portföy bu haftayı güçlü kapatırken, metal ve biyotek pozisyonları çeşitlendirme görevini yaptı ama getiriye katkı vermedi."
+      ],
+      "highlights": [
+        "Credo (+%19,9): 1 Eylül'deki %20'lik düşüşten sonra toparlanma sürüyor; analist ortalama hedefi (~271 $) hâlâ fiyatın %28 üzerinde.",
+        "AMD (+%12,7): OpenAI ve Oracle anlaşmalarının etkisiyle 639 $'lık 52 haftalık zirvenin hemen altında; fiyat artık analist ortalamasının üstünde.",
+        "Çip fonları (SOXX +%7,4, SMH +%5,9): 14 Eylül'deki 'yapay zekâ yavaşlama' satışının tamamı geri alındı.",
+        "Obezite cephesinde Lilly öne geçti; Lilly, Novo ve AbbVie teknoloji platformu satın alımlarına yöneldi (AGNG ve XBI için orta vadeli olumlu).",
+        "AbbVie'nin yeni nesil Parkinson tedavisi FDA onayı aldı (AGNG'nin en büyük pozisyonu)."
+      ],
+      "nextWeek": [
+        "30 Eylül Salı: ABD çekirdek PCE enflasyonu (beklenti yıllık %3,4) — faiz beklentileri, altın ve XBI için kritik.",
+        "30 Eylül Salı akşamı: Micron bilançosu — çip fonları için haftanın en önemli olayı; beklenti çok yüksek.",
+        "2 Ekim Cuma: ABD tarım dışı istihdam verisi.",
+        "Trump–Xi görüşmesinden çıkacak çip ihracatı ve tarife mesajları."
+      ],
+      "watch": [
+        "Çip ağırlığı yüksek: SMH, SOXX, AMD ve CRDO birlikte hareket ediyor. Micron'dan gelecek zayıf bir rehberlik hepsini aynı anda etkiler.",
+        "AMD analist ortalama hedefinin üzerinde işlem görüyor; yeni bir katalizör olmadan yukarı alan sınırlı olabilir.",
+        "PCE beklentinin üzerinde gelirse faiz baskısı XBI ve altın üzerinde devam edebilir."
+      ]
     }
-   ],
-   "summary": [
-    "Önceki haftanın tasfiyesinden sonra bu kısa tatil haftasında 12 enstrümanın tamamı artıda kapattı. S&P 500 (SPY) %5,6 yükseldi; eşit ağırlıklı portföy ortalaması yaklaşık %8,2 ile endeksin 2,6 puan önüne geçti. Yine de bu, bir önceki haftadaki yaklaşık %15,8'lik kaybın ancak yarısını telafi ediyor. En iyi performansı %15,7 ile Credo (CRDO), en zayıfını yatay (+%0,04) kapanışla AMD gösterdi. Hareketin neredeyse tamamı pazartesi geldi: Nvidia yönetim kurulunun Jensen Huang'ı CEO olarak geri getirmesiyle SPY %4,7, SMH %15,0, Credo %22,6, Dell %20,5 yükseldi. Salı günü kazancın bir kısmı geri verildi (SMH -%7,3, Credo -%13,1). Perşembe Şükran Günü tatili ve cuma yarım gün işlemle hafta yeniden yükselişle bitti.",
-    "Yarı iletkenlerde (SMH +%10,0, SOXX +%8,7) toparlanmayı yönetim belirsizliğinin azalması getirdi, ama Çin kaynaklı riskler azalmadı. Yeni ABD ihracat kuralları sonrasında Nvidia, Malezya, Singapur, Tayland ve Endonezya'ya sunucu sevkiyatını durdurdu. Bloomberg ise yasaklı Blackwell çiplerinin Şanghay'da bir veri merkezinde kurulu olduğunu ortaya çıkardı. Hollanda hükümetinin ASML'ye yönelik önerilen MATCH Act kısıtlamalarına karşı çıkacağını açıklamasına rağmen ASML %4,7 ile sınırlı kaldı. AMD'de, OpenAI ve Meta varantlarını da kapsayan 337 milyon hisselik satış kaydı ve Erste Group'un notu 'Tut'a indirmesi yükselişi sildi. AI altyapı tarafında Dell (+%14,0) güçlü bilançoyla, Vertiv (+%7,5) ve Credo genel toparlanmayla yükseldi. Biyotek (XBI +%13,1) haftanın sürprizi oldu: sektör pazartesi %5,0, salı ise teknoloji satılırken %6,6 yükseldi. Bu, AI'dan sağlığa dönüşün ve süren satın alma/lisans anlaşmalarının (Lilly–LoQus23, AbbVie–Disco) etkisi gibi görünüyor. AGNG de %5,2 yükseldi. Metaller de toparlandı: ons altın %3,7 artışla 3.668 $'a çıktı (IAU +%3,5), SLV %6,6, COPX %8,9 yükseldi. Ancak 25 Kasım'da 3. çeyrek büyümesi %4,3'e revize edildi ve çekirdek PCE yıllık %3,3 ile Kasım 2023'ten beri en yüksek seviyeye çıktı; bu veriler Aralık'ta faiz artırımı beklentisini canlı tutuyor.",
-    "Dolar/TL %0,5 artışla 50,75'e çıktı ve TL bazındaki getirileri biraz artırdı. TL bazında SPY yaklaşık %6,1, eşit ağırlıklı portföy ortalaması yaklaşık %8,7 kazandırdı; Credo TL'de %16,3, Dell %14,6 yükselirken AMD yalnızca %0,5 getirdi. Çeşitlendirme bu hafta ters yönden çalıştı: önceki hafta her şey birlikte düşmüştü, bu hafta her şey birlikte yükseldi. Bu, portföyün büyük kısmının aynı 'risk iştahı + faiz' etkenine bağlı olduğunu yeniden gösteriyor. Ayrışma yalnızca salı günü görüldü: AI hisseleri sert düşerken XBI ve AGNG yükseldi, altın ise sınırlı düştü. Sağlık bacağı bu hafta da portföyün en istikrarlı parçasıydı."
-   ],
-   "highlights": [
-    "Nvidia: Yönetim kurulu 23 Kasım'da Jensen Huang'ı oybirliğiyle yeniden CEO ve başkan olarak atadı; Başkan Trump kurulu 'ikna ettiğini' söyledi. Hisse tek günde %30'dan fazla yükseldi, ancak S&P kredi notunu olası indirim için izlemeye aldı (Moody's Aa1 notunu korudu). Blackwell çiplerinin Şanghay'da tespit edilmesi ve Güneydoğu Asya sevkiyatlarının durdurulması SMH/SOXX'un en büyük holdingi için hukuki ve ticari riski canlı tutuyor.",
-    "Dell: 3. çeyrekte geliri yıllık bazda iki katından fazla arttı; AI sunucu geliri %291 artışla 22 milyar $'a, sipariş birikimi ise rekor 132,3 milyar $'a çıktı. Şirket 25 milyar $'lık hisse geri alımını onayladı ve yıllık tahminini yükseltti. Buna rağmen UBS hedef fiyatı 500 $'dan 365 $'a indirdi; Güneydoğu Asya sevkiyat durdurması da yeni bir belirsizlik.",
-    "AMD: Haftayı yatay kapattı (+%0,04). OpenAI ve Meta'ya verilen varantlarla ilgili hisseleri de kapsayan 337 milyon hisselik satış kaydı ve Erste Group'un değerleme gerekçesiyle not indirimi baskı yarattı; cuma günü %4,6'lık yükseliş haftalık kaybı kapattı.",
-    "ASML: Hollanda hükümeti, Çin satışlarını kısıtlamayı amaçlayan ABD MATCH Act önerisine direneceğini açıkladı; CEO Christophe Fouquet de sert kontrollerin Çin'in yerli üretimini hızlandıracağı uyarısında bulundu. Bernstein 'Al' tavsiyesini sürdürdü. Hisse %4,7 yükseldi.",
-    "Vertiv ve Credo: Vertiv 800 VDC güç ürün ailesini raf, pod ve veri salonu seviyesine genişletti (+%7,5). Credo, 1 Aralık bilançosu öncesinde pazartesi %22,6 yükseldi, Stifel'in hedef fiyat indirimine rağmen haftayı %15,7 artıda bitirdi.",
-    "AGNG ve XBI holdingleri: Eli Lilly, Huntington hastalığına yönelik MSH3 inhibitörü geliştiren LoQus23'ü 725 milyon $'a varan bir anlaşmayla alıyor; AbbVie'nin Rinvoq'u nonsegmental vitiligoda ilk ağızdan sistemik tedavi olarak FDA onayı aldı. Novo Nordisk ve Lilly, GLP-1 ilaçlarına göz riski uyarısı ekleyecek."
-   ],
-   "nextWeek": [
-    "1 Aralık Salı, ABD kapanış sonrası (TR saatiyle 2 Aralık 01:00 civarı): Credo 2. çeyrek (FY27) bilançosu. Beklenti hisse başı ~1,31 $ ve ~542 milyon $ gelir. Haftanın en iyi performansını gösteren ve en oynak pozisyon olan CRDO için doğrudan, Vertiv ve SMH için de AI ağ talebine dair bir sinyal.",
-    "1 Aralık Salı: ABD ISM imalat endeksi (beklenti 55,2, önceki 55,5) ve JOLTS iş ilanları. Sanayi döngüsü COPX ve yarı iletken fonlarını (SMH/SOXX) ilgilendiriyor.",
-    "2–3 Aralık: ADP özel sektör istihdamı (önceki 86 bin), haftalık işsizlik başvuruları (önceki 189 bin) ve ISM hizmet endeksi (beklenti 54,5). Güçlü veriler, faiz artırımı beklentisini pekiştirerek IAU/SLV ve büyüme hisselerine baskı yapabilir.",
-    "4 Aralık Cuma: Kasım tarım dışı istihdam raporu (beklenti 90 bin, önceki 165 bin; işsizlik beklentisi %4,1). 8–9 Aralık Fed toplantısı öncesindeki son büyük veri olduğu için tüm portföyü ilgilendiriyor. Aynı gün Başkan Trump TSMC'nin Arizona fabrika genişlemesinin temel atma törenine katılacak.",
-    "Hafta içinde: Jensen Huang'ın Kongre'deki görüşmesi bekleniyor. Nvidia'yla ilgili yeni bir hukuki gelişme SMH, SOXX, Dell ve Credo'yu birlikte hareket ettirebilir. Erken not: 9 Aralık'ta Fed kararı ve Broadcom bilançosu, 10 Aralık'ta TCMB faiz kararı var."
-   ],
-   "watch": [
-    "Enflasyon ve Fed: Çekirdek PCE'nin yıllık %3,3'e çıkması ve 3. çeyrek büyümesinin %4,3'e revize edilmesiyle piyasa 9 Aralık'ta çeyrek puan artırım fiyatlıyor; Fed üyesi Waller'ın yarım puanı destekleyebileceğine işaret ettiği belirtiliyor. Daha sert bir sinyal AI hisselerini ve değerli metalleri bir önceki haftadaki gibi aynı anda baskılayabilir.",
-    "İhracat kontrolleri ve Çin: Güneydoğu Asya'ya sunucu sevkiyatının durması (yeni kuralın 90 günlük süresi işliyor), Kongre'deki MATCH Act tartışması ve Blackwell çiplerinin Çin'de bulunması; Nvidia, AMD, ASML ve Dell üzerinden portföyün yarı iletken/AI ağırlığını doğrudan etkiliyor.",
-    "Oynaklık: Pazartesi %15, salı %-7 gibi günlük hareketler SMH'de; Credo ve Dell'de ise %20'yi aşan günlük salınımlar görüldü. Toparlanma henüz önceki haftanın kaybını kapatmadı; Credo bilançosu ya da istihdam verisi gibi tek bir olay haftalık sonucu kolayca tersine çevirebilir.",
-    "Kurumsal 13F verisinde (30 Eylül itibarıyla) Capital Research'ün Credo pozisyonunu yaklaşık 4,2 katına, UBS'in 2,4 katına çıkardığı, Fidelity'nin AMD pozisyonunu iki katına çıkardığı görülüyor. Bu alımlar sert düşüş öncesinde yapıldığı için bir sonraki dönem açıklamaları ilgiyle izlenmeli."
-   ]
-  },
-  {
-   "id": "2026-W47",
-   "weekEnd": "2026-11-20",
-   "range": "16–20 Kasım 2026",
-   "publishedAt": "2026-11-20T22:40:42Z",
-   "title": "AI satışı derinleşti: Çipler %17 düştü, altın da tampon olmadı",
-   "movers": [
-    {
-     "t": "AGNG",
-     "pct": -5.61
-    },
-    {
-     "t": "XBI",
-     "pct": -7.37
-    },
-    {
-     "t": "IAU",
-     "pct": -9.24
-    },
-    {
-     "t": "ASML",
-     "pct": -14.97
-    },
-    {
-     "t": "SLV",
-     "pct": -16.45
-    },
-    {
-     "t": "SOXX",
-     "pct": -17.18
-    },
-    {
-     "t": "SMH",
-     "pct": -17.74
-    },
-    {
-     "t": "VRT",
-     "pct": -18.13
-    },
-    {
-     "t": "COPX",
-     "pct": -18.83
-    },
-    {
-     "t": "DELL",
-     "pct": -19.61
-    },
-    {
-     "t": "AMD",
-     "pct": -20.25
-    },
-    {
-     "t": "CRDO",
-     "pct": -24.25
-    }
-   ],
-   "summary": [
-    "Hafta, yapay zekâ temalı hisselerde sert bir tasfiyeye dönüştü ve 12 enstrümanın tamamı ekside kapattı. S&P 500 (SPY) yedi işlem günü üst üste düşerek haftayı %8,7 kayıpla bitirdi; cuma günkü %3,9'luk düşüşle endeks rekorunun %10'dan fazla altına inip teknik düzeltmeye girdi, Nasdaq ise yılbaşından bu yana kazancının tamamını geri verdi. Eşit ağırlıklı portföy ortalaması yaklaşık %15,8 geriledi; yani endeksin yaklaşık 7 puan gerisinde kalındı. En az kaybeden %5,6 düşüşle AGNG, en çok kaybeden %24,3 düşüşle Credo (CRDO) oldu. Kayıpların büyük kısmı cuma günü geldi: SMH tek günde %10,7, AMD %13,3, Credo %15,2 düştü.",
-    "Yarı iletkenlerde (SMH -%17,7, SOXX -%17,2) baskı birkaç kaynaktan birleşti: ABD'nin Çinli şirketlerin üçüncü ülkelerdeki veri merkezleri üzerinden çiplere uzaktan erişimini kısıtlayan yeni ihracat kuralları, TSMC ve Samsung'un bazı Çin sevkiyatlarını askıya alması, Nvidia'da yönetim krizinin hukuki boyuta taşınması (Kaliforniya Başsavcılığı'nın celbi, cuma günü olası bir SEC incelemesi haberleri) ve AMD'yi Çin bağlantılarıyla suçlayan açığa satış raporu. Nvidia'nın 115,8 milyar $'lık rekor çeyrek geliri bile havayı değiştiremedi; ASML %15 geriledi. AI altyapı cephesinde Dell %19,6, Vertiv %18,1, Credo %24,3 kaybetti; tarihin en büyük halka arzı olan Anthropic'in ikinci gününde %9 civarı düşmesi 'AI harcaması zirve mi yaptı' sorusunu büyüttü. Biyotek (XBI -%7,4) ve AGNG (-%5,6) piyasayla birlikte düştü ama görece dirençli kaldı. Değerli metaller de koruma sağlamadı: 18 Kasım'da yayımlanan Fed tutanaklarında katılımcıların neredeyse tamamının yeni faiz artırımlarını uygun görmesi, Aralık artırım olasılığını %90'ın üzerine taşıdı; dolar endeksi Nisan 2025'ten beri en yüksek seviyeye çıkarken 10 yıllık getiri %5 civarında kaldı. Ons altın %9,3 düşüşle 3.524 $'a indi (14 ayın en düşüğü), IAU %9,2, SLV %16,5 geriledi. Bakır fiyatının LME'de yedi ayın dibine inmesiyle COPX %18,8 kaybetti.",
-    "Dolar/TL %0,4 artışla 50,54'e çıktı; kurdaki bu sınırlı artış kayıpları çok az hafifletti. TL bazında SPY yaklaşık %8,3, eşit ağırlıklı portföy ortalaması yaklaşık %15,5 kaybettirdi; Credo TL'de %24,0, AMD %19,9 düşerken en az kaybeden AGNG oldu (-%5,2). Çeşitlendirme bu hafta neredeyse hiç çalışmadı: AI hisselerindeki çöküşe yükselen faiz ve güçlenen dolar eşlik edince altın, gümüş ve bakır da aynı yönde, hatta bazıları hisselerden sert düştü. Görece koruma yalnızca sağlık tarafından (AGNG, XBI) geldi. Bu tablo, portföyün AI altyapısı ve metaller ağırlığının 'yükselen reel faiz + risk iştahında çöküş' senaryosuna karşı ortak bir zaafı olduğunu gösteriyor."
-   ],
-   "highlights": [
-    "Nvidia: 3. çeyrekte 115,8 milyar $ ile rekor gelir açıkladı ve beklentileri yükseltti; ancak yönetim kurulu Jensen Huang'ın geri dönüşünü reddetti, geçici CEO Colette Kress Çin'e H200 satışlarını durdurdu, Moody's kredi görünümünü pozitiften durağana çekti. Kaliforniya Başsavcılığı Çin bağlantıları ve yatırımcıların yanıltılmış olabileceği iddiasıyla celp gönderdi; cuma günü olası SEC muhasebe incelemesi haberleriyle hisse yaklaşık %14 düştü.",
-    "AMD: Hafta %20,3 geriledi. Hunterbrook'un, AMD ürünlerini kara listedeki bir Çinli sunucu üreticisiyle ilişkilendiren açığa satış raporu perşembe %7,7, cuma %13,3'lük düşüşlerin başlıca nedeni oldu. Çarşamba ise OpenAI'ın AMD GPU IP'sinde %14'e varan verim artışı açıklaması ve Core Scientific'in Teksas veri merkezinde ana kiracılık haberiyle hisse %5,3 yükselmişti.",
-    "Anthropic: 83 $'dan fiyatlanan halka arzla 81,3 milyar $ toplayarak tarihin en büyük halka arzını yaptı (yaklaşık 1,41 trilyon $ değerleme). İlk gün %17 yükselen hisse cuma %9 civarı düştü; Asya'da SoftBank %15 geriledi, Tayvan borsası on yılların en kötü haftasını yaşadı.",
-    "Vertiv ve Credo: Vertiv, Infineon ile üç yıllık güç yarı iletkeni tedarik anlaşması ve Solenis ile sıvı soğutma ortaklığı duyurdu; Evercore 325 $ hedefini korudu, buna rağmen hisse %18,1 düştü. Credo, Marvell ile kablo teknolojisi patent davasını uzlaşmayla kapattı; yine de haftayı %24,3 kayıpla bitirdi.",
-    "AGNG holdingleri: Eli Lilly, Calytrix Bio'yu 1,5 milyar $'a kadar nakitle alıyor, Stipple Bio ile 5,9 milyar $'lık onkoloji ortaklığı kurdu ve Pennsylvania'da 3,5 milyar $'lık obezite ilacı fabrikasının inşasına başladı. Merck üç Faz 3 kan kanseri çalışmasını (nemtabrutinib) durdurdu, ancak sac-TMT mide-yemek borusu kanserinde Faz 3'te genel sağkalım hedefine ulaştı. CVS'nin GLP-1 fiyat baskısı raporu sektör için olumsuz bir not oldu.",
-    "Metaller: Fed tutanakları sonrası altın 3.700 $'ın altını gördü; Tudor, Druckenmiller'ın ardından bakır madencilerini satıp altın ve gümüş pozisyonunu artırdı. UBS bakırdaki satışın uzun vadede fırsat olabileceğini, LME'de 12.000 $/ton seviyesini teknik destek olarak gördüğünü belirtti."
-   ],
-   "nextWeek": [
-    "24 Kasım Salı, ABD kapanış sonrası (TR saatiyle 25 Kasım gece): Dell 3. çeyrek (FY27) bilançosu. Beklenti hisse başı ~6,63 $ ve ~50,6 milyar $ gelir; 95 milyar $'lık AI sunucu siparişinin gelire dönüşüp dönüşmediği, AI harcamasına dair kaygıların ortasında DELL'in yanı sıra Vertiv, Credo, AMD ve SMH/SOXX için de önemli bir sinyal olacak.",
-    "24 Kasım Salı: ABD Conference Board tüketici güveni (beklenti 92,0, önceki 91,7). Hisse satışının tüketiciye yansıyıp yansımadığını gösterecek.",
-    "25 Kasım Çarşamba: ABD dayanıklı mal siparişleri (beklenti %0,0, önceki %1,9) ve haftalık işsizlik başvuruları (önceki 203 bin). Güçlü veri, 9 Aralık Fed toplantısında faiz artırımı beklentisini pekiştirerek altın (IAU), gümüş (SLV) ve büyüme hisselerine baskı yapabilir.",
-    "26 Kasım Perşembe ABD piyasaları Şükran Günü nedeniyle kapalı, 27 Kasım Cuma yarım gün. Düşük işlem hacmi, zaten yüksek olan oynaklığı (VIX 30'un üzerinde) büyütebilir.",
-    "Bir sonraki hafta için erken not: 1 Aralık'ta Credo bilançosu (beklenti hisse başı 1,31 $, gelir ~542 milyon $) ve ISM imalat endeksi; 4 Aralık'ta Kasım istihdam raporu."
-   ],
-   "watch": [
-    "Fed'in Aralık'ta faiz artırması neredeyse tamamen fiyatlanmış durumda; 50 baz puan ya da 2027 için daha sert bir sinyal, hem AI hisselerini hem de altın/gümüşü aynı anda baskılamayı sürdürebilir.",
-    "Nvidia ve AMD'deki hukuki riskler (Kaliforniya celbi, olası SEC incelemesi, Çin bağlantılı açığa satış iddiaları) ve genişleyen ihracat kısıtlamaları, SMH/SOXX'taki en büyük ağırlıklar üzerinden portföyü doğrudan etkiliyor; yeni haber akışı ani hareketlere yol açabilir.",
-    "AI altyapı talebine dair sorgulama: Anthropic'in halka arz sonrası düşüşü, Google'ın çip sevkiyatlarını kısacağına dair doğrulanmamış haberler ve Trump'ın yurt dışında veri merkezi kuran şirketlere vergi tehdidi, Dell, Vertiv ve Credo için değerleme baskısını uzatabilir.",
-    "Kurumsal 13F verisinde (30 Eylül itibarıyla) Capital Research'ün Credo pozisyonunu yaklaşık 4,2 katına, Fidelity'nin AMD pozisyonunu iki katına çıkardığı görülüyor; bu fonların sert düşüşte nasıl davrandığı bir sonraki dönem açıklamalarında izlenmeli."
-   ]
-  },
-  {
-   "id": "2026-W46",
-   "weekEnd": "2026-11-13",
-   "range": "9–13 Kasım 2026",
-   "publishedAt": "2026-11-13T22:40:40Z",
-   "title": "Nvidia'da Huang şoku AMD'yi uçurdu, altın 4 gün üst üste düştü",
-   "movers": [
-    {
-     "t": "AMD",
-     "pct": 18.5
-    },
-    {
-     "t": "VRT",
-     "pct": 10.49
-    },
-    {
-     "t": "CRDO",
-     "pct": 9.39
-    },
-    {
-     "t": "SOXX",
-     "pct": 9.12
-    },
-    {
-     "t": "SMH",
-     "pct": 4.68
-    },
-    {
-     "t": "ASML",
-     "pct": 4.52
-    },
-    {
-     "t": "DELL",
-     "pct": 4.48
-    },
-    {
-     "t": "AGNG",
-     "pct": 2.18
-    },
-    {
-     "t": "XBI",
-     "pct": -0.74
-    },
-    {
-     "t": "COPX",
-     "pct": -2.79
-    },
-    {
-     "t": "IAU",
-     "pct": -4.63
-    },
-    {
-     "t": "SLV",
-     "pct": -5.82
-    }
-   ],
-   "summary": [
-    "Geçen haftaki sert satışın ardından çipler toparlandı ama haftanın hikâyesi Nvidia'daki liderlik krizi oldu. Kurucu CEO Jensen Huang hakkında başlatılan soruşturma, 12 Kasım'da istifasıyla sonuçlandı; yatırımcılar bu boşluğun rakiplere yarayacağını fiyatladı. 12 enstrümanın 8'i artıda kapattı: en iyisi %18,5 ile AMD, en kötüsü %5,8 kayıpla gümüş (SLV) oldu. S&P 500 (SPY) haftayı %2,4 artıyla kapatırken eşit ağırlıklı portföy ortalaması yaklaşık %4,1 yükseldi; yani endeksin yaklaşık 1,7 puan önüne geçildi. Ancak haftanın son iki günü yarı iletkenlerde kâr realizasyonu geldi ve kazançların bir kısmı geri verildi.",
-    "Yarı iletkenlerde ayrışma belirgindi: Nvidia'nın ağırlığı yüksek olan SMH %4,7 ile sınırlı kalırken SOXX %9,1 kazandı. AMD, Oppenheimer ve William Blair'in not artışları, Google Cloud anlaşması ve Nvidia'dan kayacağı düşünülen talep beklentisiyle perşembe 582 $'a kadar çıktı; cuma %8,6 düşse de haftayı %18,5 artıda bitirdi. ASML %4,5 yükseldi. AI altyapı tarafında Vertiv %10,5, Credo %9,4, Dell %4,5 kazandı; CoreWeave'in 2026 gelir tahminini yükseltmesi çarşamba günü veri merkezi tedarikçilerinde güçlü bir alım getirdi (Dell o gün %12,9 yükseldi), ama hafta sonuna doğru veri merkezi projelerine yönelik siyasi tepki ve SoftBank'ın güç ekipmanı değer düşüklüğü kaygıları geri döndü. Biyotekte XBI %0,7 geriledi; AGNG ise Eli Lilly'nin satış tahminini yükseltmesi ve Merck'teki olumlu klinik/düzenleyici haberlerle %2,2 kazandı. Değerli metaller haftanın kaybedeni oldu: ABD'de Ekim TÜFE'si beklentinin üzerinde gelince (aylık %0,4; çekirdek %0,3, beklenti %0,2) ve Fed Guvernörü Waller Aralık'ta faiz artırımını, hatta 50 baz puanı açıkça gündeme getirince tahvil getirileri ve dolar yükseldi; ons altın dört gün üst üste düşerek %4,9 kayıpla 3.879 $'a indi. IAU %4,6, SLV %5,8 geriledi. Bakır madencileri (COPX) %2,8 kaybetti.",
-    "Dolar/TL %0,5 yükselerek 50,36'ya çıktı. TL bazında SPY yaklaşık %2,9, eşit ağırlıklı portföy ortalaması yaklaşık %4,6 kazandırdı; AMD TL'de %19,0, Vertiv %11,0 getirirken gümüş %5,4, altın fonu %4,2 kaybettirdi. Çeşitlendirme bu hafta geçen haftanın tersine çalıştı: hisse tarafı toparlanırken metaller, faiz artırımı beklentisinin güçlenmesiyle aşağı yönlü ayrıştı. Bu tablo, altın ve gümüşün her ortamda değil, özellikle faiz beklentisi sabitken ya da düşerken hisselere karşı tampon olduğunu hatırlatıyor; reel faizler yükselirken iki taraf aynı anda da zayıflayabilir."
-   ],
-   "highlights": [
-    "Nvidia: Jensen Huang, bir Çin istihbaratı bağlantılı olduğu iddia edilen kişiyle ilişkisine dair soruşturmanın ardından 12 Kasım'da istifa etti; CFO Colette Kress geçici CEO, Harvey C. Jones yönetim kurulu başkanı oldu. 11–12 Kasım'da 9 kurum Nvidia notunu düşürdü (Bernstein, Evercore, Baird, KeyBanc, Oppenheimer vb.); hedef fiyatlar çoğunlukla 300–500 $ bandından 180–280 $ bandına çekildi. Skandal, Çin'e gelişmiş çip ihracatına ek kısıtlama tartışmasını da yeniden alevlendirdi.",
-    "AMD: Hafta %18,5 yükseldi. Oppenheimer notu 'Outperform'a çekip 600 $ hedef verdi, William Blair da 'Outperform'a yükseltti; BofA hedefini 650 $'dan 700 $'a çıkardı. 5. nesil EPYC işlemcilerin Google Cloud TPU altyapısında kullanılması ve DRAM kullanımını yarıya indiren yeni yazılım/donanım çözümü haftanın şirket haberleri oldu.",
-    "Vertiv: Yıllık temettüsünü %60 artırarak hisse başına 0,25 $'dan 0,40 $'a çıkardı (çeyreklik 0,10 $, 17 Aralık'ta ödenecek); 1,45 milyar $'lık UtilityInnovation Group satın alımını tamamladı ve Infineon ile yeni yarı iletken tedarik anlaşması imzaladı.",
-    "AI talebine dair veriler güçlü kaldı: CoreWeave 2026 gelir ve faaliyet kârı tahminini yükseltip yatırım bütçesini artırdı; TSMC'nin Ekim satışları hem aylık hem yıllık bazda arttı. Bu iki haber, çarşamba günkü çip rallisinin ana tetikleyicisi oldu.",
-    "Sağlık: Eli Lilly 2026 satış tahminini 92 milyar $'a kadar yükseltti ve 3,4 milyar $'lık yeni üretim tesisinin temelini attı; Merck'in efinopegdutide adayı MASH'te Faz 2'de olumlu sonuç verdi, ENFLONSIA aşısı için AB'de olumlu CHMP görüşü çıktı. FDA'nın GLP-1 ürünlerine görme kaybı uyarısı eklemesi Lilly ve Novo hisselerini etkilemedi.",
-    "Bakır: Teck'in Kanada'daki Highland Valley Copper madenindeki grev genişleyerek limana uzandı; Hudbay ise Copper Mountain'daki iyileşmeyle maliyet beklentisini düşürdü. Buna rağmen faiz kaygısı ağır bastı ve COPX haftayı %2,8 ekside kapattı."
-   ],
-   "nextWeek": [
-    "17 Kasım Salı, ABD piyasa kapanışı sonrası (TR saatiyle 18 Kasım gece 00:20 civarı): Nvidia 3. çeyrek bilançosu. Huang sonrası ilk sınav; gelir beklentisi yaklaşık 111 milyar $. SMH ve SOXX'taki en büyük ağırlıklardan biri olduğu için doğrudan, AMD, ASML, Credo, Vertiv ve Dell için ise AI harcama sinyali olarak dolaylı önemli.",
-    "17 Kasım Salı: ABD Ekim perakende satışları. Tüketimdeki güç, Aralık faiz artırımı beklentisini besleyebilir; altın (IAU), gümüş (SLV) ve değerlemesi yüksek büyüme hisseleri için önemli.",
-    "18 Kasım Çarşamba: FOMC toplantı tutanakları. Waller'ın 50 baz puan açıklamasının ardından kurulda ne kadar geniş bir artırım eğilimi olduğu görülecek; metaller ve çip ETF'leri faiz yoluna duyarlı.",
-    "19–20 Kasım: Haftalık işsizlik başvuruları ve Michigan tüketici güveni (nihai; beklenti 51). Enflasyon beklentisi bileşeni Fed fiyatlamasını etkileyebilir.",
-    "23 Kasım Pazartesi (hafta sonrası): Dell bilançosu; 30 Kasım'da Credo. Nvidia'nın mesajı, bu iki AI altyapı hissesinin bilanço öncesi seyrini belirleyecek."
-   ],
-   "watch": [
-    "Nvidia belirsizliği iki yönlü: liderlik boşluğu ve olası yeni ihracat kısıtlamaları SMH/SOXX'u baskılayabilir; aynı gelişme AMD'ye talep kayması beklentisi yaratıyor. AMD'nin bir haftada %18,5 yükselip cuma %8,6 geri vermesi oynaklığın çok yüksek olduğunu gösteriyor.",
-    "Fed artık faiz indirimi değil artırımı tartışıyor. Aralık'ta 50 baz puanlık bir artırım ihtimali hem altın/gümüş hem de yüksek değerlemeli AI hisseleri için aynı anda olumsuz olabilir; bu, portföydeki çeşitlendirmenin tampon etkisini zayıflatır.",
-    "Veri merkezlerine yönelik siyasi ve yerel tepki (ara seçim sonrası oylamalar, SoftBank'ın Ohio projesini yeniden değerlendirmesi) Vertiv, Dell ve Credo için talep tarafındaki en önemli risk olmaya devam ediyor.",
-    "13F: Fidelity (FMR) 3. çeyrekte AMD payını %108,5 artırarak 53,3 milyon hisseye (yaklaşık 29,5 milyar $) çıkardı; Capital Research Global Investors da Credo payını %324 artırdı. Büyük kurumların AI tedarikçilerine ilgisi güçlü, ama bu veriler 30 Eylül itibarıyla ve son oynaklığı yansıtmıyor."
-   ]
-  },
-  {
-   "id": "2026-W45",
-   "weekEnd": "2026-11-06",
-   "range": "2–6 Kasım 2026",
-   "publishedAt": "2026-11-06T22:47:37Z",
-   "title": "Seçim sonrası AI satışı: çipler 2020'den beri en kötü günü yaşadı",
-   "movers": [
-    {
-     "t": "SLV",
-     "pct": 5.11
-    },
-    {
-     "t": "IAU",
-     "pct": 4.76
-    },
-    {
-     "t": "AGNG",
-     "pct": 1.97
-    },
-    {
-     "t": "COPX",
-     "pct": -0.92
-    },
-    {
-     "t": "XBI",
-     "pct": -2.42
-    },
-    {
-     "t": "ASML",
-     "pct": -9.01
-    },
-    {
-     "t": "AMD",
-     "pct": -11.05
-    },
-    {
-     "t": "SMH",
-     "pct": -11.25
-    },
-    {
-     "t": "SOXX",
-     "pct": -13.13
-    },
-    {
-     "t": "CRDO",
-     "pct": -20.28
-    },
-    {
-     "t": "VRT",
-     "pct": -21.35
-    },
-    {
-     "t": "DELL",
-     "pct": -22.56
-    }
-   ],
-   "summary": [
-    "Haftanın tek konusu ABD ara seçimleri sonrası AI ve çip hisselerindeki sert satış oldu. Demokratların Kongre'nin iki kanadını da kazanması ve veri merkezi projelerinin oylamalarda büyük ölçüde reddedilmesi çarşamba günü veri merkezi tedarikçilerini vurdu; perşembe ise satış tüm çip sektörüne yayıldı ve PHLX Yarı İletken Endeksi %12,25 düşerek Mart 2020'den bu yana en kötü gününü yaşadı. Cuma günü güçlü istihdam verisiyle kısmi bir tepki alımı geldi ama haftayı kurtarmaya yetmedi. 12 enstrümanın yalnızca 3'ü artıda kapattı: en iyisi %5,1 ile gümüş (SLV), en kötüsü %22,6 kayıpla Dell oldu. S&P 500 (SPY) haftayı %2,7 eksi kapatırken eşit ağırlıklı portföy ortalaması yaklaşık %8,3 geriledi; yani endeksin yaklaşık 5,6 puan gerisinde kalındı.",
-    "AI altyapısı tarafı haftanın en ağır kaybını yaşadı: Dell %22,6, Vertiv %21,4, Credo %20,3 düştü. Üçü de çarşamba ve perşembe günlerinde üst üste çift haneli ya da çift haneye yakın kayıplar verdi (Vertiv çarşamba yaklaşık %13, perşembe yaklaşık %14; Dell sırasıyla yaklaşık %10 ve %14; Credo yaklaşık %11 ve %17). Satışın arkasında seçimle gelen düzenleme kaygısı (veri merkezi inşaatının yavaşlayabileceği endişesi), yılın en çok kazandıranlarında kâr realizasyonu ve yüksek değerlemeler bir arada gösteriliyor. Yarı iletkenlerde SOXX %13,1, SMH %11,3, AMD %11,1, ASML %9,0 kaybetti. AMD'nin rekor çeyrek sonuçları (gelir %45 artışla 13,38 milyar $, veri merkezi %97 artışla 8,5 milyar $) salı akşamı gelse de perşembe hisse %15'in üzerinde düştü; cuma %11 toparlandı. Biyotekte XBI %2,4 geriledi (perşembe yaklaşık %6 düştü, Moderna'nın grip aşısı onayı ve güçlü çeyreği kısmen destek verdi); AGNG ise %2,0 artıyla sağlık tarafında ayrıştı. Metaller haftanın kazananı oldu: seçim sonuçlarının geldiği çarşamba ons altın tek günde %4,1 yükseldi ve haftayı %4,8 artıyla 4.072 $'da kapattı; IAU %4,8, SLV %5,1 kazandı. Bakır madencileri (COPX) %0,9 ile sınırlı kayıpla dalgalı bir hafta geçirdi.",
-    "Dolar/TL %0,4 yükselerek 50,14'e çıktı. TL bazında SPY yaklaşık %2,3, eşit ağırlıklı portföy ortalaması ise yaklaşık %8,0 kaybettirdi; gümüş TL'de %5,6, altın fonu %5,2 kazandırırken Dell %22,2, Vertiv %21,0 kaybettirdi. Çeşitlendirme bu hafta önceki iki haftanın aksine işe yaradı: Fed'in Aralık'ta faiz artırabileceği beklentisi sürse de altın ve gümüş, hisse satışının en sert olduğu günlerde yükselerek gerçek bir tampon oldu; sağlık tarafı (AGNG) da artıda kaldı. Yine de portföyün yarısından fazlasının AI temasına bağlı olması, tek bir siyasi olayın ortalamayı endeksin çok altına çekebildiğini gösterdi."
-   ],
-   "highlights": [
-    "Çip sektöründe tarihi gün: PHLX Yarı İletken Endeksi 5 Kasım'da %12,25 düşerek Mart 2020'den bu yana en büyük günlük kaybını yaşadı; SOXX %12,2, SMH %11,2, Micron %17,5 geriledi. Aynı gün S&P 500 %4'ün üzerinde, Nasdaq %5,5 düştü ve piyasa değerinden yaklaşık 3 trilyon $ silindi.",
-    "Veri merkezi oylamaları: Ara seçimlerde Demokratlar iki meclisi de kazanırken, veri merkezi projeleriyle ilgili yerel oylamaların biri hariç tamamında seçmen projelere karşı çıktı. Goldman Sachs, ABD'de planlanan veri merkezi kapasitesinin yaklaşık %45'inin yeni seçilen valilerin olası kısıtlamalarıyla karşılaşabileceğini tahmin ediyor.",
-    "AMD: 3. çeyrek geliri yıllık %45 artışla 13,38 milyar $'a, veri merkezi geliri %97 artışla 8,5 milyar $'a çıktı; oyun gelirleri ise yaklaşık %40 düştü. Sonuçlar beklentiyi aşsa da hisse sektör satışıyla haftayı %11,1 eksi kapattı.",
-    "Marvell, optik bileşen üreticisi Lumentum'u tamamı hisseyle yaklaşık 115 milyar $'a satın alacağını açıkladı; seyrelme ve finansman kaygısıyla Marvell hissesi pazartesi %13 düştü. Haftanın başındaki bu satış, sektördeki gerginliğin ilk işaretiydi.",
-    "Moderna: FDA mRNA tabanlı mevsimsel grip aşısını 50 yaş üstü için onayladı; şirket 3. çeyrekte beklentileri aşıp kâra geçti ve 2026 gelir büyüme beklentisini %15–25'e yükseltti. Hisse haftayı yaklaşık %15 artıda kapattı (XBI holdingi).",
-    "Novo Nordisk Wegovy hapının güçlü satışlarıyla 3. çeyrekte beklentileri aşıp yıllık görünümünü yükseltti; Eli Lilly ise Hims & Hers ile obezite ilaçlarına erişim ortaklığı kurdu (ikisi de AGNG holdingi). Not: SOXX bu hafta 3'e 1 pay bölünmesi yaptı; fiyatın yaklaşık üçte birine inmesi kayıp değildir, haftalık getiri bölünmeye göre düzeltilerek hesaplandı."
-   ],
-   "nextWeek": [
-    "10 Kasım Salı 16:30 TSİ – ABD Ekim enflasyonu (TÜFE): Cuma günkü güçlü istihdam verisi (165 bin yeni iş, işsizlik %4,1) Aralık'ta faiz artırımı beklentisini güçlendirdi; yüksek bir TÜFE hem büyüme hisselerine (SMH, SOXX, AMD) hem de faiz getirmeyen altın ve gümüşe (IAU, SLV) baskı yapabilir.",
-    "10 Kasım Salı (kapanış sonrası) – CoreWeave bilançosu: AI bulut kiralama tarafındaki harcama iştahı, seçim sonrası sorgulanan veri merkezi yatırımlarının ilk testi; Vertiv, Dell, Credo ve AMD için yön verici olabilir.",
-    "12 Kasım Perşembe (kapanış sonrası) – Applied Materials (beklenti HBK ~4,06 $) ve Cisco (~1,15 $) bilançoları: Çip ekipmanı siparişleri ASML ve çip fonları (SMH, SOXX) için, Cisco'nun AI ağ talebi ise Credo için önemli. Aynı gün Nebius (açılış öncesi) ve Cerebras (kapanış sonrası) da sonuç açıklıyor.",
-    "12 Kasım Perşembe – Hudbay Minerals (COPX holdingi, beklenti HBK ~0,36 $) ve Twist Bioscience (XBI holdingi) bilançoları; ayrıca haftalık işsizlik başvuruları (önceki 189 bin).",
-    "13 Kasım Cuma 16:30 TSİ – ABD Ekim üretici fiyatları (ÜFE): TÜFE ile birlikte Fed'in Aralık kararına dair beklentiyi şekillendirecek; metaller ve faize duyarlı büyüme hisseleri için önemli.",
-    "17 Kasım Salı (bir sonraki hafta) – Nvidia bilançosu: SMH ve SOXX'un en büyük holdinglerinden biri; seçim sonrası AI talebine dair en kritik veri olacak, hafta boyunca beklenti fiyatlaması görülebilir."
-   ],
-   "watch": [
-    "Düzenleme riski: Yeni Kongre ve valilerin veri merkezi inşaatına getirebileceği kısıtlamalar netleşene kadar Vertiv, Dell ve Credo'da oynaklık yüksek kalabilir; bu üç hisse 52 haftalık zirvelerinin %45–61 altında.",
-    "Fed ve faizler: 10 yıllık ABD tahvil faizi %4,86'ya çıktı ve piyasa Aralık'ta artırımı ağırlıklı olarak fiyatlıyor. Bu hafta altın bu baskıya rağmen yükseldi; ancak enflasyon verisi sürpriz yaparsa metallerdeki tampon etkisi zayıflayabilir.",
-    "Yoğunlaşma: Portföyün 12 enstrümanından 7'si (SMH, SOXX, AMD, ASML, CRDO, VRT, DELL) AI temasına bağlı ve bu hafta hepsi aynı yönde %9–23 düştü. Cuma günkü tepki alımının kalıcı olup olmadığı ve sert günlerin tekrarlanıp tekrarlanmadığı izlenmeli."
-   ]
-  },
-  {
-   "id": "2026-W44",
-   "weekEnd": "2026-10-30",
-   "range": "26–30 Ekim 2026",
-   "publishedAt": "2026-10-30T22:42:30Z",
-   "title": "Vertiv %20 uçtu; Intel'in cuma çöküşü çip kazançlarını sildi",
-   "movers": [
-    {
-     "t": "VRT",
-     "pct": 19.69
-    },
-    {
-     "t": "XBI",
-     "pct": 4.25
-    },
-    {
-     "t": "CRDO",
-     "pct": 2.56
-    },
-    {
-     "t": "AGNG",
-     "pct": 2.4
-    },
-    {
-     "t": "ASML",
-     "pct": -0.42
-    },
-    {
-     "t": "SMH",
-     "pct": -0.83
-    },
-    {
-     "t": "SOXX",
-     "pct": -1.4
-    },
-    {
-     "t": "COPX",
-     "pct": -1.74
-    },
-    {
-     "t": "AMD",
-     "pct": -2.25
-    },
-    {
-     "t": "IAU",
-     "pct": -2.94
-    },
-    {
-     "t": "DELL",
-     "pct": -7.12
-    },
-    {
-     "t": "SLV",
-     "pct": -8.52
-    }
-   ],
-   "summary": [
-    "Hafta iki ayrı parçadan oluştu. Pazartesiden perşembeye AI tarafı güçlü bir toparlanma yaşadı: perşembe kapanışında SMH %6,5, SOXX %7,5, AMD %9,6, Vertiv %26,6 artıdaydı. Cuma günü ise Intel'in nakit yakacağını açıklamasıyla hissenin tarihinin en sert günlük düşüşünü (yaklaşık %29) yaşaması küresel bir çip satışını tetikledi; Amazon'un gelecek yıl için daha yüksek yatırım harcaması sinyali de AI harcamalarının finansmanı kaygısını yeniden alevlendirdi. Sonuçta 12 enstrümanın 4'ü artıda kapattı. En iyisi %19,7 ile Vertiv, en kötüsü %8,5 kayıpla gümüş (SLV) oldu. S&P 500 (SPY) haftayı %0,6 eksi kapatırken eşit ağırlıklı portföy ortalaması yaklaşık %0,3 artıda kaldı; yani endeksin yaklaşık 0,9 puan önünde bitirildi, bunun büyük kısmı Vertiv'den geldi.",
-    "Yarı iletkenlerde cuma tek başına haftayı belirledi: SOXX o gün %8,2, SMH %6,9, AMD %10,8, ASML %6,6 düştü; haftalık bazda SMH %0,8, SOXX %1,4, AMD %2,3, ASML %0,4 ekside kaldı. Talep tarafındaki haberler (SK Hynix'in rekor kârı, Meta'nın AI finansmanı için büyük kaynak araması, Nvidia–Anthropic veri merkezi kredisi) olumluydu; satışın kaynağı Intel'e özgü sorunlar ve sektörün yüksek değerlemesiydi. AI altyapısında ayrışma belirgindi: Vertiv, organik siparişlerini iki katından fazla artırdığı ve yıllık beklentisini yükselttiği güçlü 3. çeyrekle çarşamba %16,5 yükseldi; cuma %5,4 düşse de haftanın açık ara lideri oldu. Dell ise salı %7,5 yükseldikten sonra Intel'in zayıf PC talebi uyarısıyla cuma %10,8 düşüp haftayı %7,1 eksi kapattı. Credo salı %10,8'lik sıçramanın ardından cuma %8,6 geriledi ama haftayı %2,6 artıda bitirdi. Biyotekte XBI %4,3, AGNG %2,4 yükseldi; Eli Lilly'nin %39'luk gelir artışı ve cuma günü savunmacı sektörlere yönelim sağlığı destekledi. Metallerde tablo zayıftı: Fed faizi %3,75–4,00'te tuttu ama iki üye artırım yönünde oy kullandı ve piyasa Aralık'ta artırımı büyük olasılık olarak fiyatlıyor. Bu, faiz getirmeyen metallere baskı yaptı: ons altın %3,2 düşerek 3.884 $'a indi (IAU −%2,9, cuma 52 haftanın en düşüğünü gördü), gümüş %8,5 kaybetti. Bakır madencileri (COPX) perşembeye kadar %3,8 artıdayken cuma %5,4 düşerek haftayı %1,7 eksi kapattı.",
-    "Dolar/TL %0,5 yükselerek 49,95'e çıktı. TL bazında SPY yaklaşık yatay (−%0,04), eşit ağırlıklı portföy ortalaması ise yaklaşık %0,8 artıda; Vertiv TL'de %20,3, XBI %4,8 kazandırırken gümüş %8,0, Dell %6,6 kaybettirdi. Çeşitlendirme bu hafta yine kısmen çalıştı: cuma günkü çip satışında sağlık tarafı (AGNG cuma da artıda kapattı) tampon görevi gördü. Altın ise Fed'in sıkı duruşu nedeniyle üst üste ikinci hafta koruma sağlamadı ve AI satışıyla aynı gün düştü. Portföyün AI'a bağlı yarısında kayıpların yine tek bir günde toplandığı, ancak şirkete özgü güçlü bir sonuçla (Vertiv) bunun dengelenebildiği görüldü."
-   ],
-   "highlights": [
-    "Vertiv: 3. çeyrekte net satışlar %61 artışla 4,31 milyar $'a, düzeltilmiş hisse başı kâr %78 artışla 2,21 $'a çıktı; organik siparişler iki katından fazla arttı. 2026 satış beklentisi 650 milyon $ yükseltilerek 14,45–14,85 milyar $'a çekildi; hisse çarşamba %16,5 yükseldi.",
-    "Intel: Zayıf PC pazarı, üretim sorunları ve yüksek yatırım harcaması nedeniyle bu yıl nakit yakacağını açıkladı; hisse cuma yaklaşık %29 düşerek tarihinin en kötü gününü yaşadı ve SOXX'u %8,2, SMH'ı %6,9 aşağı çekti.",
-    "AMD ve Dell: Cuma günü ikisi de %10,8 düştü. AMD perşembe kapanışında haftalık %9,6 artıdaydı; Dell'de ise Intel'in PC uyarısı sunucu ve PC tarafına doğrudan yansıdı (HP de yaklaşık %9 geriledi).",
-    "Eli Lilly (AGNG/XBI tarafı): 3. çeyrek geliri Mounjaro ve Zepbound talebiyle %39 artarak 24,4 milyar $'a ulaştı; Biogen de gelirini %11 artırdı. Cuma günü sağlık sektörü yükselen az sayıdaki gruptan biriydi.",
-    "Fed: Faiz 10-2 oyla %3,75–4,00'te sabit tutuldu; Lisa Cook ve Beth Hammack 25 baz puan artırım istedi. Vadeli piyasalar Aralık toplantısında artırım olasılığını yaklaşık %83 olarak fiyatladı; bu, altın ve gümüş üzerindeki baskının temel nedeni oldu.",
-    "Bakır: Teck'in Kanada'daki en büyük bakır madeni Highland Valley'de grev başladı; arz tarafını destekleyen bu habere rağmen COPX cuma genel satışa katılarak %5,4 düştü."
-   ],
-   "nextWeek": [
-    "2 Kasım (Pzt): ABD ISM imalat endeksi (önceki 54,5) — COPX, SMH/SOXX ve metaller için büyüme sinyali; güçlü veri Fed artırım beklentisini de besleyebilir.",
-    "3 Kasım (Salı): AMD 3. çeyrek bilançosu (kapanış sonrası) — cuma %10,8 düşen AMD ve ağırlığı yüksek olduğu SMH/SOXX için haftanın ana olayı; Intel sonrası veri merkezi ve PC talebine dair yorumlar kritik.",
-    "3 Kasım (Salı): ABD ara seçimleri ve Türkiye Ekim enflasyonu — seçim sonucu sağlık politikası (XBI, AGNG) ve genel risk iştahı açısından, TÜFE ise TL ve TCMB beklentileri açısından önemli.",
-    "4 Kasım (Çarş): Novo Nordisk bilançosu, ISM hizmet ve ADP istihdamı; Hudbay Minerals bilançosu — Novo AGNG/XBI tarafındaki obezite ilacı rekabeti için, Hudbay COPX için izlenecek.",
-    "6 Kasım (Cuma): ABD tarım dışı istihdam ve işsizlik oranı (önceki 29 bin, %4,2) ile Moderna bilançosu — istihdam verisi Aralık faiz artırımı olasılığını ve dolayısıyla altın/gümüşü doğrudan etkileyebilir."
-   ],
-   "watch": [
-    "Faiz artırımı riski: Fed'de iki üyenin artırım yönünde oy kullanması ve piyasanın Aralık'ı büyük olasılıkla fiyatlaması hem yüksek değerlemeli AI hisselerini hem de altın/gümüşü aynı anda baskılıyor; iki koruma ayağının birlikte zayıflaması çeşitlendirmeyi sınırlıyor.",
-    "Değerli metallerde dip arayışı: IAU cuma 52 haftanın en düşüğünü gördü, SLV 52 haftalık dibine (42,51 $) yaklaşık %5 uzaklıkta; ons altın 4.000 $'ın altında kalıcılaşıyor.",
-    "Yoğunlaşma riski: Portföyün yarıdan fazlası AI temasına bağlı ve son iki haftada kayıplar tek günlere (23 Ekim perşembe, 30 Ekim cuma) yığıldı. AMD bilançosu bu kırılganlığı yeniden test edecek.",
-    "Vertiv'in sert yükselişi: Hisse bir haftada %20 değer kazandı ve portföy içindeki ağırlığı kendiliğinden arttı; cuma günkü %5,4'lük geri çekilme, güçlü sonuca rağmen sektör satışlarından etkilenebildiğini gösterdi."
-   ]
-  },
-  {
-   "id": "2026-W43",
-   "weekEnd": "2026-10-23",
-   "range": "19–23 Ekim 2026",
-   "publishedAt": "2026-10-23T22:40:14Z",
-   "title": "Meta'nın harcama planı AI'ı yine vurdu; sağlık öne çıktı, Credo %13 düştü",
-   "movers": [
-    {
-     "t": "XBI",
-     "pct": 3.62
-    },
-    {
-     "t": "AGNG",
-     "pct": 3.23
-    },
-    {
-     "t": "DELL",
-     "pct": 1.05
-    },
-    {
-     "t": "AMD",
-     "pct": -2.26
-    },
-    {
-     "t": "SMH",
-     "pct": -2.33
-    },
-    {
-     "t": "SOXX",
-     "pct": -3.08
-    },
-    {
-     "t": "IAU",
-     "pct": -4.07
-    },
-    {
-     "t": "ASML",
-     "pct": -4.25
-    },
-    {
-     "t": "SLV",
-     "pct": -5.42
-    },
-    {
-     "t": "VRT",
-     "pct": -5.86
-    },
-    {
-     "t": "COPX",
-     "pct": -8.61
-    },
-    {
-     "t": "CRDO",
-     "pct": -13.21
-    }
-   ],
-   "summary": [
-    "Hafta, ilk üç gün toparlanma ile başladı ama perşembe günü sert bir satışla bozuldu. Meta'nın 3. çeyrek sonuçlarında yapay zekâ harcamalarını daha da artırma planı ve bunun nasıl finanse edileceği sorusu, İran kaynaklı petrol yükselişiyle aynı güne denk geldi; Nasdaq 100 perşembe yaklaşık %2,9 düşerek dört ayın en kötü gününü yaşadı. 12 enstrümanın 3'ü artıda kapattı: en iyisi %3,6 ile XBI, onu %3,2 ile AGNG izledi. En kötüsü %13,2 kayıpla Credo oldu. S&P 500 (SPY) haftayı yalnızca %0,4 eksi kapatırken eşit ağırlıklı portföy ortalaması yaklaşık %3,4 geriledi; yani endeksin yaklaşık 3 puan gerisinde kalındı.",
-    "Yarı iletkenlerde SMH %2,3, SOXX %3,1, AMD %2,3, ASML %4,3 geriledi; kayıpların neredeyse tamamı perşembe geldi (SMH −%6,0, AMD −%8,1, ASML −%6,9). Talep tarafında haberler olumsuz değildi: ASML yıllık gelir beklentisinin alt bandını 44–45 milyar €'ya yükseltti, TSMC rekor kârın ardından ABD'de yeni kapasite seçeneklerini konuştu. Sorun yine değerleme ve finansmandı. AI altyapısında Dell, Super Micro'nun güçlü ön sonuçlarıyla salı-çarşamba yükselip haftayı %1,1 artıda bitirdi; Vertiv ise Nvidia ile modüler AI fabrikası duyurusuna rağmen Meta haberiyle perşembe %7,8 düştü ve haftayı %5,9 eksi kapattı. Credo'da perşembe (−%10,7) ve cuma (−%9,5) üst üste sert kayıplar yaşandı; cuma günkü düşüşte MaxLinear CEO'sunun 1.6T aktif elektrik kablosu pazarının %20–30'unu hedeflediğini söylemesi, yani Credo'nun neredeyse tek başına hâkim olduğu alanda rekabet kaygısı belirleyici oldu. Sağlıkta tablo daha iyiydi: XBI pazartesi-salı %6'ya yakın yükselip Moderna-Merck melanom aşısı verisinin beklentiyi karşılamamasıyla son üç günde bir kısmını geri verdi; AGNG, Eli Lilly ve Merck haberleriyle haftayı %3,2 artıda kapattı. Metallerde ons altın %4,2 düşüp Temmuz'dan bu yana ilk kez 4.000 $'ın altına indi (IAU −%4,1); petroldeki yükseliş Fed'in daha sıkı kalacağı beklentisini güçlendirdi. Gümüş (SLV) %5,4, bakır madencileri (COPX) %8,6 kaybetti; Southern Copper rekor çeyrek açıklamasına rağmen perşembe %7 civarı düştü.",
-    "Dolar/TL %0,4 yükselerek 49,69'a çıktı; TL bazında kayıplar bu kadar hafifledi. TL'de SPY yaklaşık yatay (−%0,1), XBI %4,0, AGNG %3,6 artıda; Credo %12,9, COPX %8,3 ekside, eşit ağırlıklı portföy ortalaması TL'de yaklaşık %3,1 eksi. Çeşitlendirme bu hafta kısmen çalıştı: sağlık tarafı (XBI ve AGNG) AI satışına karşı gerçek bir tampon oldu. Buna karşılık altın, faiz artırımı beklentisi ve güçlü petrol nedeniyle bu kez koruma sağlamadı, hatta gümüş ve bakırla birlikte düştü. Portföyün yarıdan fazlasının AI temasına bağlı olması, perşembe gibi günlerde kayıpların aynı anda geldiğini bir kez daha gösterdi."
-   ],
-   "highlights": [
-    "Meta: Gelir beklentiyi aşsa da daha yüksek yatırım harcaması planı hisseyi perşembe yaklaşık %7 düşürdü; satış GE Vernova (−%11), Vertiv (−%7,8), Eaton gibi güç ekipmanı şirketlerine de yayıldı.",
-    "ASML: Güçlü sipariş ve marj artışıyla 2026 gelir beklentisini 44–45 milyar €'ya çekti; buna rağmen hisse perşembe %6,9 düşüp haftayı %4,3 eksi kapattı.",
-    "Credo: MaxLinear, Credo'nun pazarın yaklaşık %93–99'una sahip olduğu 1.6T aktif elektrik kablosu (AEC) segmentinde %20–30 pay hedeflediğini açıkladı; hisse cuma sabah 6 ayın dibini gördü. Aynı hafta bir yöneticinin yaklaşık 4,75 milyon $'lık hisse satışı da bildirildi.",
-    "Dell / Super Micro: Super Micro'nun beklentinin çok üzerindeki ön satış rakamları AI sunucu talebine güveni artırdı; Dell çarşamba %5,3 yükseldi, perşembe %6,8 geri verdi, haftayı %1,1 artıda bitirdi.",
-    "Moderna–Merck: Melanom aşısı Faz 3'te nüks veya ölüm riskini %42 azalttı, ancak yüksek beklentiyi aşamadı ve iki hisse de sert düştü; XBI bu haberden sonra iki gün geriledi ama haftayı yine %3,6 artıda kapattı.",
-    "Bakır: Southern Copper üst üste ikinci çeyrekte rekor satış ve net kâr açıkladı, 2026 için 918 bin ton üretim bekliyor; Hudbay ile Mitsubishi Arizona'daki Copper World projesine onay verdi. Buna karşın bakır fiyatındaki geri çekilmeyle COPX haftayı %8,6 eksi kapattı."
-   ],
-   "nextWeek": [
-    "27 Ekim (Salı): ABD dayanıklı mal siparişleri (beklenti %1,6) ve Conference Board tüketici güveni (beklenti 80,5) — genel risk iştahı ve faiz beklentileri için.",
-    "28 Ekim (Çarşamba): Fed faiz kararı (%4,00; piyasada değişiklik beklenmiyor, Aralık'ta artırım olasılığı yüksek fiyatlanıyor). Basın toplantısındaki ton IAU, SLV ve değerlemesi yüksek AI hisseleri için haftanın ana belirleyicisi.",
-    "28 Ekim: Vertiv 3. çeyrek bilançosu (açılış öncesi, HBK beklentisi ~1,85 $) — doğrudan VRT pozisyonu ve Meta sonrası AI altyapı talebine dair ilk somut cevap; aynı gün Biogen (XBI).",
-    "29 Ekim (Perşembe): Intel bilançosu (kapanış sonrası; SMH/SOXX), Eli Lilly ve Merck (AGNG), Teck Resources (COPX); ayrıca ABD PCE enflasyon verisi bekleniyor.",
-    "Hafta içinde Microsoft, Alphabet ve Amazon sonuçları: AI yatırım harcaması planları SMH, SOXX, AMD, Dell, Vertiv ve Credo'nun yönünü doğrudan etkileyecek.",
-    "30 Ekim (Cuma): AbbVie bilançosu — AGNG'nin en büyük holdinglerinden; hafta içinde açıklanan zayıf Faz 3 verisinin ardından boru hattı yorumları önemli."
-   ],
-   "watch": [
-    "Faiz ve petrol: Petroldeki yükseliş ve Fed'in yıl sonuna doğru artırım yapabileceği beklentisi hem büyüme hisselerini hem altını aynı anda baskılıyor; Fed'in mesajı bu iki etkiyi büyütebilir ya da hafifletebilir.",
-    "AI harcamalarının finansmanı: Meta sonrası piyasa, büyük teknoloji şirketlerinin yatırım artışını ödül değil risk olarak okumaya başladı. Microsoft, Alphabet ve Amazon'un mesajları bu algıyı ya pekiştirecek ya da kıracak; portföyün 7 enstrümanı bu temaya bağlı.",
-    "Credo'da rekabet: MaxLinear'ın AEC pazarına girişi, Credo'nun çok yüksek pazar payına dayanan değerlemesi için yeni bir risk; hisse üç haftadır düşüyor.",
-    "Bakırda arz riski: Teck'in Highland Valley madeninde grev bildirimi ve Şili'deki hava kaynaklı üretim aksamaları bakır fiyatını destekleyebilir, ama son haftalarda COPX'i fiyat düşüşü ve genel risk iştahı yönetiyor."
-   ]
-  },
-  {
-   "id": "2026-W42",
-   "weekEnd": "2026-10-16",
-   "range": "12–16 Ekim 2026",
-   "publishedAt": "2026-10-16T22:40:54Z",
-   "title": "AI finansman kaygısı ve sıcak enflasyon: Dell %23, Credo %22 düştü",
-   "movers": [
-    {
-     "t": "AGNG",
-     "pct": 3.31
-    },
-    {
-     "t": "IAU",
-     "pct": -0.66
-    },
-    {
-     "t": "SLV",
-     "pct": -5.97
-    },
-    {
-     "t": "XBI",
-     "pct": -6.13
-    },
-    {
-     "t": "COPX",
-     "pct": -6.73
-    },
-    {
-     "t": "ASML",
-     "pct": -7.8
-    },
-    {
-     "t": "SMH",
-     "pct": -10.53
-    },
-    {
-     "t": "SOXX",
-     "pct": -11.8
-    },
-    {
-     "t": "AMD",
-     "pct": -13.05
-    },
-    {
-     "t": "VRT",
-     "pct": -14.98
-    },
-    {
-     "t": "CRDO",
-     "pct": -21.63
-    },
-    {
-     "t": "DELL",
-     "pct": -22.95
-    }
-   ],
-   "summary": [
-    "Portföy açısından yılın en sert haftalarından biri yaşandı. Yapay zekâ yatırımlarının nasıl finanse edileceğine dair soru işaretleri (CoreWeave tahvillerindeki satış, Broadcom CEO'su Hock Tan'ın sermayeye erişim uyarısı) ile beklentinin üzerinde gelen ABD enflasyonu aynı haftaya denk geldi. 12 enstrümandan yalnızca AGNG (+%3,3) artıda kapattı; en kötüsü %23,0 düşüşle Dell oldu, Credo %21,6 ile onu izledi. S&P 500 (SPY) %2,0 gerilerken eşit ağırlıklı portföy ortalaması yaklaşık %9,9 eksi; yani endeksin yaklaşık 8 puan gerisinde. Nasdaq 100 haftayı yaklaşık %5,5 kayıpla, Philadelphia yarı iletken endeksi cuma günü üst üste sekizinci düşüşüyle kapattı.",
-    "Yarı iletkenlerde SMH %10,5, SOXX %11,8 geriledi; AMD %13,1 kaybetti. Satışın kaynağı talep değil finansman ve değerleme kaygısıydı: TSMC 3. çeyrekte geliri %50,9 artışla 46,4 milyar $'a, net kârı %68,7 artışla 23,7 milyar $'a çıkararak rekor kırdı, ASML de rekor kâr açıklayıp 2026 satış tahminini yükseltti; buna rağmen ikisinin hisseleri de düştü (ASML −%7,8). Bellek tarafında Çinli CXMT'nin ilerlemesi ve arz fazlası endişesi Micron ve SK Hynix'i vurdu, bu da SOXX'i SMH'den daha fazla etkiledi. AI altyapısında en ağır darbeyi kaldıraçlı ve değerlemesi yükselmiş isimler aldı: Barclays'in notu düşürmesiyle Dell salı günü %11,3, çarşamba %6,8 düştü; Credo pazartesi %7,3, çarşamba %9,6 kaybetti; Vertiv 21 Ekim'deki bilançosu öncesinde %15,0 geriledi. Para savunmacı sektörlere döndü: AbbVie ve Eli Lilly rekor seviyelere yaklaşırken AGNG %3,3 kazandı; XBI ise cuma günkü %3,6'lık düşüşle haftayı %6,1 eksi kapattı. Metallerde ons altın %0,7, IAU %0,7 geriledi; Fed'in faiz artırabileceği beklentisi altını baskılasa da düşüş sınırlı kaldı. Gümüş (SLV) %6,0, bakır madencileri (COPX) %6,7 düştü; bakırda ABD enflasyonu ve Şili'deki grev riskinin azalması fiyatları aşağı çekti.",
-    "Dolar/TL %0,5 yükselerek 49,52'ye çıktı ve TL bazında kayıpları aynı oranda hafifletti: TL'de SPY yaklaşık %1,5, IAU %0,1 ekside; Dell %22,5, Credo %21,2 kayıpta, eşit ağırlıklı portföy ortalaması TL'de yaklaşık %9,4 eksi. Çeşitlendirme bu hafta yalnızca kısmen işe yaradı: altın ve AGNG tampon görevi gördü, ama biyotek, gümüş ve bakır da genel risk iştahı kaybıyla düştü. 12 enstrümanın 7'sinin yapay zekâ temasına bağlı olması, faiz ve finansman kaygısı aynı anda yükseldiğinde portföyün büyük bölümünün birlikte hareket ettiğini açıkça gösterdi."
-   ],
-   "highlights": [
-    "ABD enflasyonu: Eylül TÜFE yıllık %3,7 ile %3,6 beklentisini aştı (Ağustos %3,4); çekirdek TÜFE aylık %0,3 ile %0,2 beklentinin üzerinde geldi. CME FedWatch'a göre Ekim toplantısında faiz artırımı olasılığı %51,5'e çıktı; 10 yıllık ABD tahvil faizi hafta içinde %5,3'e kadar yükseldi, cuma %5,09'da kapandı.",
-    "CoreWeave: Tahvil getirilerinin %15 civarına çıkması AI altyapısının borçla finansmanını sorgulattı; Nvidia CEO'su Jensen Huang'ın kaygıları önemsiz bulması perşembe kısa bir rahatlama sağladı, ancak cuma CoreWeave yaklaşık %12 düştü ve AMD (−%6,0), Micron, Broadcom da sert geriledi.",
-    "Dell (−%23,0): Barclays notu 'Overweight'tan 'Equal Weight'e indirdi, hedefi 574 $; kurumsal AI harcamalarında anlamlı bir dönüş görmediğini ve donanım büyümesinin önemli kısmının bellek fiyat artışından geldiğini savundu. Hisse 451,5 $ ile analistlerin ortalama hedefi 593 $'ın belirgin altına indi.",
-    "TSMC ve ASML: TSMC altıncı çeyrek üst üste rekor kâr açıkladı ve ileri teknoloji talebinin kapasiteyi aştığını teyit etti. ASML'nin Çin'e satışları çeyreklik %109 arttı, şirket Çin'in yıllık satışlardaki payının ~%20 olmasını bekliyor; Tayvan'ın Çin'e AI çipi ihracatını sıkılaştırma hazırlığı bu açıdan izlenmeli.",
-    "Sağlık rotasyonu: AbbVie–Genmab'in epcoritamab Faz 3 çalışmasında hastalık ilerleme riskini %51 azaltması ve Merck–Moderna'nın kanser aşısı çalışmalarını genişletmesi sektöre ilgiyi artırdı; Moderna yıl başından bu yana yaklaşık yedi kat yükselerek rekor gördü (AGNG, XBI).",
-    "Bakır: Anglo American CEO'su AI ve veri merkezleri kaynaklı bakır kıtlığı nedeniyle teknoloji şirketlerinden yoğun ilgi gördüklerini söyledi; Teck ile planlanan 54 milyar $'lık birleşmede kritik onay Çin'de bekliyor (COPX)."
-   ],
-   "nextWeek": [
-    "20 Ekim (salı, kapanış sonrası): Intuitive Surgical ve Netflix bilançoları — sağlık rotasyonunun sürüp sürmediği açısından AGNG için gösterge niteliğinde.",
-    "21 Ekim (çarşamba): Vertiv 3. çeyrek bilançosu — haftada %15 düşen VRT için doğrudan; veri merkezi sipariş defteri Dell ve Credo'daki AI altyapı kaygılarına da ışık tutacak. Aynı gün kapanış sonrası Lam Research ve Texas Instruments bilançoları SMH/SOXX ve ASML için ekipman ve analog talebi okuması sunacak.",
-    "22 Ekim (perşembe): TCMB faiz kararı (mevcut politika faizi %37) — dolar/TL üzerinden tüm pozisyonların TL getirisini etkiler; aynı gün ABD haftalık işsizlik başvuruları.",
-    "23 Ekim (cuma): Michigan tüketici güveni (beklenti 46,3, önceki 48,1) — 28 Ekim Fed toplantısı öncesinde faiz artırımı beklentilerini şekillendirecek son verilerden; tahvil faizleri çip ve AI altyapı hisselerinin değerlemesini doğrudan etkiliyor.",
-    "Bir sonraki hafta (26–29 Ekim): Southern Copper (26 Ekim) ve Teck (29 Ekim) bilançoları COPX için, Fed kararı (28 Ekim) ise tüm portföy için ana olay."
-   ],
-   "watch": [
-    "Faiz riski: Fed'in 28 Ekim'de faiz artırma olasılığı yarı yarıya fiyatlanıyor; 10 yıllık faizin %5'in üzerinde kalması yüksek çarpanlı çip ve AI altyapı hisselerinde baskıyı sürdürebilir.",
-    "AI finansman zinciri: CoreWeave gibi borçla büyüyen altyapı şirketlerinin kredi maliyetleri izlenmeli; buradaki gerilim Dell, Vertiv, Credo ve AMD'nin müşteri talebine dolaylı olarak yansıyabilir.",
-    "Yoğunlaşma: 12 enstrümanın 7'si aynı temaya bağlı; bu hafta portföy ile S&P 500 arasındaki ~8 puanlık fark, tema bazlı riskin ne kadar büyük olabileceğini gösterdi.",
-    "Çin ve ihracat kısıtları: Tayvan'ın Çin'e AI çipi satışlarını kısıtlama hazırlığı ve Çinli bellek üreticilerinin ilerlemesi hem ASML'nin Çin gelirini hem de SOXX'teki bellek ağırlığını etkileyebilir."
-   ]
-  },
-  {
-   "id": "2026-W41",
-   "weekEnd": "2026-10-09",
-   "range": "5–9 Ekim 2026",
-   "publishedAt": "2026-10-09T22:41:03Z",
-   "title": "Çip fonları %4-5 geriledi; Dell ve altın haftayı artıda bitirdi",
-   "movers": [
-    {
-     "t": "DELL",
-     "pct": 4.24
-    },
-    {
-     "t": "IAU",
-     "pct": 1.18
-    },
-    {
-     "t": "SLV",
-     "pct": 0.07
-    },
-    {
-     "t": "AGNG",
-     "pct": 0.04
-    },
-    {
-     "t": "COPX",
-     "pct": -0.19
-    },
-    {
-     "t": "XBI",
-     "pct": -0.43
-    },
-    {
-     "t": "CRDO",
-     "pct": -0.96
-    },
-    {
-     "t": "VRT",
-     "pct": -3.76
-    },
-    {
-     "t": "AMD",
-     "pct": -4.21
-    },
-    {
-     "t": "SMH",
-     "pct": -4.3
-    },
-    {
-     "t": "ASML",
-     "pct": -4.66
-    },
-    {
-     "t": "SOXX",
-     "pct": -5.01
-    }
-   ],
-   "summary": [
-    "Geçen haftanın tersine bu kez çipler geride kaldı. S&P 500 pazartesi rekor kırdıktan sonra hafta ortasında Fed tutanakları ve yükselen uzun vadeli faizlerle, perşembe de OpenAI'ın gelirinin beklentilerin altında kaldığı haberiyle yapay zekâ hisseleri satış gördü. Portföyün en iyisi %4,2 ile Dell, en kötüsü %5,0 düşüşle SOXX oldu. S&P 500 (SPY) haftayı %1,2 artıda kapatırken 12 enstrümandan yalnızca 4'ü artıda kaldı; eşit ağırlıkla bakıldığında portföy ortalaması yaklaşık %1,5 eksi, yani endeksin yaklaşık 2,7 puan gerisinde.",
-    "Yarı iletkenlerde SMH %4,3, SOXX %5,0 geriledi; ASML (−%4,7) ve AMD (−%4,2) da aynı yolu izledi. Hafta başında Nvidia'nın rekor seviyesi ve Lisa Su'nun 2027'de arzı ciddi artırma planı AMD'yi salı 649,6 dolara taşımıştı; OpenAI'ın yıllıklandırılmış gelirinin 50 milyar dolar civarında olduğu haberi ise yapay zekâ yatırımlarının geri dönüşüne dair soru işaretlerini canlandırdı ve TSMC'nin rekor çeyrek geliri bile düşüşü durdurmadı. Credo, Marvell'in yatırımcı gününde hedeflerini yükseltmesinin desteğiyle kaybını %1,0'de sınırladı. AI altyapısında ayrışma vardı: Mizuho'nun hedef artırımıyla Dell %4,2 yükselirken Vertiv, GLJ Research'ün 'sat' notuyla %3,8 geriledi. Biyotekte XBI %0,4 düştü (Twist'teki %16'lık sert satış ağırlık yaptı, cuma %3'lük toparlanma oldu), AGNG yatay kaldı. Değerli metaller toparlandı: ons altın %1,4 artışla yaklaşık 4.195 dolara çıktı, IAU %1,2 kazandı; gümüş (SLV) ise yatay kaldı. Bakır madencileri (COPX) Şili'deki Centinela grevinin arz kaygılarını artırmasına rağmen hafta ortasındaki risk iştahı kaybıyla %0,2 geriledi, cumadaki %4'lük toparlanmayla kaybın çoğunu sildi.",
-    "Dolar/TL haftada %0,5 yükselerek 49,34'e çıktı; bu, TL bazında tüm pozisyonlara aynı oranda ek getiri olarak yansıdı. TL bazında SPY yaklaşık %1,6, IAU %1,7, Dell %4,7 kazandırırken çip fonlarının kaybı %4 civarına geriledi; eşit ağırlıklı portföy ortalaması TL'de yaklaşık %1,0 eksi. Çeşitlendirme bu hafta beklenen rolü oynadı: altın, gümüş, bakır ve biyotek yatay ya da artıda kalarak çiplerdeki düşüşü kısmen dengeledi. Yine de 12 enstrümanın 7'sinin yapay zekâ temasına bağlı olması, tek bir haberin portföyün büyük bölümünü aynı anda etkileyebildiğini bir kez daha gösterdi."
-   ],
-   "highlights": [
-    "OpenAI: CNBC'nin teyit ettiği habere göre şirket Eylül sonunda yıllıklandırılmış yaklaşık 50 milyar $ gelire ulaştı; piyasa bunu beklentinin altında okudu ve 8 Ekim'de Nasdaq 100 %1,4 düştü. Aynı hafta Broadcom'un OpenAI çipleri için 50 milyar $'ı aşan, SpaceX'in de Nvidia çipi alımı için 40 milyar $'lık borç finansmanı aradığı haberleri geldi (SMH, SOXX, AMD).",
-    "TSMC (SMH/SOXX'in büyük holdingi): 3. çeyrek geliri yıllık %50 artışla rekor 1,49 trilyon NT$'a çıkarak beklentiyi aştı; ancak çip hisseleri aynı gün geriledi.",
-    "Bellek tarafı güçlü: Micron'un DRAM geliri son çeyrekte %343 artışla 39,8 milyar $'a ulaştı; Bernstein bellek fiyatlarının 3. çeyrekte ~%20 arttığını belirtti, D.A. Davidson Micron hedefini 3.000 $'a çıkardı. Öte yandan Micron'un Tayvan'daki sendikası prim anlaşmazlığı nedeniyle grev yetkisi aldı.",
-    "Dell (+%4,2): Mizuho hedef fiyatı 600 $'dan 650 $'a yükseltti; hisse 586 $ ile haftayı kapattı. Buna karşın 3. çeyrekte küresel PC sevkiyatları yıllık %20,1, Dell'in sevkiyatları %25 geriledi; hisseyi taşıyan PC değil sunucu/AI tarafı.",
-    "Vertiv (−%3,8): GLJ Research 188 $ hedef ve 'sat' notuyla kapsama başlarken BMO 'Outperform' ile takibe aldı; şirketin sıvı soğutma ünitesi NVIDIA'nın 'DSX Ready' onayını aldı.",
-    "Sağlık: AbbVie'nin Temab-A ilacı kolorektal ve akciğer kanserinde iki FDA 'çığır açan tedavi' statüsü aldı; şirket 216 milyon $'lık Ar-Ge gideriyle 2026 düzeltilmiş HBK rehberini 13,76–13,96 $'a çekti. Halozyme, Merck'in deri altı Keytruda'sını 8 Avrupa ülkesinde durduran tedbir kararı aldı (AGNG, XBI)."
-   ],
-   "nextWeek": [
-    "14 Ekim Çarşamba 08:00 TSİ: ASML 3. çeyrek bilançosu (rehber 11–12 milyar €, brüt marj %55–57) — doğrudan pozisyon; 2027 sipariş görünürlüğü SMH ve SOXX için de yön belirleyici.",
-    "14 Ekim Çarşamba 15:30 TSİ: ABD Eylül TÜFE (önceki yıllık %3,4, çekirdek aylık %0,3) — Fed'in yıl sonu faiz artırımı beklentisini doğrudan etkiler; IAU, SLV, XBI ve AGNG için kritik.",
-    "15 Ekim Perşembe 09:00 TSİ: TSMC 3. çeyrek bilançosu — gelir zaten açıklandı, odak 4. çeyrek rehberi ve yatırım bütçesinde; SMH, SOXX, AMD ve ASML'yi ilgilendiriyor.",
-    "15 Ekim Perşembe 15:30 TSİ: ABD perakende satışlar (önceki aylık %1,2), ÜFE (önceki yıllık %5,4) ve haftalık işsizlik başvuruları — enflasyon ve talep resmini tamamlayacak.",
-    "İleri bakış: 21 Ekim Vertiv bilançosu, 22 Ekim TCMB faiz kararı (politika faizi %37) ve 28 Ekim Fed kararı."
-   ],
-   "watch": [
-    "Yapay zekâ finansmanı: OpenAI gelir haberi ve büyük çip alımlarının giderek borçla finanse edilmesi, AI harcamalarının sürdürülebilirliği sorusunu gündemde tutuyor. Portföydeki 7 enstrüman bu temaya bağlı; benzer haberler hepsini birlikte etkileyebilir.",
-    "Faiz ve enflasyon: Fed tutanaklarına göre üyelerin çoğu yıl sonuna kadar bir artış daha görüyor; NY Fed anketinde 1 yıllık enflasyon beklentisi %3,9'a çıktı, uzun vadeli faizler 24 yılın zirvesini gördü. Yüksek bir TÜFE hem metalleri hem biyoteği baskılayabilir.",
-    "Bilanço oynaklığı: ASML 52 haftalık zirvesinin (~2.000 $) yaklaşık %11 altında bilançoya giriyor; rehberde hayal kırıklığı çip fonlarına da yansır.",
-    "Petrol ve jeopolitik: İran'ın tanker saldırılarını artırması ve Körfez'deki kasırga riski petrolü yukarı itiyor; bu, enflasyon ve faiz kanalıyla tüm risk varlıklarını etkileyebilir."
-   ]
-  },
-  {
-   "id": "2026-W40",
-   "weekEnd": "2026-10-02",
-   "range": "28 Eylül–2 Ekim 2026",
-   "publishedAt": "2026-10-06T07:11:08Z",
-   "title": "ASML ve çip fonları öne çıktı, gümüş ve altın sert geriledi",
-   "movers": [
-    {
-     "t": "ASML",
-     "pct": 7.07
-    },
-    {
-     "t": "SMH",
-     "pct": 3.96
-    },
-    {
-     "t": "CRDO",
-     "pct": 3.64
-    },
-    {
-     "t": "SOXX",
-     "pct": 2.83
-    },
-    {
-     "t": "AMD",
-     "pct": 0.52
-    },
-    {
-     "t": "DELL",
-     "pct": -0.07
-    },
-    {
-     "t": "XBI",
-     "pct": -0.39
-    },
-    {
-     "t": "VRT",
-     "pct": -0.43
-    },
-    {
-     "t": "COPX",
-     "pct": -0.95
-    },
-    {
-     "t": "AGNG",
-     "pct": -2.56
-    },
-    {
-     "t": "IAU",
-     "pct": -3.36
-    },
-    {
-     "t": "SLV",
-     "pct": -5.85
-    }
-   ],
-   "summary": [
-    "Hafta zor başladı ama çip tarafı güçlü bitirdi. Pazartesi petrolün İran gerginliğiyle 100 doları aşması ve tahvil faizlerinin 19 yılın zirvesine çıkması tüm riskli varlıkları baskıladı; perşembe ve cuma gelen zayıf veriler tabloyu tersine çevirdi. Portföyün en iyisi %7,1 ile ASML, en kötüsü %5,9 düşüşle gümüş (SLV) oldu. S&P 500 (SPY) haftayı %0,2 ekside kapatırken 12 enstrümandan 5'i artıda kaldı; eşit ağırlıkla bakıldığında portföy ortalaması yaklaşık %0,4 artı, yani endeksin biraz önünde.",
-    "Yarı iletkenlerde SMH %4,0, SOXX %2,8 yükseldi. Micron'un beklentiyi rahat aşan sonuçları ve 61,5 milyar dolarlık yeni çeyrek rehberi bellek tarafındaki talebin sürdüğünü gösterdi; ASML 14 Ekim bilançosu öncesi ilgiyle haftanın yıldızı oldu. Credo pazartesi yönetici satışlarıyla %9 düştükten sonra hızla toparlanıp haftayı %3,6 artıda bitirdi. AI altyapısında karışık bir hafta vardı: AMD (+%0,5) ve Dell (−%0,1) pazartesi kaybını ancak telafi edebildi, Vertiv %0,4 geride kaldı. Biyotekte XBI %0,4, AGNG %2,6 geriledi; yüksek faiz ve sağlık hisselerindeki zayıflık sürdü. Değerli metaller en zor haftayı yaşadı: ons altın %3,4 düşüşle 4.142 dolara indi, IAU %3,4 kaybetti; faiz artırımı beklentisinin perşembeden itibaren azalması bile metalleri toparlamaya yetmedi. Bakır madencileri (COPX) Çin'de imalat PMI'ının yeniden 50'nin üzerine çıkmasına rağmen %1,0 geriledi, ancak cuma günü %3'lük tepkiyle haftayı kayıplarının bir kısmını geri alarak kapattı.",
-    "Dolar/TL haftada %0,3 yükselerek 49,11'e çıktı; TL bazında tüm pozisyonlara bu kadar ek getiri yansıdı, bu da SPY'ın küçük kaybını TL'de sıfırın biraz üzerine taşıdı. Çeşitlendirme bu hafta beklenen şekilde çalışmadı: faiz şoku hem çipleri hem metalleri aynı anda vurdu, savunma rolündeki altın ve gümüş ise tam tersine kaybın en büyük kaynağı oldu. Haftanın getirisini neredeyse tamamen çip ağırlıklı pozisyonlar taşıdı."
-   ],
-   "highlights": [
-    "Micron (SMH/SOXX'in büyük holdingi): mali 4. çeyrek geliri 54,2 milyar $ ile beklentiyi (%5,6) aştı, yeni çeyrek için 61,5 milyar $ gelir rehberi verdi; hisse ilk tepkide yatay kaldı.",
-    "ASML (+%7,1): 1.744 $'dan 1.867 $'a çıktı; 14 Ekim'deki 3. çeyrek bilançosu öncesi çip ekipmanı hisselerine talep arttı.",
-    "AMD (+%0,5): Fei-Fei Li'nin kurduğu World Labs'i yaklaşık 8,2 milyar $'lık hisse takasıyla alacağını açıkladı; pazartesi %3,6 düşen hisse cuma 633,9 $ ile haftayı artıda kapattı.",
-    "Nvidia hisse geri alım yetkisini 150 milyar $ artırarak 235 milyar $'a çıkardı (SMH ve SOXX'in en büyük pozisyonlarından).",
-    "Vertiv: Wells Fargo 340 $ hedef fiyat ve 'Overweight' notuyla kapsama başladı; hisse 252 $ ile bu hedefin yaklaşık %26 altında.",
-    "Sağlıkta anlaşma trafiği sürdü: Novo, Hengrui'nin ağızdan alınan GLP-1/GIP ilacını 2,6 milyar $'a kadar lisansladı; AstraZeneca Summit Therapeutics'in ~%12'sini 2 milyar $'a aldı (AGNG, XBI)."
-   ],
-   "nextWeek": [
-    "7 Ekim Çarşamba 21:00 TSİ: FOMC tutanakları — faiz artırımı tartışmasının tonu IAU, SLV, XBI ve AGNG için belirleyici.",
-    "9 Ekim Cuma: ABD Michigan tüketici güveni (öncü) — zayıf istihdamın ardından talep tarafına dair ilk sinyal.",
-    "14 Ekim Çarşamba: ASML 3. çeyrek bilançosu (rehber 11–12 milyar €) — doğrudan pozisyon; SMH ve SOXX için de 2027 sipariş görünürlüğü kritik.",
-    "14 Ekim Çarşamba: ABD TÜFE (önceki yıllık %3,4) — 28 Ekim Fed kararı öncesindeki en önemli veri; faize duyarlı tüm pozisyonları etkiler.",
-    "15 Ekim Perşembe: TSMC 3. çeyrek bilançosu — SMH'nin en büyük holdinglerinden; AI çip talebinin teyidi açısından önemli."
-   ],
-   "watch": [
-    "Faiz riski sürüyor: 10 yıllık ABD faizi %5,2–5,3 bandında, 2007'den beri en yüksek bölgede. Zayıf istihdam Ekim artırımı olasılığını düşürdü ama 14 Ekim'deki TÜFE sıcak gelirse metaller ve biyotek yeniden baskı görebilir.",
-    "Çip yoğunlaşması: ASML, SMH, SOXX, AMD ve CRDO birlikte hareket ediyor; ASML'nin bilanço öncesi %7'lik yükselişi beklenti çıtasını yükseltti, rehberde hayal kırıklığı tüm bu pozisyonlara aynı anda yansır.",
-    "Gümüş oynaklığı yüksek: SLV haftada %5,9 düştü ve 52 haftalık zirvesinin (109,8 $) yaklaşık yarısında işlem görüyor; petrol ve faiz haberlerine çok duyarlı.",
-    "Credo'da sert salınımlar: pazartesi %9 düşüş, perşembe-cuma toplam ~%12 yükseliş; yöneticilerin planlı satışları sürüyor."
-   ]
-  },
-  {
-   "id": "2026-W39",
-   "weekEnd": "2026-09-25",
-   "range": "21–25 Eylül 2026",
-   "publishedAt": "2026-09-28T12:45:00Z",
-   "title": "Çipler koştu, metaller ve biyotek geride kaldı",
-   "movers": [
-    {
-     "t": "CRDO",
-     "pct": 19.94
-    },
-    {
-     "t": "AMD",
-     "pct": 12.65
-    },
-    {
-     "t": "SOXX",
-     "pct": 7.43
-    },
-    {
-     "t": "SMH",
-     "pct": 5.86
-    },
-    {
-     "t": "VRT",
-     "pct": 1.56
-    },
-    {
-     "t": "AGNG",
-     "pct": -0.08
-    },
-    {
-     "t": "COPX",
-     "pct": -0.63
-    },
-    {
-     "t": "DELL",
-     "pct": -0.91
-    },
-    {
-     "t": "XBI",
-     "pct": -1.08
-    },
-    {
-     "t": "IAU",
-     "pct": -1.91
-    },
-    {
-     "t": "SLV",
-     "pct": -2.99
-    }
-   ],
-   "summary": [
-    "Hafta tamamen yarı iletkenlerin haftasıydı. SOXX %7,4, SMH %5,9 yükseldi; S&P 500'ün %1,3'lük artışının çok üzerinde. Tek hisselerde Credo %19,9 ile Eylül başındaki sert düşüşün önemli bir kısmını geri aldı, AMD %12,7 ile rekor bölgesinde (630 $) haftayı kapattı. Çip tarafındaki bu yükseliş, Trump–Xi görüşmesi öncesindeki temkinliliğe rağmen geldi.",
-    "Savunma tarafı zayıftı. Altın (IAU) %1,9, gümüş (SLV) %3,0 geriledi; ons altın 4.380 $'dan 4.287 $'a indi. XBI %1,1 düştü: Fed'in faiz artırımı ve yüksek tahvil faizleri küçük biyotekleri baskılamaya devam ediyor. Bakır madencileri (COPX) yatay kapattı.",
-    "Dolar/TL haftada %0,4 yükselerek 48,95'e geldi; TL bazında bakınca portföydeki tüm enstrümanlara bu kadar ek getiri yansıdı. Çip ağırlıklı bir portföy bu haftayı güçlü kapatırken, metal ve biyotek pozisyonları çeşitlendirme görevini yaptı ama getiriye katkı vermedi."
-   ],
-   "highlights": [
-    "Credo (+%19,9): 1 Eylül'deki %20'lik düşüşten sonra toparlanma sürüyor; analist ortalama hedefi (~271 $) hâlâ fiyatın %28 üzerinde.",
-    "AMD (+%12,7): OpenAI ve Oracle anlaşmalarının etkisiyle 639 $'lık 52 haftalık zirvenin hemen altında; fiyat artık analist ortalamasının üstünde.",
-    "Çip fonları (SOXX +%7,4, SMH +%5,9): 14 Eylül'deki 'yapay zekâ yavaşlama' satışının tamamı geri alındı.",
-    "Obezite cephesinde Lilly öne geçti; Lilly, Novo ve AbbVie teknoloji platformu satın alımlarına yöneldi (AGNG ve XBI için orta vadeli olumlu).",
-    "AbbVie'nin yeni nesil Parkinson tedavisi FDA onayı aldı (AGNG'nin en büyük pozisyonu)."
-   ],
-   "nextWeek": [
-    "30 Eylül Salı: ABD çekirdek PCE enflasyonu (beklenti yıllık %3,4) — faiz beklentileri, altın ve XBI için kritik.",
-    "30 Eylül Salı akşamı: Micron bilançosu — çip fonları için haftanın en önemli olayı; beklenti çok yüksek.",
-    "2 Ekim Cuma: ABD tarım dışı istihdam verisi.",
-    "Trump–Xi görüşmesinden çıkacak çip ihracatı ve tarife mesajları."
-   ],
-   "watch": [
-    "Çip ağırlığı yüksek: SMH, SOXX, AMD ve CRDO birlikte hareket ediyor. Micron'dan gelecek zayıf bir rehberlik hepsini aynı anda etkiler.",
-    "AMD analist ortalama hedefinin üzerinde işlem görüyor; yeni bir katalizör olmadan yukarı alan sınırlı olabilir.",
-    "PCE beklentinin üzerinde gelirse faiz baskısı XBI ve altın üzerinde devam edebilir."
-   ]
-  }
- ]
+  ]
 }
