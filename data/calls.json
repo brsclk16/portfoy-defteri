@@ -1870,7 +1870,85 @@
      }
     ]
    }
+  ],
+  "REGN": [
+   {
+    "q": "Q3 2026",
+    "date": "2026-10-30",
+    "tone": "olumlu",
+    "toneChg": null,
+    "summary": "Regeneron, 2026 üçüncü çeyreğinde toplam gelirini %36 artırarak 5,1 milyar dolara, düzeltilmiş (non-GAAP) hisse başına kârını %70 artırarak 20,07 dolara taşıdı; yönetim bunu üst üste üçüncü çift haneli büyüme çeyreği olarak tanımladı. Dupixent, EYLEA HD ve Libtayo üst üste ikinci çeyrekte rekor satışa ulaştı; Sanofi iş birliğinden gelen gelir de kâr paylaşımının tam yansımasıyla 2,7 milyar dolara çıktı. Buna karşılık eski 2 mg EYLEA'da biyobenzer rekabeti satışları %41 geriletti ve retina franchise'ının büyümesi EYLEA HD'ye bağımlı hale geldi.",
+    "guidance": "Şirket ciro rehberliği vermiyor; 2026 için gider rehberliğinde sınırlı güncellemeler yapıldı: GAAP Ar-Ge 6,600-6,735 milyar dolar, non-GAAP Ar-Ge 6,050-6,150 milyar dolar, non-GAAP SG&A 2,400-2,500 milyar dolar, non-GAAP brüt marj yaklaşık %86, yatırım harcamaları 1,050-1,100 milyar dolar ve non-GAAP efektif vergi oranı yaklaşık %15. Ürün bazında dördüncü çeyrek için EYLEA HD'de yaklaşık %10 çeyreklik büyüme (2025'e kıyasla yıllık %50'nin üzerinde artış), EYLEA 2 mg'de ise düşük-orta onlu yüzdelerde talep daralması öngörülüyor; 2027 için Ar-Ge giderinin orta onlu yüzdelerde artması ve vergi oranının 100-200 baz puan yükselmesi bekleniyor.",
+    "highlights": [
+     "Toplam gelir %36 artışla 5,116 milyar dolar; GAAP HBK 18,45 dolar (+%35), non-GAAP HBK 20,07 dolar (+%70), net kâr 2,2 milyar dolar.",
+     "EYLEA HD ABD satışları %62 artışla 699 milyon dolara çıkıp rekor kırdı ve ABD retina franchise'ının yaklaşık üçte ikisini oluşturdu; buna karşın EYLEA 2 mg ABD satışları %41 düşüşle 400 milyon dolara indi, iki ürünün toplamı 1,1 milyar dolar ile yıllık %1 geriledi.",
+     "Sanofi'nin kaydettiği küresel Dupixent satışları sabit kurda %35 artışla rekor 6,5 milyar dolara ulaştı (ABD'de %40 büyümeyle ilk kez 5 milyar dolar); dünya genelinde 1,5 milyondan fazla hasta tedavi ediliyor. Libtayo küresel satışları %51 artışla 550 milyon dolar (ABD 396 milyon dolar) oldu ve yıllık yaklaşık 2,2 milyar dolar koşu hızına geldi.",
+     "Ekim 2026'da Sanofi ile antikor iş birliği genişletildi: 1,0 milyar dolar peşin ödeme (dördüncü çeyrekte gelir yazılacak) ve 7,0 milyar dolara kadar ek kilometre taşı ödemesi; yeni programlarda maliyet ve kârın eşit paylaşımı öngörülüyor."
+    ],
+    "qa": [
+     "CIDEB hedefli siRNA'nın MASLD/NASH verisi: 40 kişilik ilk insan çalışmasında tek dozla 12. haftada ortalama yaklaşık %70 karaciğer yağı azalması; analistler GLP-1'ler ve Madrigal gibi mevcut yaklaşımlara karşı konumlandırmayı ve fibrozis etkisini sordu, yönetim ayrıntıları 10 Kasım yatırımcı toplantısına bıraktı.",
+     "Dupixent'in gelecekteki rekabeti: Sanofi ile geliştirilen dört uzun etkili tip 2 inflamasyon antikoru, oral STAT6 adaylarının tehdit olup olmadığı ve bunların franchise'ı genişletme mi yoksa ikame mi olduğu çok soruldu. Yönetim oral ajanların Dupixent düzeyinde etkinlik/güvenlilikten uzak olduğunu savundu, ağır mühendislik ürünü rakip antikorların risk taşıdığını belirtti ancak strateji detaylarını paylaşmadı.",
+     "Şirket satın alma/lisanslama iştahı: Regeneron'un dışarıdan varlık almada daha agresif olup olmayacağı ve hangi aşamayı tercih ettiği soruldu; CEO aşamadan bağımsız, bilim ve değerleme odaklı yaklaşıldığını söyledi.",
+     "Yürütme kapasitesi ve yeni lansmanlar: Birçok uzmanlık alanına aynı anda yayılmanın risk oluşturup oluşturmadığı ve obezite programına ne kadar yatırım yapılacağı soruldu; Schleifer bunun kendilerini 'çok düşündürdüğünü' ve kusursuz olmayabileceklerini kabul etti. Kasım PDUFA tarihli cemdisiran (jeneralize myastenia gravis) lansmanına hazır olunduğu, ancak strateji ayrıntılarının paylaşılmayacağı belirtildi."
+    ],
+    "risks": [
+     "EYLEA 2 mg'de artan biyobenzer rekabeti ve fiyat baskısı: ABD satışları %41 azaldı, dördüncü çeyrekte talebin düşük-orta onlu yüzdelerde daralması bekleniyor; retina franchise'ının dengesi EYLEA HD'nin büyümesine ve prefilled syringe onayına bağlı.",
+     "Gelirin büyük bölümünün Dupixent/Sanofi iş birliğine dayanması ve bu alanda uzun etkili rakip antikorlar ile oral adayların gelmesi; ayrıca 1,0 milyar dolarlık peşin ödeme gibi tek seferlik kalemler kâr karşılaştırmalarını zorlaştırıyor.",
+     "Yoğun klinik yürütme ve maliyet riski: yaklaşık 50 klinik program, 2027'de orta onlu yüzdelerde artması beklenen Ar-Ge gideri, yükselecek vergi oranı ve cemdisiran, odronextamab gibi yakın tarihli düzenleyici kararların sonuçlarına bağımlılık."
+    ],
+    "sources": [
+     {
+      "title": "Regeneron (REGN) Q3 2026 Earnings Call Transcript - The Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/30/regeneron-regn-q3-2026-earnings-call-transcript/"
+     },
+     {
+      "title": "Regeneron Reports Third Quarter 2026 Financial and Operating Results - Regeneron Investor Relations",
+      "url": "https://investor.regeneron.com/news-releases/news-release-details/regeneron-reports-third-quarter-2026-financial-and-operating"
+     }
+    ]
+   }
+  ],
+  "TXN": [
+   {
+    "q": "Q3 2026",
+    "date": "2026-10-21",
+    "tone": "olumlu",
+    "toneChg": null,
+    "summary": "Texas Instruments 3. çeyrekte 6,06 milyar dolar gelir ve hisse başına 2,62 dolar kâr bildirdi; gelir yıllık %28, çeyreksel %11 arttı ve analist beklentilerinin üzerinde kaldı. Büyümenin itici gücü sanayi, otomotiv ve veri merkezi talebi oldu; faaliyet kârı yıllık %73 yükselerek gelirin %47'sine çıktı. Yönetim, döngüsel toparlanmanın sürdüğü ve kapasite yatırımlarının planlandığı gibi ilerlediği mesajını verdi.",
+    "guidance": "Şirket 4. çeyrek için 5,8-6,3 milyar dolar gelir ve 2,45-2,79 dolar hisse başına kâr öngördü; bu aralığın orta noktası piyasa beklentisinin üzerinde ve mevsimsel olarak alışılmış düşüşten daha güçlü. Efektif vergi oranı 4. çeyrek için yaklaşık %13, 2027 için %13-14 olarak verildi; 2026 yatırım harcamasının 2-3 milyar dolar bandının üst ucuna yakın olması bekleniyor.",
+    "highlights": [
+     "Gelir 6,06 milyar dolar (yıllık +%28, çeyreksel +%11); brüt kâr 3,9 milyar dolar ile gelirin %64'ü, çeyreksel 280 baz puan iyileşme.",
+     "Segmentler: Analog yıllık +%32, Embedded Processing yıllık +%21, Other yıllık -%6. Çeyrek gelirleri sırasıyla 4.911, 858 ve 286 milyon dolar.",
+     "Uç pazarlar: sanayi yıllık +%40'ın üzerinde, veri merkezi yıllık yaklaşık +%95 (çeyrek gelirinin yaklaşık %13'ü), otomotiv yıllık orta-on'lu seviyelerde (mid-teens), kişisel elektronik yıllık yaklaşık yatay.",
+     "Nakit akışı ve getiriler: çeyrekte 3,4 milyar dolar faaliyet nakit akışı, son 12 ayda 9,9 milyar dolar; son 12 ay serbest nakit akışı 8,4 milyar dolar (1,6 milyar dolar CHIPS Act teşviki dahil); son 12 ayda 5,8 milyar dolar hissedara dönüş, çeyreklik temettü hisse başına 1,52 dolara (%7 artış) yükseltildi ve üst üste 23. yıl artırıldı."
+    ],
+    "qa": [
+     "Brüt marj kalitesi: Analistler marjinal brüt marjın yaklaşık %90 ile uzun vadeli hedefin üzerinde çıkmasını sorguladı; CFO modelleme için amortisman sonrası %75-85 marjinal marj aralığına işaret etti ve 4. çeyrek faaliyet giderlerinin yatay ya da hafif yukarı olacağını söyledi.",
+     "4. çeyrek rehberliğinin mevsim dışı güçlü olması ve yatırım harcaması: Yönetim, daha az mevsimsel olan veri merkezi ile sanayi ve otomotivdeki talebin alışılmış çeyreksel düşüşü dengelediğini belirtti; 2026 yatırım harcamasının 2-3 milyar dolar bandında, muhtemelen üst ucunda olacağı, 2027 rakamlarının Şubat'ta paylaşılacağı söylendi.",
+     "Sanayi toparlanmasının niteliği ve kapasite: Sanayi gelirinin yaklaşık dört yıl sonra 2022 3. çeyrek zirvesine döndüğü, sistem başına içerik artışının bunu desteklediği aktarıldı; Embedded tarafının analogun yaklaşık bir yıl gerisinden geldiği, Lehi 1'de yer bulunduğu ve Lehi 2'nin tamamlanmaya yakın olduğu söylendi.",
+     "Fiyatlama, teslim süreleri ve arz: Teslim sürelerinin bir miktar uzadığı, analog fiyatlarının yılın ilk yarısındaki yataylıktan sonra ikinci yarıda arttığı, 2027 fiyat görüşmelerinin sürdüğü ve detayların Ocak görüşmesinde verileceği belirtildi; dış paketleme/test ortaklarından istenen kapasitenin alınamadığı, bu nedenle Malezya tesisinin devreye alındığı söylendi."
+    ],
+    "risks": [
+     "Arka uç (paketleme-test) ekipman teslim sürelerinin uzaması ve dış ortaklardan yeterli kapasite alınamaması; yeni Malezya ve Lehi tesislerinin devreye alınmasında uygulama riski.",
+     "Talebin güçlü kısmının döngüsel toparlanmaya dayanması; sanayi ve otomotivde müşteri stoklarının düşük seyretmesi, talep hızı değişirse sipariş akışını oynak hale getirebilir.",
+     "Yüksek kapasite yatırımı ve buna bağlı amortismanın marjlar üzerindeki etkisi; şirketin modelleme için verdiği marjinal brüt marj aralığı (%75-85) bu çeyrekte gerçekleşenin altında."
+    ],
+    "sources": [
+     {
+      "title": "Texas Instruments (TXN) Q3 2026 Earnings Call Transcript - The Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/21/texas-instruments-txn-q3-2026-earnings-call-transcript/"
+     },
+     {
+      "title": "TI reports third quarter 2026 financial results and shareholder returns (basın bülteni)",
+      "url": "https://finviz.com/news/405783/ti-reports-third-quarter-2026-financial-results-and-shareholder-returns"
+     },
+     {
+      "title": "TXN Q3 Deep Dive: Industrial and Data Center Growth Drive Outlook Upgrade - StockStory",
+      "url": "https://stockstory.org/us/stocks/nasdaq/txn/news/earnings-call/txn-q3-deep-dive-industrial-and-data-center-growth-drive-outlook-upgrade"
+     }
+    ]
+   }
   ]
  },
- "updatedAt": "2026-12-03T08:00:00Z"
+ "updatedAt": "2026-12-07T07:44:31Z"
 }
