@@ -1,23 +1,38 @@
-{"publishedAt":"2026-12-07T06:15:00Z","asOf":"2026-12-04","title":"Nvidia krizi çipleri vurdu; haftanın gündemi Fed kararı ve Broadcom","sections":[
-{"h":"Dün","items":[
-"Cuma günü çip tarafında sert satış: CRDO −%9,95, AMD −%8,01, VRT −%6,81, SOXX −%6,59, SMH −%6,05, DELL −%5,59, ASML −%3,28. S&P 500 (SPY) aynı gün −%1,5 ile çok daha sınırlı düştü.",
-"Ayrışan taraf savunmacı/değerli metaller: AGNG +%1,33, IAU +%1,21, SLV +%0,46; XBI −%0,08 ile yatay, COPX −%1,34.",
-"Satışın arka planında Nvidia'nın iç kontrol zafiyetleri gerekçesiyle 10-Q raporunu ertelemesi (NVDA −%7,8) ve Kongre'deki yeni Çin çip kısıtlaması hazırlığı var."
-]},
-{"h":"Bugün","items":[
-"Bugün ve yarın portföy takviminde kayıtlı olay yok; haftanın asıl yoğunluğu Çarşamba.",
-"Çarşamba 9 Aralık 22:00 TRT: Fed faiz kararı (takvim verisinde beklenti %4,25, önceki %4,00) — faiz duyarlı büyüme ve çip pozisyonları (SMH, SOXX, AMD, CRDO, VRT) için ana risk olayı.",
-"Çarşamba piyasa kapanışı sonrası (~23:30 TRT, saat tahmini): Broadcom bilançosu, HBK beklentisi 3,89 $ — SMH/SOXX'un büyük bileşeni ve yapay zekâ ağ çipi talebinin göstergesi (CRDO için de önemli).",
-"Perşembe 10 Aralık 14:00 TRT: TCMB faiz kararı — TL varlıklar ve kur için."
-]},
-{"h":"Teknik durum","items":[
-"Alım bölgesinde: VRT 191,54 $ (bölge 186,00–191,08, stop 166,72, TP1 206,88), IAU 71,13 $ (70,78–71,21, stop 67,31), SLV 41,72 $ (41,40–41,66, stop 37,84).",
-"SOXX'ta RSI 26 ile aşırı satım bölgesi; fiyat 137,60 $, alım bölgesi 129,38–133,31 $.",
-"Stop seviyesine %3'ten yakın enstrüman yok; en yakını IAU (stop 67,31 $, ~%5 aşağıda)."
-]},
-{"h":"Beklenti → gerçekleşen","items":[
-"ABD tarım dışı istihdam (Kasım): sayısal beklenti yok · takip edilenler SOXX −%6,6, SMH −%6,1, IAU +%1,2.",
-"Kongre'den Çin'e yönelik çip kısıtlaması haberi: beklenti olumsuz → fiyat beklenen yönde (SMH −%6,1, SOXX −%6,6).",
-"Goldman'ın Micron not artışı: beklenti olumlu → fiyat ters yönde (SMH −%6,1, SOXX −%6,6); Dell'in 60 milyar $'lık yapay zekâ siparişleri: beklenti olumlu → fiyat ters yönde (DELL −%5,6)."
-]}
-]}
+{
+ "publishedAt": "2026-12-08T05:55:21Z",
+ "asOf": "2026-12-07",
+ "title": "Çip satışı derinleşti; gözler yarınki Fed kararı ve Broadcom'da",
+ "sections": [
+  {
+   "h": "Dün",
+   "items": [
+    "Portföyde en sert düşüşler VRT (−%8,8), CRDO (−%7,1) ve DELL'de (−%5,9) yaşandı; AMD −%5,0 geriledi.",
+    "Çip fonları SOXX −%4,2 ve SMH −%4,0 ile S&P 500'ün (SPY −%0,95) belirgin altında kaldı; Bernstein'ın Micron not indirimi baskıyı artırdı.",
+    "Günü artıda kapatan tek pozisyon ASML (+%0,8) oldu; IAU (−%0,1) ve AGNG (−%0,2) yatay seyretti, SLV −%2,0 düştü."
+   ]
+  },
+  {
+   "h": "Bugün",
+   "items": [
+    "Yarın (9 Aralık) 22:00 TRT'de Fed faiz kararı açıklanacak: beklenti %4,00'dan %4,25'e artış. Faiz hassasiyeti yüksek çip fonları ile altın/gümüşü doğrudan ilgilendiriyor.",
+    "Yarın 23:30 TRT civarı (saat tahmini) Broadcom Q4 bilançosu: HBK beklentisi 3,89 $. SMH ve SOXX'un büyük holdingi olduğu için çip tarafındaki satışın yönünü etkileyebilir.",
+    "10 Aralık'ta 16:30 TRT ABD Kasım TÜFE (beklenti aylık %−0,1, yıllık %3,7) ve aynı gün TCMB faiz kararı var."
+   ]
+  },
+  {
+   "h": "Teknik durum",
+   "items": [
+    "SOXX 131,86 $ ile alım bölgesinde (129,38–131,82 $), RSI 26 ile aşırı satım bölgesinde; stop 113,31 $, TP1 157,15 $.",
+    "DELL 334,14 $ ile alım bölgesinin üst sınırında (306,31–333,12 $); stop 260,37 $. IAU 71,05 $ ile bölge içinde (70,56–71,16 $), stop 67,32 $.",
+    "AGNG 41,06 $ ile TP1'e (41,65 $) yaklaştı, RSI 61. Stop'a %3'ten yakın enstrüman yok."
+   ]
+  },
+  {
+   "h": "Beklenti → gerçekleşen",
+   "items": [
+    "ABD tarım dışı istihdam (Kasım): beklenti 92 K → −6 K; işsizlik oranı beklenti %4,1 → %4 · SOXX −%6,6, SMH −%6,1, IAU +%1,2.",
+    "Bernstein'ın Micron not indirimi ve Nvidia'nın çeyreklik raporu ertelemesi: beklenti olumsuz → fiyat beklenen yönde (SMH −%4,0, SOXX −%4,2)."
+   ]
+  }
+ ]
+}
