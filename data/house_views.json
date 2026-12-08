@@ -972,31 +972,31 @@
   }
  ],
  "autoRun": {
-  "at": "2026-12-04T13:59:02Z",
+  "at": "2026-12-08T14:52:27Z",
   "log": {
-   "capitalgroup": "değişmedi: https://www.capitalgroup.com/individual/insights/categories/outlook.html: yeni değil (2026-06-24 ≤ 2026-06-24) | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
-   "fidelity": "değişmedi: https://institutional.fidelity.com/advisors/insights/topics/market-commentary: tarih okunamadı | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
-   "bny": "değişmedi: https://www.bny.com/assets/investments/imemea/pdfs/emea_fp_checkpoints_dec26.pdf: HTTPError HTTP Error 404: Not Found | https://www.bny.com/assets/investments/imemea/pdfs/emea_fp_checkpoints_nov26.pdf: HTTPError HTTP Error 404: Not Found | https://www.bny.com/assets/investments/imemea/pdfs/emea_fp_checkpoints_oct26.pdf: HTTPError HTTP Error 404: Not Found | https://www.bny.com/assets/investments/imemea/pdfs/emea_fp_checkpoints_sep26.pdf: HTTPError HTTP Error 404: Not Found | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
-   "blackrock": "değişmedi: https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications/weekly-commentary: RuntimeError gemini-3.8-flash: TimeoutError The read operation timed out | gemini-flash-latest: HTTPError HTTP Error 503: Service Una | https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary: yeni değil (2026-11-30 ≤ 2026-11-30) | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
-   "vanguard": "değişmedi: https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html: yeni değil (2026-10-21 ≤ 2026-10-21) | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
-   "jpmorgan": "süre doldu, bir sonraki çalışmaya kaldı",
-   "goldman": "süre doldu, bir sonraki çalışmaya kaldı",
-   "statestreet": "süre doldu, bir sonraki çalışmaya kaldı",
-   "pimco": "süre doldu, bir sonraki çalışmaya kaldı",
-   "amundi": "süre doldu, bir sonraki çalışmaya kaldı"
+   "jpmorgan": "değişmedi: https://am.jpmorgan.com/us/en/asset-management/adv/insights/portfolio-insights/ltcma/: yeni değil (2026-09-01 ≤ 2026-10-01) | https://am.jpmorgan.com/jp/en/asset-management/institutional/insights/portfolio-insights/ltcma/executive-summary/: yeni değil (2026-09-30 ≤ 2026-10-01) | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
+   "goldman": "değişmedi: https://am.gs.com/en-us/advisors/insights/article/investment-outlook: tarih geçersiz/eski: 2027-01-01 | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
+   "statestreet": "değişmedi: https://www.ssga.com/us/en/intermediary/insights/global-market-outlook: yeni değil (2026-11-30 ≤ 2026-11-30) | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
+   "pimco": "değişmedi: https://www.pimco.com/us/en/insights/cyclical-outlook: HTTPError HTTP Error 404: Not Found | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
+   "amundi": "değişmedi: https://research-center.amundi.com/: tarih okunamadı | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
+   "capitalgroup": "değişmedi: https://www.capitalgroup.com/individual/insights/categories/outlook.html: RuntimeError gemini-3.8-flash: HTTPError HTTP Error 503: Service Unavailable | gemini-flash-latest: TimeoutError The read operation t | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
+   "fidelity": "değişmedi: https://institutional.fidelity.com/advisors/insights/topics/market-commentary: tarih okunamadı",
+   "bny": "süre doldu, bir sonraki çalışmaya kaldı",
+   "blackrock": "süre doldu, bir sonraki çalışmaya kaldı",
+   "vanguard": "süre doldu, bir sonraki çalışmaya kaldı"
   },
   "checked": {
    "blackrock": "2026-12-04T13:57:02Z",
    "vanguard": "2026-12-04T13:59:02Z",
-   "jpmorgan": "2026-12-01T21:42:46Z",
-   "goldman": "2026-12-01T21:43:22Z",
-   "statestreet": "2026-12-01T21:43:54Z",
-   "pimco": "2026-12-01T21:44:34Z",
-   "amundi": "2026-12-01T21:45:07Z",
-   "capitalgroup": "2026-12-04T13:49:12Z",
-   "fidelity": "2026-12-04T13:52:00Z",
+   "jpmorgan": "2026-12-08T14:42:59Z",
+   "goldman": "2026-12-08T14:44:11Z",
+   "statestreet": "2026-12-08T14:45:35Z",
+   "pimco": "2026-12-08T14:46:11Z",
+   "amundi": "2026-12-08T14:48:11Z",
+   "capitalgroup": "2026-12-08T14:51:04Z",
+   "fidelity": "2026-12-08T14:52:27Z",
    "bny": "2026-12-04T13:52:38Z"
   },
-  "sec": 670
+  "sec": 696
  }
 }
