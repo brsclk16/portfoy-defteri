@@ -1,37 +1,39 @@
 {
- "publishedAt": "2026-12-08T05:55:21Z",
- "asOf": "2026-12-07",
- "title": "Çip satışı derinleşti; gözler yarınki Fed kararı ve Broadcom'da",
+ "publishedAt": "2026-12-09T06:05:00Z",
+ "asOf": "2026-12-08",
+ "title": "Bugün Fed ve Broadcom günü; çipte ihracat kısıtı riski gündemde",
  "sections": [
   {
    "h": "Dün",
    "items": [
-    "Portföyde en sert düşüşler VRT (−%8,8), CRDO (−%7,1) ve DELL'de (−%5,9) yaşandı; AMD −%5,0 geriledi.",
-    "Çip fonları SOXX −%4,2 ve SMH −%4,0 ile S&P 500'ün (SPY −%0,95) belirgin altında kaldı; Bernstein'ın Micron not indirimi baskıyı artırdı.",
-    "Günü artıda kapatan tek pozisyon ASML (+%0,8) oldu; IAU (−%0,1) ve AGNG (−%0,2) yatay seyretti, SLV −%2,0 düştü."
+    "En iyi hareketler DELL (+%2,35) ve VRT (+%2,33) oldu; COPX +%0,57 ile artıda kapattı.",
+    "En sert düşüşler CRDO (−%4,36), XBI (−%2,49) ve AMD'de (−%2,27) yaşandı.",
+    "S&P 500 (SPY) +%0,45 yükselirken çip fonları geride kaldı: SOXX −%0,69, SMH −%0,10."
    ]
   },
   {
    "h": "Bugün",
    "items": [
-    "Yarın (9 Aralık) 22:00 TRT'de Fed faiz kararı açıklanacak: beklenti %4,00'dan %4,25'e artış. Faiz hassasiyeti yüksek çip fonları ile altın/gümüşü doğrudan ilgilendiriyor.",
-    "Yarın 23:30 TRT civarı (saat tahmini) Broadcom Q4 bilançosu: HBK beklentisi 3,89 $. SMH ve SOXX'un büyük holdingi olduğu için çip tarafındaki satışın yönünü etkileyebilir.",
-    "10 Aralık'ta 16:30 TRT ABD Kasım TÜFE (beklenti aylık %−0,1, yıllık %3,7) ve aynı gün TCMB faiz kararı var."
+    "Fed faiz kararı bu akşam 22:00 TRT'de (beklenti %4,25, önceki %4,00); tüm portföy için günün ana olayı.",
+    "Broadcom (AVGO) bilançosu bu gece ~23:30 TRT (saat tahmini); SMH ve SOXX'in büyük holdingi olduğu için çip fonlarını etkileyebilir.",
+    "Yarın 14:00 TRT'de TCMB faiz kararı, 16:30 TRT'de ABD Kasım TÜFE (aylık beklenti −%0,1, yıllık %3,7) açıklanacak.",
+    "Kongre'de hızlanan yapay zeka çipi ihracat kısıtı tasarısı ASML, SMH ve SOXX için olumsuz risk olarak izleniyor."
    ]
   },
   {
    "h": "Teknik durum",
    "items": [
-    "SOXX 131,86 $ ile alım bölgesinde (129,38–131,82 $), RSI 26 ile aşırı satım bölgesinde; stop 113,31 $, TP1 157,15 $.",
-    "DELL 334,14 $ ile alım bölgesinin üst sınırında (306,31–333,12 $); stop 260,37 $. IAU 71,05 $ ile bölge içinde (70,56–71,16 $), stop 67,32 $.",
-    "AGNG 41,06 $ ile TP1'e (41,65 $) yaklaştı, RSI 61. Stop'a %3'ten yakın enstrüman yok."
+    "SOXX alım bölgesinde: $130,95 (bölge $128,99–$129,78, stop $113,56, TP1 $156,60); RSI 25 ile aşırı satımda.",
+    "IAU alım bölgesinde: $70,69 (bölge $70,00–$70,42, stop $67,44, TP1 $72,72).",
+    "AGNG $40,99 ile TP1'e ($41,56) yakın; XBI $157,57 (TP1 $161,48). Stop'a %3'ten yakın enstrüman yok."
    ]
   },
   {
    "h": "Beklenti → gerçekleşen",
    "items": [
-    "ABD tarım dışı istihdam (Kasım): beklenti 92 K → −6 K; işsizlik oranı beklenti %4,1 → %4 · SOXX −%6,6, SMH −%6,1, IAU +%1,2.",
-    "Bernstein'ın Micron not indirimi ve Nvidia'nın çeyreklik raporu ertelemesi: beklenti olumsuz → fiyat beklenen yönde (SMH −%4,0, SOXX −%4,2)."
+    "NVIDIA'nın rapor gecikmesi ve iç kontrol zafiyetleri: beklenti olumsuz → fiyat beklenen yönde (SMH −%0,1, SOXX −%0,7).",
+    "Eli Lilly retatrutide sonuçları: beklenti olumlu → fiyat ters yönde (AGNG −%0,2).",
+    "Bernstein'ın Micron not indirimi: beklenti olumsuz → fiyat beklenen yönde (SMH −%4,0, SOXX −%4,2)."
    ]
   }
  ]
