@@ -490,6 +490,41 @@
   ],
   "AVGO": [
    {
+    "q": "Q4 2026",
+    "date": "2026-12-09",
+    "tone": "olumlu",
+    "toneChg": "benzer",
+    "summary": "Broadcom, mali yılın son çeyreğinde gelirini kendi rehberinin üzerinde, yıllık %97 artışla 35,4 milyar dolara taşıdı; büyümenin ana kaynağı yapay zekâ yarı iletkenleri oldu ve bu kalem toplam gelirin %63'üne ulaştı. Yönetim 2027 mali yılı yapay zekâ gelir hedefini yukarı çekip temettüyü artırırken, bellek içeriği yüksek XPU'ların brüt marjı aşağı çekmeye devam edeceğini açıkça kabul etti.",
+    "guidance": "2027 mali yılı 1. çeyreği için gelir beklentisi 38,7 milyar dolar (yıllık %100 artış), yapay zekâ yarı iletken geliri 26 milyar dolar, brüt marj yaklaşık %71 ve faaliyet marjı yaklaşık %66. 2027 mali yılı yapay zekâ gelir hedefi 115 milyar dolardan 125 milyar dolara yükseltildi.",
+    "highlights": [
+     "Yapay zekâ yarı iletken geliri yıllık %245 artışla 22,3 milyar dolar; çeyrek için verilen 21,7 milyar dolarlık beklentinin üzerinde",
+     "Altyapı yazılımı geliri yıllık %28 artışla 8,9 milyar dolar; faaliyet marjı %66,4, düzeltilmiş hisse başı kâr yıllık %100 artışla 3,91 dolar",
+     "Çeyreklik serbest nakit akışı 13,3 milyar dolar (gelirin %38'i); mali yıl toplam geliri 106,5 milyar dolar, yapay zekâ geliri 58 milyar dolar",
+     "Çeyreklik temettü %11 artışla 0,72 dolara çıkarıldı; 2027 sonuna kadar 20 milyar dolara kadar hisse geri alım yetkisi verildi"
+    ],
+    "qa": [
+     "XPU müşteri sayısı soruldu; yönetim 2026'da 3 müşteriye yüksek hacimli sevkiyat yapıldığını, 2027'de 4 müşteriye 4 XPU hedeflendiğini ve beş öncü model geliştiricinin tamamıyla gelecek nesiller üzerinde çalışıldığını anlattı.",
+     "Brüt marjın gerilemesi sorgulandı; yönetim yalnızca 1. çeyrek için rehber verdiğini, marjın sabit kalmayacağını, yeni XPU nesillerindeki fiyat artışının bellek kaynaklı baskıyı kısmen dengelemesini beklediğini söyledi.",
+     "2028 görünürlüğü ve önceki 2028 hedeflerinin teyidi istendi; yönetim yaklaşık 40 veri merkezi sahasının yaklaşık %60'ının devreye girmesini varsaydığını belirtti, ancak 2028 rakamlarını yeniden teyit etmekten kaçındı.",
+     "Müşteri finansmanı soruldu; iki müşteriye XPU bağlantılı kalıntı değer garantisi verildiği, maruziyetin 2027 mali yılı sonunda yaklaşık 50 milyar dolara çıkabileceği, yönetimin ise garantinin tetiklenmesini olası görmediği aktarıldı."
+    ],
+    "risks": [
+     "Bellek içeriği yüksek XPU'ların payı arttıkça brüt marjın %73'ten yaklaşık %71'e gerilemesi",
+     "Wafer, bellek ve alt tabaka tedarikinin sıkı olması ile veri merkezi sahalarındaki gecikmeler teslimat zamanlamasını etkileyebilir",
+     "Gelirin birkaç öncü yapay zekâ şirketinde yoğunlaşması ve büyüyen müşteri finansmanı garantileri"
+    ],
+    "sources": [
+     {
+      "title": "Broadcom (AVGO) Q4 2026 Earnings Call Transcript - StockAnalysis",
+      "url": "https://stockanalysis.com/stocks/avgo/transcripts/742996-q4-2026/"
+     },
+     {
+      "title": "Broadcom Inc (AVGO) Q4 2026 Earnings Call Highlights - Yahoo Finance",
+      "url": "https://uk.finance.yahoo.com/news/broadcom-inc-avgo-q4-2026-002025492.html"
+     }
+    ]
+   },
+   {
     "q": "Q3 2026",
     "date": "2026-09-02",
     "tone": "olumlu",
@@ -1950,5 +1985,5 @@
    }
   ]
  },
- "updatedAt": "2026-12-07T07:44:31Z"
+ "updatedAt": "2026-12-10T07:50:00Z"
 }
