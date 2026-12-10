@@ -1,40 +1,27 @@
 {
- "publishedAt": "2026-12-09T06:05:00Z",
- "asOf": "2026-12-08",
- "title": "Bugün Fed ve Broadcom günü; çipte ihracat kısıtı riski gündemde",
- "sections": [
-  {
-   "h": "Dün",
-   "items": [
-    "En iyi hareketler DELL (+%2,35) ve VRT (+%2,33) oldu; COPX +%0,57 ile artıda kapattı.",
-    "En sert düşüşler CRDO (−%4,36), XBI (−%2,49) ve AMD'de (−%2,27) yaşandı.",
-    "S&P 500 (SPY) +%0,45 yükselirken çip fonları geride kaldı: SOXX −%0,69, SMH −%0,10."
-   ]
-  },
-  {
-   "h": "Bugün",
-   "items": [
-    "Fed faiz kararı bu akşam 22:00 TRT'de (beklenti %4,25, önceki %4,00); tüm portföy için günün ana olayı.",
-    "Broadcom (AVGO) bilançosu bu gece ~23:30 TRT (saat tahmini); SMH ve SOXX'in büyük holdingi olduğu için çip fonlarını etkileyebilir.",
-    "Yarın 14:00 TRT'de TCMB faiz kararı, 16:30 TRT'de ABD Kasım TÜFE (aylık beklenti −%0,1, yıllık %3,7) açıklanacak.",
-    "Kongre'de hızlanan yapay zeka çipi ihracat kısıtı tasarısı ASML, SMH ve SOXX için olumsuz risk olarak izleniyor."
-   ]
-  },
-  {
-   "h": "Teknik durum",
-   "items": [
-    "SOXX alım bölgesinde: $130,95 (bölge $128,99–$129,78, stop $113,56, TP1 $156,60); RSI 25 ile aşırı satımda.",
-    "IAU alım bölgesinde: $70,69 (bölge $70,00–$70,42, stop $67,44, TP1 $72,72).",
-    "AGNG $40,99 ile TP1'e ($41,56) yakın; XBI $157,57 (TP1 $161,48). Stop'a %3'ten yakın enstrüman yok."
-   ]
-  },
-  {
-   "h": "Beklenti → gerçekleşen",
-   "items": [
-    "NVIDIA'nın rapor gecikmesi ve iç kontrol zafiyetleri: beklenti olumsuz → fiyat beklenen yönde (SMH −%0,1, SOXX −%0,7).",
-    "Eli Lilly retatrutide sonuçları: beklenti olumlu → fiyat ters yönde (AGNG −%0,2).",
-    "Bernstein'ın Micron not indirimi: beklenti olumsuz → fiyat beklenen yönde (SMH −%4,0, SOXX −%4,2)."
-   ]
-  }
- ]
+  "publishedAt": "2026-12-10T06:10:00Z",
+  "asOf": "2026-12-09",
+  "title": "Fed faizi artırdı, Broadcom beklentinin altında; gözler bugün ABD TÜFE'de",
+  "sections": [
+    {"h": "Dün", "items": [
+      "Çipler toparlandı: AMD +%4,5, CRDO +%3,7, DELL +%3,5, SOXX +%3,5, VRT +%3,5, SMH +%3,0; S&P 500 (SPY) yalnızca +%0,05.",
+      "Değerli metaller de güçlüydü: SLV +%4,4, IAU +%2,3; XBI +%1,9, COPX +%1,7.",
+      "Günün zayıfları ASML −%1,5 ve AGNG −%0,2. Micron'un geri alım kısıtının bitmesiyle %10 sıçraması çip fonlarını destekledi."
+    ]},
+    {"h": "Bugün", "items": [
+      "14:00 TRT TCMB faiz kararı: yılın son PPK toplantısı; kur üzerinden portföyün TL değerini etkiler.",
+      "16:30 TRT ABD Kasım TÜFE (beklenti aylık %-0,1, yıllık %3,7; çekirdek aylık %0,2): Fed'in dünkü şahin mesajının ardından faize duyarlı SMH, SOXX ve XBI için kritik.",
+      "Broadcom'un dün akşamki bilançosuna fiyat tepkisi bugün SMH ve SOXX'ta görülecek; Micron bilançosu 17 Aralık'ta."
+    ]},
+    {"h": "Teknik durum", "items": [
+      "AMD alım bölgesinde: 437,85 $ (bölge 438,24–440,87 $, stop 372,51 $, TP1 480,46 $).",
+      "VRT alım bölgesinde: 185,03 $ (bölge 184,69–185,81 $, stop 166,99 $, TP1 206,88 $).",
+      "SOXX'ta RSI 28 ile aşırı satım bölgesi; AGNG ilk hedefe yakın (40,89 $, TP1 41,56 $). Stop'a %3'ten yakın enstrüman yok."
+    ]},
+    {"h": "Beklenti → gerçekleşen", "items": [
+      "Broadcom bilançosu (Q4 FY26): HBK beklenti 3,89 → 3,32 (−%14,7, beklentinin altında) · takip edilenler SOXX +%3,5, SMH +%3,0 (seans içi, açıklama öncesi).",
+      "Fed faiz kararı (Aralık): +25 baz puanla %4,00–4,25; sayısal beklenti yok · takip edilenler AMD +%4,5, SLV +%4,4, CRDO +%3,7.",
+      "Micron'da geri alım yasağının bitmesi: beklenti olumlu → fiyat beklenen yönde (SOXX +%3,5, SMH +%3,0)."
+    ]}
+  ]
 }
