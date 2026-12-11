@@ -1,6 +1,89 @@
 {
   "reports": [
     {
+      "id": "2026-W50",
+      "weekEnd": "2026-12-11",
+      "range": "7–11 Aralık 2026",
+      "publishedAt": "2026-12-11T22:46:48Z",
+      "title": "Fed faiz artırdı, AI finansmanı sorgulandı: 12 enstrümanın 12'si eksi",
+      "movers": [
+        {
+          "t": "ASML",
+          "pct": -0.77
+        },
+        {
+          "t": "IAU",
+          "pct": -1.76
+        },
+        {
+          "t": "AGNG",
+          "pct": -2.5
+        },
+        {
+          "t": "SOXX",
+          "pct": -2.79
+        },
+        {
+          "t": "SMH",
+          "pct": -3.06
+        },
+        {
+          "t": "COPX",
+          "pct": -3.95
+        },
+        {
+          "t": "XBI",
+          "pct": -4.95
+        },
+        {
+          "t": "SLV",
+          "pct": -5.74
+        },
+        {
+          "t": "AMD",
+          "pct": -7.02
+        },
+        {
+          "t": "VRT",
+          "pct": -10.07
+        },
+        {
+          "t": "CRDO",
+          "pct": -13.47
+        },
+        {
+          "t": "DELL",
+          "pct": -15.43
+        }
+      ],
+      "summary": [
+        "Portföy için zor bir hafta oldu: 12 enstrümanın tamamı haftayı ekside kapattı. S&P 500 (SPY) %3,1 gerilerken eşit ağırlıklı portföy ortalaması yaklaşık %6,0 düştü ve endeksin yaklaşık 2,8 puan gerisinde kaldı. En dayanıklı enstrüman -%0,8 ile ASML, en zayıfı -%15,4 ile Dell oldu. Kırılma perşembe günü geldi: Fed'in çarşamba günü politika faizini 25 baz puan artırarak %4,00–4,25'e çekmesi ve 2027 için iki artış daha sinyali vermesinin ardından, AI altyapısının finansmanına dair haberler üst üste bindi ve SPY tek günde -%2,9 düştü. Cuma günü petroldeki sert düşüşle piyasa dengelendi, çipler toparlandı (SOXX +%3,9, SMH +%3,3, ASML +%5,3), ancak haftalık kaybı telafi etmeye yetmedi.",
+        "AI altyapı bacağı haftanın en ağır yükünü taşıdı. Nscale'in Anthropic için inşa ettiği West Virginia veri merkezini nakit sıkıntısı nedeniyle durdurması, Nvidia'nın geciken 10-Q'sunda bazı neocloud iş ortaklarının finansman bulmakta zorlandığını yazması ve Bloomberg Intelligence'ın 2030 AI sunucu satış tahminini %21 düşürmesi, harcama döngüsünün sürdürülebilirliğini yeniden gündeme getirdi. Vertiv (-%10,1) ve Credo (-%13,5; cuma günü 52 haftalık dibi 86,41 $'ı gördü) perşembe günü yaklaşık %8 düştü. Dell (-%15,4) cuma günü de -%9 kaybetti: Nvidia'nın yurt dışındaki AI sistemlerini satmak yerine mülkiyetini elinde tutup kiralama modeline geçeceği haberi, sunucu üreticilerinin aracılık rolünü sorgulattı. AMD -%7,0 kaybetti. Yarı iletken fonları (SOXX -%2,8, SMH -%3,1) Broadcom'un AI çip gelirinde yıllık %245 artış açıklaması ve Micron'un cuma günkü %7'lik yükselişi sayesinde kaybı sınırladı. ASML ihracat kısıtlaması baskısına rağmen haftanın en iyisi oldu. Faiz artışı faize duyarlı biyoteği de vurdu (XBI -%5,0); AGNG -%2,5 ile daha sakin kaldı. Değerli metaller şahin Fed ve güçlenen faiz beklentisiyle geriledi: ons altın %1,8 düşüşle 3.753 $'a indi (IAU -%1,8), SLV -%5,7 kaybetti. Bakır madencileri (COPX -%4,0) perşembe günü -%5,8 düştü.",
+        "Dolar/TL haftayı %0,5 artışla 51,21'de kapattı; bu, TL bazındaki kayıpları yalnızca hafifçe azalttı. TL bazında SPY yaklaşık -%2,7, eşit ağırlıklı portföy ortalaması yaklaşık -%5,5 getirdi; Dell TL'de -%15,0, Credo -%13,1 kaybettirirken ASML (-%0,3) ve IAU (-%1,3) en az kaybettirenler oldu. Çeşitlendirme bu hafta beklenen korumayı sağlamadı: geçen hafta AI satışını dengeleyen altın, gümüş ve sağlık bacakları bu kez faiz artışı nedeniyle aynı yönde düştü. Perşembe günü SLV -%7,6, IAU -%4,1, XBI -%2,5 ile AI hisselerine eşlik etti. Bu tablo, faiz şokunun portföydeki farklı temaları aynı anda vurabildiğini; altının ancak reel faiz beklentisi gevşediğinde güvenli liman işlevi gördüğünü hatırlatıyor."
+      ],
+      "highlights": [
+        "Fed: 9 Aralık'ta politika faizini oybirliğiyle 25 baz puan artırarak %4,00–4,25 aralığına çekti; güncellenen nokta grafiği 2027 için iki artış daha öngörüyor. Cuma günü Chicago Fed Başkanı Goolsbee, AI yatırımlarıyla bağlantılı kalemler dahil enflasyonun kötüleştiği endişesini dile getirdi, Waller ise ek artışları savundu.",
+        "Nvidia: Geciken 10-Q'sunda Tayvan üzerinden yapılan sevkiyatlar nedeniyle ihracat kuralları kapsamında ceza riskiyle karşılaşabileceğini bildirdi; çiplerin Çin'e kaçırılmasını önlemek için yurt dışında AI sistemlerinin mülkiyetini elinde tutarak kiralama modeline geçeceğini açıkladı. Haber cuma günü Dell'i -%9 düşürdü; S&P ise Nvidia'nın AA notunu yönetişim incelemesi nedeniyle gözden geçiriyor.",
+        "Nscale: Anthropic için geliştirdiği yaklaşık 45 milyar $'lık West Virginia veri merkezi projesinde inşaatı nakit sıkıntısı nedeniyle durdurdu. Vertiv perşembe günü yaklaşık %8 geriledi; hisse 52 haftalık zirvesi 379,9 $'ın yaklaşık %55 altında (172,3 $).",
+        "Broadcom ve TSMC: Broadcom AI yarı iletken satışlarında yıllık %245 artış ve güçlü rehberlik açıkladı, cuma günü yaklaşık %8 yükseldi. TSMC'nin kasım geliri yıllık %64 arttı. Her ikisi de SMH/SOXX'un büyük holdingleri ve AI talebinin çip tarafında sürdüğünü gösteriyor.",
+        "ASML: ABD Kongresi'nin yabancı menşeli ekipmanları da kapsayabilecek ihracat kısıtlamaları hazırlaması üzerine şirket, tek taraflı yasakların Çin'in yerli endüstrisini hızlandırabileceği uyarısında bulundu. Hisse perşembe -%4,8 düştükten sonra cuma +%5,3 toparlandı ve haftayı -%0,8 ile kapattı.",
+        "Biyotek ve bakır: AbbVie, Apogee Therapeutics'i hisse başına 135,11 $ nakitle satın alma anlaşması yaptı; Bristol Myers da Halia Therapeutics'i 1,8 milyar $'a alıyor. Bakırda BHP'nin Escondida madeninde ekim üretimi %16 düştü; Hudbay Arizona'daki 2 milyar $'ı aşan Copper World projesinin inşaatına başladı."
+      ],
+      "nextWeek": [
+        "14 Aralık (Pzt): Oracle 2027 mali yılı 2. çeyrek sonuçları. Bulut/AI sermaye harcaması ve borçla finanse edilen veri merkezi planları, Dell, Vertiv, AMD ve Credo'daki 'AI finansmanı' endişesi için ilk test olacak.",
+        "16 Aralık (Çar): ABD kasım perakende satışları. Fed'in faiz artırımı sonrası tüketimin ne kadar dirençli olduğunu gösterecek; faiz beklentisi üzerinden XBI, IAU ve SLV'yi ilgilendiriyor.",
+        "17 Aralık (Per): Micron 2027 mali yılı 1. çeyrek bilançosu (piyasa kapanışı sonrası). Bellek fiyatlarının zirve yapıp yapmadığı tartışması SMH/SOXX için belirleyici; AMD'nin bellek maliyeti uyarısı nedeniyle PC tarafı da izlenecek.",
+        "17 Aralık (Per): ABD haftalık işsizlik başvuruları (önceki 193 bin).",
+        "18 Aralık (Cum): Michigan tüketici güveni nihai verisi (beklenti 55,7, önceki 51,5) ve enflasyon beklentileri; Fed'in 2027 artış patikasına dair algıyı etkileyebilir."
+      ],
+      "watch": [
+        "AI finansman zinciri: Neocloud'ların ve veri merkezi geliştiricilerinin finansman sorunları yayılırsa sipariş birikimi güçlü olsa bile (Dell'in 132 milyar $'lık birikimi gibi) teslimat ve gelir zamanlaması kayabilir. Portföyün yarısından fazlası (AMD, Dell, Vertiv, Credo, SMH, SOXX, ASML) bu anlatıya bağlı.",
+        "Şahin Fed: Faiz artışı döngüsünün 2027'de sürmesi, hem yüksek çarpanlı büyüme hisselerini hem biyoteği hem de getirisi olmayan altın/gümüşü aynı anda baskılayabilir; bu hafta çeşitlendirmenin zayıf kaldığı görüldü.",
+        "Çin ihracat kısıtlamaları: Kongre'deki yeni tasarı yasalaşırsa ASML'nin Çin satışları ve Nvidia'nın yurt dışı iş modeli doğrudan etkilenir; Çin'in misilleme uyarısı da bakır ve metal fiyatları için ek bir belirsizlik.",
+        "Credo: Hisse 52 haftalık zirvesinin yaklaşık %71 altında ve dip bölgede işlem görüyor; Ciena'nın zayıf sonuçlarıyla başlayan AI ağ ekipmanı satışı ve tek büyük müşteriye bağımlılık sorusu oynaklığı yüksek tutuyor."
+      ]
+    },
+    {
       "id": "2026-W49",
       "weekEnd": "2026-12-04",
       "range": "30 Kasım – 4 Aralık 2026",
