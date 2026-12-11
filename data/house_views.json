@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01",
+ "updatedAt": "2026-12-11",
  "note": "Büyük varlık yöneticilerinin yayımlanmış görünümlerinden derlendi. Duruş: 1 olumlu/ağırlık artır, 0 nötr, -1 olumsuz/ağırlık azalt. Her görüş kendi yayın tarihindedir; her görüşün geçerlilik tarihi (validUntil) yayının ufkuna göre konur; geçenler 'eski' sayılır ve uzlaşıya katılmaz. Kaynak bağlantıları birincil yayın ya da yayını aktaran haber/uygulayıcı sayfasıdır (tür alanında belirtilir). Bu kurumların kısa vadeli görünümleri sık yanılır; sitede her görüş, yayın tarihinden bu yana temanın gerçekte ne yaptığıyla karnelenir.",
  "themes": {
   "us_eq": {
@@ -138,18 +138,36 @@
    "id": "blackrock",
    "n": "BlackRock",
    "brand": "iShares",
-   "pub": "Weekly market commentary | BlackRock Investment Institute",
-   "date": "2026-11-30",
+   "pub": "BlackRock 2027 Outlook: A consequential juncture",
+   "date": "2026-12-07",
    "type": "otomatik: kaynak metninden özet",
-   "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
-   "views": {},
-   "strengths": [],
-   "risks": [
-    "Yatırım yapmak riskler içerir."
+   "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications/weekly-commentary",
+   "views": {
+    "us_eq": [
+     1,
+     "ABD hisselerinde, şirketlerin yenilik yapma konusunda daha cesur olması nedeniyle fırsatlar görülüyor ve yenilenen ağırlık artır duruşumuz destekleniyor."
+    ],
+    "short_bonds": [
+     1,
+     "Kısa vadeli ABD Hazine tahvilleri, geliri portföy getirilerinin önemli bir kaynağı olarak yeniden tesis etmek için fırsat sunuyor."
+    ],
+    "em_debt": [
+     1,
+     "Gelişmekte olan piyasaların yerel para birimi cinsinden borçlanma araçları, gelir elde etmek için bir yol sunuyor."
+    ]
+   },
+   "strengths": [
+    "Yapay zeka (AI) benimsenmesinin ekonomik değere dönüştürülmesinde fırsatlar görülmesi.",
+    "Yüksek faiz oranlarının portföy getirileri için önemli bir kaynak olan geliri yeniden tesis etmesi.",
+    "Gelişen yapay zeka temasının daha geniş portföy çeşitliliği sunabilmesi."
    ],
-   "validUntil": "2027-03-02",
+   "risks": [
+    "Arz ve talep arasındaki belirsiz etkileşimin piyasaları kıtlık ve bolluk arasında dalgalandırması.",
+    "Piyasaların daha iki yönlü hale gelmesi ve daha geniş bir sonuç aralığı yaratması."
+   ],
+   "validUntil": "2027-03-09",
    "horizon": "taktik görüş, bir sonraki yeniden dengelemeye kadar",
-   "context": "Metin, 2027 Küresel Görünümü'nün lansmanını duyuran pazarlama materyali niteliğinde olup, yapay zeka, küresel ekonomi, faiz oranları, çeşitlendirme ve jeopolitika gibi gelecek döneme dair sorulara odaklanmakta ve belirli bir varlık sınıfı için yatırım tavsiyesi veya duruşu içermemektedir.",
+   "context": "Yapay zeka altyapısı, daha yüksek faiz oranları ve süregelen arz kısıtlamaları son altı yıldır piyasaları şekillendirirken, bunların çoğu artık piyasa fiyatlarına yansımıştır.",
    "auto": true
   },
   {
@@ -969,34 +987,44 @@
    "id": "amundi",
    "n": "Amundi",
    "archivedAt": "2026-12-01"
+  },
+  {
+   "date": "2026-11-30",
+   "pub": "Weekly market commentary | BlackRock Investment Institute",
+   "views": {},
+   "url": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary",
+   "type": "otomatik: kaynak metninden özet",
+   "id": "blackrock",
+   "n": "BlackRock",
+   "archivedAt": "2026-12-11"
   }
  ],
  "autoRun": {
-  "at": "2026-12-08T14:52:27Z",
+  "at": "2026-12-11T20:02:48Z",
   "log": {
-   "jpmorgan": "değişmedi: https://am.jpmorgan.com/us/en/asset-management/adv/insights/portfolio-insights/ltcma/: yeni değil (2026-09-01 ≤ 2026-10-01) | https://am.jpmorgan.com/jp/en/asset-management/institutional/insights/portfolio-insights/ltcma/executive-summary/: yeni değil (2026-09-30 ≤ 2026-10-01) | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
-   "goldman": "değişmedi: https://am.gs.com/en-us/advisors/insights/article/investment-outlook: tarih geçersiz/eski: 2027-01-01 | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
+   "bny": "değişmedi: https://www.bny.com/assets/investments/imemea/pdfs/emea_fp_checkpoints_dec26.pdf: HTTPError HTTP Error 403: Forbidden | https://www.bny.com/assets/investments/imemea/pdfs/emea_fp_checkpoints_nov26.pdf: HTTPError HTTP Error 403: Forbidden | https://www.bny.com/assets/investments/imemea/pdfs/emea_fp_checkpoints_oct26.pdf: HTTPError HTTP Error 403: Forbidden | https://www.bny.com/assets/investments/imemea/pdfs/emea_fp_checkpoints_sep26.pdf: HTTPError HTTP Error 403: Forbidden | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
+   "blackrock": "güncellendi → 2026-12-07 (3 görüş)",
+   "vanguard": "değişmedi: https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html: yeni değil (2026-10-21 ≤ 2026-10-21) | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
+   "jpmorgan": "değişmedi: https://am.jpmorgan.com/us/en/asset-management/adv/insights/portfolio-insights/ltcma/: tarih okunamadı | https://am.jpmorgan.com/jp/en/asset-management/institutional/insights/portfolio-insights/ltcma/executive-summary/: yeni değil (2026-10-01 ≤ 2026-10-01) | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
+   "goldman": "değişmedi: https://am.gs.com/en-us/advisors/insights/article/investment-outlook: tarih okunamadı | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
    "statestreet": "değişmedi: https://www.ssga.com/us/en/intermediary/insights/global-market-outlook: yeni değil (2026-11-30 ≤ 2026-11-30) | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
    "pimco": "değişmedi: https://www.pimco.com/us/en/insights/cyclical-outlook: HTTPError HTTP Error 404: Not Found | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
-   "amundi": "değişmedi: https://research-center.amundi.com/: tarih okunamadı | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
-   "capitalgroup": "değişmedi: https://www.capitalgroup.com/individual/insights/categories/outlook.html: RuntimeError gemini-3.8-flash: HTTPError HTTP Error 503: Service Unavailable | gemini-flash-latest: TimeoutError The read operation t | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
-   "fidelity": "değişmedi: https://institutional.fidelity.com/advisors/insights/topics/market-commentary: tarih okunamadı",
-   "bny": "süre doldu, bir sonraki çalışmaya kaldı",
-   "blackrock": "süre doldu, bir sonraki çalışmaya kaldı",
-   "vanguard": "süre doldu, bir sonraki çalışmaya kaldı"
+   "amundi": "süre doldu, bir sonraki çalışmaya kaldı",
+   "capitalgroup": "süre doldu, bir sonraki çalışmaya kaldı",
+   "fidelity": "süre doldu, bir sonraki çalışmaya kaldı"
   },
   "checked": {
-   "blackrock": "2026-12-04T13:57:02Z",
-   "vanguard": "2026-12-04T13:59:02Z",
-   "jpmorgan": "2026-12-08T14:42:59Z",
-   "goldman": "2026-12-08T14:44:11Z",
-   "statestreet": "2026-12-08T14:45:35Z",
-   "pimco": "2026-12-08T14:46:11Z",
+   "blackrock": "2026-12-11T19:54:21Z",
+   "vanguard": "2026-12-11T19:55:47Z",
+   "jpmorgan": "2026-12-11T19:58:35Z",
+   "goldman": "2026-12-11T20:01:00Z",
+   "statestreet": "2026-12-11T20:02:12Z",
+   "pimco": "2026-12-11T20:02:48Z",
    "amundi": "2026-12-08T14:48:11Z",
    "capitalgroup": "2026-12-08T14:51:04Z",
    "fidelity": "2026-12-08T14:52:27Z",
-   "bny": "2026-12-04T13:52:38Z"
+   "bny": "2026-12-11T19:52:12Z"
   },
-  "sec": 696
+  "sec": 673
  }
 }
