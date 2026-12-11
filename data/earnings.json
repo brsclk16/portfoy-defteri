@@ -1,6 +1,57 @@
 {
- "updatedAt": "2026-12-02T05:55:46Z",
+ "updatedAt": "2026-12-11T05:54:51Z",
  "cards": [
+  {
+   "id": "AVGO-2026Q4",
+   "t": "AVGO",
+   "company": "Broadcom",
+   "date": "2026-12-09",
+   "quarter": "Q4 FY26",
+   "time": "piyasa sonrası",
+   "eps": {
+    "act": 3.91,
+    "est": 3.83,
+    "surprisePct": 2.1
+   },
+   "rev": {
+    "act": 35.44,
+    "est": 34.89,
+    "unit": "mlr $",
+    "surprisePct": 1.6
+   },
+   "guidance": "1. çeyrek için 38,7 mlr $ gelir (yıllık ~%100 artış) ve 26 mlr $ yapay zeka geliri öngörüldü; 2027 mali yılı yapay zeka gelir hedefi 115'ten 125 mlr $'a yükseltildi.",
+   "highlights": [
+    "Yapay zeka yarı iletken geliri %245 artışla 22,3 mlr $'a ulaştı.",
+    "Düzeltilmiş HBK 3,91 $ ile beklentiyi 0,08 $ aştı; gelir 35,44 mlr $ ile ~550 mn $ üzerinde geldi.",
+    "Çeyreklik temettü %10,8 artırılarak 0,72 $'a çıkarıldı; 20 mlr $'a kadar hisse geri alımı onaylandı.",
+    "Analistlerin çoğu sonuç sonrası hedef fiyatlarını düşürdü; iki müşteriye verilen kalıntı değer garantileri dikkat çekti."
+   ],
+   "affects": [
+    {
+     "t": "SMH",
+     "note": "Broadcom fonun en büyük holdinglerinden"
+    },
+    {
+     "t": "SOXX",
+     "note": "Broadcom fonun en büyük holdinglerinden"
+    }
+   ],
+   "summary": "Broadcom HBK ve gelirde beklentiyi aştı, yapay zeka çip satışları üç katından fazla büyüdü ve görünümünü yükseltti. Hisse ertesi gün genel çip satışına rağmen yükselişle ayrıştı.",
+   "sources": [
+    {
+     "title": "SEC 8-K — Broadcom",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm"
+    },
+    {
+     "title": "Nasdaq — Broadcom Q4 Earnings Beat on AI Chip and Software Strength",
+     "url": "https://www.nasdaq.com/articles/broadcom-q4-earnings-beat-ai-chip-and-software-strength"
+    },
+    {
+     "title": "Seeking Alpha — Broadcom raises FY27 AI revenue target to $125B",
+     "url": "https://seekingalpha.com/news/4681039-broadcom-raises-fiscal-2027-ai-revenue-target-to-125b-as-it-fo"
+    }
+   ]
+  },
   {
    "id": "CRDO-2027Q2",
    "t": "CRDO",
