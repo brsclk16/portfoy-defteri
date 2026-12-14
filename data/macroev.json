@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T07:50:00Z",
+ "updatedAt": "2026-12-14T07:45:00Z",
  "events": [
   {
    "d": "2024-06-27",
@@ -1760,6 +1760,36 @@
    "fc": 92,
    "prev": 144,
    "better": false
+  },
+  {
+   "d": "2026-12-09",
+   "dt": "2026-12-09T19:00:00Z",
+   "k": "FOMC",
+   "name": "Federal Funds Rate",
+   "act": 4.25,
+   "fc": 4.25,
+   "prev": 4.0,
+   "better": null
+  },
+  {
+   "d": "2026-12-10",
+   "dt": "2026-12-10T11:00:00Z",
+   "k": "TCMB",
+   "name": "TCMB politika faizi (1 hafta repo)",
+   "act": 36.0,
+   "fc": null,
+   "prev": 36.0,
+   "better": null
+  },
+  {
+   "d": "2026-12-10",
+   "dt": "2026-12-10T13:30:00Z",
+   "k": "CPI",
+   "name": "CPI y/y",
+   "act": 3.7,
+   "fc": 3.7,
+   "prev": 3.7,
+   "better": null
   }
  ]
 }
