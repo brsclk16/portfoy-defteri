@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11",
+ "updatedAt": "2026-12-15",
  "note": "Büyük varlık yöneticilerinin yayımlanmış görünümlerinden derlendi. Duruş: 1 olumlu/ağırlık artır, 0 nötr, -1 olumsuz/ağırlık azalt. Her görüş kendi yayın tarihindedir; her görüşün geçerlilik tarihi (validUntil) yayının ufkuna göre konur; geçenler 'eski' sayılır ve uzlaşıya katılmaz. Kaynak bağlantıları birincil yayın ya da yayını aktaran haber/uygulayıcı sayfasıdır (tür alanında belirtilir). Bu kurumların kısa vadeli görünümleri sık yanılır; sitede her görüş, yayın tarihinden bu yana temanın gerçekte ne yaptığıyla karnelenir.",
  "themes": {
   "us_eq": {
@@ -138,81 +138,84 @@
    "id": "blackrock",
    "n": "BlackRock",
    "brand": "iShares",
-   "pub": "BlackRock 2027 Outlook: A consequential juncture",
-   "date": "2026-12-07",
+   "pub": "Weekly market commentary | BlackRock",
+   "date": "2026-12-14",
    "type": "otomatik: kaynak metninden özet",
    "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications/weekly-commentary",
    "views": {
     "us_eq": [
      1,
-     "ABD hisselerinde, şirketlerin yenilik yapma konusunda daha cesur olması nedeniyle fırsatlar görülüyor ve yenilenen ağırlık artır duruşumuz destekleniyor."
+     "Daha çekici hisse senedi değerlemeleri ve yapay zeka benimsenmesinin yayılması potansiyeli, ABD hisselerinde ağırlık artırır konuma dönüşü desteklemektedir."
     ],
-    "short_bonds": [
+    "infrastructure": [
      1,
-     "Kısa vadeli ABD Hazine tahvilleri, geliri portföy getirilerinin önemli bir kaynağı olarak yeniden tesis etmek için fırsat sunuyor."
-    ],
-    "em_debt": [
-     1,
-     "Gelişmekte olan piyasaların yerel para birimi cinsinden borçlanma araçları, gelir elde etmek için bir yol sunuyor."
+     "Küresel olarak güvenilir ve uygun fiyatlı enerji arayışı, artan elektrik talebinden fayda sağlayabilecek ve yapay zekayı verimli kullanabilecek kamu hizmetleri için fırsatlar yaratmaktadır."
     ]
    },
    "strengths": [
-    "Yapay zeka (AI) benimsenmesinin ekonomik değere dönüştürülmesinde fırsatlar görülmesi.",
-    "Yüksek faiz oranlarının portföy getirileri için önemli bir kaynak olan geliri yeniden tesis etmesi.",
-    "Gelişen yapay zeka temasının daha geniş portföy çeşitliliği sunabilmesi."
+    "Dünyanın en büyük teknoloji şirketlerinin yapay zeka altyapısı harcama planlarını üç katına çıkararak 2030'a kadar yaklaşık 6 trilyon dolara ulaştırması.",
+    "Yapay zeka benimsenmesinin yayılmasıyla birlikte finansal kazançların teknolojiyi inşa edenlerin ötesine geçme potansiyeli.",
+    "Son piyasa düşüşü sonrasında daha çekici hale gelen hisse senedi değerlemeleri."
    ],
    "risks": [
-    "Arz ve talep arasındaki belirsiz etkileşimin piyasaları kıtlık ve bolluk arasında dalgalandırması.",
-    "Piyasaların daha iki yönlü hale gelmesi ve daha geniş bir sonuç aralığı yaratması."
+    "Piyasaların yeni ekonomik ortamın büyük kısmını halihazırda fiyatlamış olması nedeniyle iki yönlü piyasa riski ve rekabetçi görüşlerin oluşması.",
+    "Yeni düzenlemelerin enerji altyapısı inşasını kolaylaştırabileceği ancak yüksek maliyetler ve arz kıtlığının ilerlemeyi yavaşlatabileceği belirsizliği.",
+    "Ne kadar bilişim gücüne nihai olarak ihtiyaç duyulacağı veya bunun ne kadar finansal getiri üreteceği konusundaki belirsizlikler.",
+    "Federal Rezerv'in faiz artırımı, enflasyon ve yapay zeka finansman endişelerinin tetiklediği küresel hisse senedi satış baskısı ve keskin piyasa dalgalanmaları."
    ],
-   "validUntil": "2027-03-09",
+   "validUntil": "2027-03-16",
    "horizon": "taktik görüş, bir sonraki yeniden dengelemeye kadar",
-   "context": "Yapay zeka altyapısı, daha yüksek faiz oranları ve süregelen arz kısıtlamaları son altı yıldır piyasaları şekillendirirken, bunların çoğu artık piyasa fiyatlarına yansımıştır.",
+   "context": "Dünyanın en büyük teknoloji şirketlerinin yapay zeka harcamalarını artırmasına ve benimsenmenin yayılmasına rağmen, bilişim gücü ihtiyacı, ekonomik değer yaratımı ve enerji altyapısı maliyetleri konusundaki belirsizlikler piyasalarda iki yönlü riskler yaratmaktadır.",
    "auto": true
   },
   {
    "id": "vanguard",
    "n": "Vanguard",
    "brand": "Vanguard",
-   "pub": "Vanguard Capital Markets Model® forecasts",
-   "date": "2026-10-21",
+   "pub": "Vanguard Capital Markets Model",
+   "date": "2026-12-15",
    "type": "otomatik: kaynak metninden özet",
    "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
    "views": {
     "us_eq": [
      1,
-     "Değerlemeler iyileşti ve daha güçlü kazançlar ile kâr marjları yüksek getiri görünümünü destekledi."
+     "10 yıllık beklenen getiri aralığı %3.9–%5.9'dan %5–%7'ye yükseldi."
     ],
-    "us_small": [
-     0,
-     "Değer ve küçük sermayeli hisseler zayıfladı."
+    "us_value": [
+     1,
+     "10 yıllık beklenen getiri %6.8–%8.8 aralığına yükseldi."
     ],
     "em_eq": [
      1,
-     "Değerlemelerin yumuşaması ve temellerin güçlenmesiyle beklenen getiriler arttı."
+     "Ekim ayı, gelişmekte olan piyasa hisselerindeki başlangıç değerlemelerini iyileştirdi."
+    ],
+    "ig_credit": [
+     1,
+     "ABD yatırım yapılabilir kredilerin 10 yıllık tahminleri 80 ila 110 baz puan arttı."
     ],
     "high_yield": [
      1,
-     "Daha yüksek getiriler ve daha geniş spreadler kredi piyasalarındaki beklenen getirileri artırdı."
+     "ABD yüksek getirili şirket tahvillerinin 10 yıllık tahminleri 80 ila 110 baz puan arttı."
     ],
     "em_debt": [
      1,
-     "Daha yüksek getiriler ve daha geniş spreadler beklenen getirileri artırdı."
+     "Gelişmekte olan piyasa ABD doları cinsi tahvillerin 10 yıllık tahminleri 80 ila 110 baz puan arttı."
     ]
    },
    "strengths": [
-    "Güçlü kurumsal temeller ve iyileşen değerlemeler",
-    "Yükselen egemen tahvil getirileri ve genişleyen kredi spreadleri",
-    "Yapay zeka bağlantılı teknoloji, büyüme ve büyük sermayeli ABD hisselerinin üstün performans göstermesi"
+    "Güçlü kurumsal temeller ve daha destekleyici değerlemeler beklenen özkaynak getirilerini artırdı.",
+    "Güçlü kazanç büyümesi değerleme genişlemesini sınırladı ve uzun vadeli getiri görünümünü iyileştirdi.",
+    "Yüksek faiz oranları ve daha geniş kredi marjları sabit getirili menkul kıymetlerin getiri beklentilerini artırdı."
    ],
    "risks": [
-    "Yüksek uzun vadeli faiz oranlarının yarattığı iskonto oranı baskısı",
-    "ABD hisselerinin yüksek değerlenmeye devam etmesi",
-    "Tarihsel dönemde gözlemlenmemiş aşırı olumsuz senaryoların model tarafından eksik tahmin edilebilme ihtimali"
+    "Kredi değerlemeleri uzun vadeli gerçeğe uygun değer tahminlerine göre gergin kalmaya devam etmektedir.",
+    "VCMM, modelin dayandığı tarihsel dönemde gözlemlenmeyen aşırı olumsuz senaryoları hafife alıyor olabilir.",
+    "Gelecekteki getiriler VCMM'de yakalanan tarihsel kalıplardan farklı davranabilir.",
+    "Değerlemeler kısa veya orta vadede zayıf performans belirleyicileridir."
    ],
-   "validUntil": "2027-04-22",
+   "validUntil": "2027-06-16",
    "horizon": "10 yıllık tahmin; çeyreklik güncellenir",
-   "context": "Vanguard Capital Markets Model® tahminlerine göre, üçüncü çeyrekte destekleyici hale gelen değerlemeler ve yükselen egemen tahvil getirileri sayesinde küresel sermaye piyasalarına yönelik görünümler genellikle iyileşmiştir.",
+   "context": "Vanguard Capital Markets Model® tahminleri, küresel piyasalardaki performans değişimlerini, uzun vadeli getiri beklentilerindeki güncellemeleri ve varlık sınıflarına yönelik olasılıksal simülasyon sonuçlarını içermektedir.",
    "auto": true
   },
   {
@@ -997,34 +1000,88 @@
    "id": "blackrock",
    "n": "BlackRock",
    "archivedAt": "2026-12-11"
+  },
+  {
+   "date": "2026-12-07",
+   "pub": "BlackRock 2027 Outlook: A consequential juncture",
+   "views": {
+    "us_eq": [
+     1,
+     "ABD hisselerinde, şirketlerin yenilik yapma konusunda daha cesur olması nedeniyle fırsatlar görülüyor ve yenilenen ağırlık artır duruşumuz destekleniyor."
+    ],
+    "short_bonds": [
+     1,
+     "Kısa vadeli ABD Hazine tahvilleri, geliri portföy getirilerinin önemli bir kaynağı olarak yeniden tesis etmek için fırsat sunuyor."
+    ],
+    "em_debt": [
+     1,
+     "Gelişmekte olan piyasaların yerel para birimi cinsinden borçlanma araçları, gelir elde etmek için bir yol sunuyor."
+    ]
+   },
+   "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications/weekly-commentary",
+   "type": "otomatik: kaynak metninden özet",
+   "id": "blackrock",
+   "n": "BlackRock",
+   "archivedAt": "2026-12-15"
+  },
+  {
+   "date": "2026-10-21",
+   "pub": "Vanguard Capital Markets Model® forecasts",
+   "views": {
+    "us_eq": [
+     1,
+     "Değerlemeler iyileşti ve daha güçlü kazançlar ile kâr marjları yüksek getiri görünümünü destekledi."
+    ],
+    "us_small": [
+     0,
+     "Değer ve küçük sermayeli hisseler zayıfladı."
+    ],
+    "em_eq": [
+     1,
+     "Değerlemelerin yumuşaması ve temellerin güçlenmesiyle beklenen getiriler arttı."
+    ],
+    "high_yield": [
+     1,
+     "Daha yüksek getiriler ve daha geniş spreadler kredi piyasalarındaki beklenen getirileri artırdı."
+    ],
+    "em_debt": [
+     1,
+     "Daha yüksek getiriler ve daha geniş spreadler beklenen getirileri artırdı."
+    ]
+   },
+   "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html",
+   "type": "otomatik: kaynak metninden özet",
+   "id": "vanguard",
+   "n": "Vanguard",
+   "archivedAt": "2026-12-15"
   }
  ],
  "autoRun": {
-  "at": "2026-12-11T20:02:48Z",
+  "at": "2026-12-15T23:39:40Z",
   "log": {
+   "amundi": "değişmedi: https://research-center.amundi.com/: yeni değil (2026-12-01 ≤ 2026-12-01) | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
+   "capitalgroup": "değişmedi: https://www.capitalgroup.com/individual/insights/categories/outlook.html: yeni değil (2026-06-24 ≤ 2026-06-24) | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
+   "fidelity": "değişmedi: https://institutional.fidelity.com/advisors/insights/topics/market-commentary: tarih okunamadı | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
    "bny": "değişmedi: https://www.bny.com/assets/investments/imemea/pdfs/emea_fp_checkpoints_dec26.pdf: HTTPError HTTP Error 403: Forbidden | https://www.bny.com/assets/investments/imemea/pdfs/emea_fp_checkpoints_nov26.pdf: HTTPError HTTP Error 403: Forbidden | https://www.bny.com/assets/investments/imemea/pdfs/emea_fp_checkpoints_oct26.pdf: HTTPError HTTP Error 403: Forbidden | https://www.bny.com/assets/investments/imemea/pdfs/emea_fp_checkpoints_sep26.pdf: HTTPError HTTP Error 403: Forbidden | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
-   "blackrock": "güncellendi → 2026-12-07 (3 görüş)",
-   "vanguard": "değişmedi: https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html: yeni değil (2026-10-21 ≤ 2026-10-21) | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
-   "jpmorgan": "değişmedi: https://am.jpmorgan.com/us/en/asset-management/adv/insights/portfolio-insights/ltcma/: tarih okunamadı | https://am.jpmorgan.com/jp/en/asset-management/institutional/insights/portfolio-insights/ltcma/executive-summary/: yeni değil (2026-10-01 ≤ 2026-10-01) | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
-   "goldman": "değişmedi: https://am.gs.com/en-us/advisors/insights/article/investment-outlook: tarih okunamadı | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
-   "statestreet": "değişmedi: https://www.ssga.com/us/en/intermediary/insights/global-market-outlook: yeni değil (2026-11-30 ≤ 2026-11-30) | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
-   "pimco": "değişmedi: https://www.pimco.com/us/en/insights/cyclical-outlook: HTTPError HTTP Error 404: Not Found | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
-   "amundi": "süre doldu, bir sonraki çalışmaya kaldı",
-   "capitalgroup": "süre doldu, bir sonraki çalışmaya kaldı",
-   "fidelity": "süre doldu, bir sonraki çalışmaya kaldı"
+   "blackrock": "güncellendi → 2026-12-14 (2 görüş)",
+   "vanguard": "güncellendi → 2026-12-15 (6 görüş)",
+   "jpmorgan": "değişmedi: https://am.jpmorgan.com/us/en/asset-management/adv/insights/portfolio-insights/ltcma/: tarih okunamadı | https://am.jpmorgan.com/jp/en/asset-management/institutional/insights/portfolio-insights/ltcma/executive-summary/: yeni değil (2026-10-01 ≤ 2026-10-01)",
+   "goldman": "süre doldu, bir sonraki çalışmaya kaldı",
+   "statestreet": "süre doldu, bir sonraki çalışmaya kaldı",
+   "pimco": "süre doldu, bir sonraki çalışmaya kaldı"
   },
   "checked": {
-   "blackrock": "2026-12-11T19:54:21Z",
-   "vanguard": "2026-12-11T19:55:47Z",
-   "jpmorgan": "2026-12-11T19:58:35Z",
+   "blackrock": "2026-12-15T23:35:56Z",
+   "vanguard": "2026-12-15T23:37:20Z",
+   "jpmorgan": "2026-12-15T23:39:40Z",
    "goldman": "2026-12-11T20:01:00Z",
    "statestreet": "2026-12-11T20:02:12Z",
    "pimco": "2026-12-11T20:02:48Z",
-   "amundi": "2026-12-08T14:48:11Z",
-   "capitalgroup": "2026-12-08T14:51:04Z",
-   "fidelity": "2026-12-08T14:52:27Z",
-   "bny": "2026-12-11T19:52:12Z"
+   "amundi": "2026-12-15T23:30:43Z",
+   "capitalgroup": "2026-12-15T23:31:55Z",
+   "fidelity": "2026-12-15T23:33:55Z",
+   "bny": "2026-12-15T23:34:32Z"
   },
-  "sec": 673
+  "sec": 699
  }
 }
