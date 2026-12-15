@@ -1,39 +1,31 @@
 {
- "publishedAt": "2026-12-14T06:15:00Z",
+ "publishedAt": "2026-12-15T05:59:47Z",
  "asOf": "2026-12-11",
- "title": "Çipler toparlandı, DELL Nscale darbesi yedi; gözler 17 Aralık'ta Micron'da",
+ "title": "Çip satışı geri geldi: SMH −%2,85; yarın perakende satışlar, Perşembe Micron",
  "sections": [
   {
    "h": "Dün",
    "items": [
-    "Son işlem günü (11 Aralık, Cuma) çip ralisi öne çıktı: ASML +%5,3, SOXX +%3,89, SMH +%3,27, AMD +%3,15.",
-    "En kötü hareket DELL −%8,85: Nscale'in Anthropic veri merkezi inşaatını durdurması siparişlere dair soru işareti yarattı.",
-    "Haber kaynaklarına göre S&P 500 aynı gün +%0,9 kapandı (haftalık −%2,6); portföyde XBI (−%0,1) ve DELL endeksin gerisinde kaldı."
+    "14 Aralık Pazartesi S&P 500 %1,15 düştü. SMH −%2,85 ile endeksin belirgin gerisinde kaldı; Nvidia yaklaşık %3 geriledi.",
+    "Metaller de zayıftı: vadeli altın −%1,53, vadeli bakır −%1,66. Bu tablo IAU ve COPX için olumsuz.",
+    "SMH dışındaki enstrümanların 14 Aralık kapanışı henüz işlenmedi. Son kayıtlı gün olan 11 Aralık'ta en iyi ASML (+%5,3), en kötü DELL (−%8,85) idi."
    ]
   },
   {
    "h": "Bugün",
    "items": [
-    "Bugün ve yarın takvimde kayıtlı büyük olay yok; hafta içinde 16 Aralık 16:30 TRT'de ABD perakende satışları var.",
-    "17 Aralık 23:30 TRT (saat tahmini): Micron bilançosu, HBK beklentisi ~39,39 $. SMH ve SOXX'in büyük holdingi; NAND fiyatlarındaki düşüş haberleri sonrası beklentiler önemli.",
-    "Fed'den Goolsbee ve Waller'ın şahin açıklamaları faize duyarlı SMH/SOXX/XBI ve IAU/SLV için arka planda risk unsuru."
+    "Bugün takvimde kayıtlı büyük olay yok. Yarın 16:30 TRT'de ABD perakende satışları var (beklenti %0,0, önceki %0,2); faiz beklentisi üzerinden çipleri ve altını ilgilendiriyor.",
+    "17 Aralık 23:30 TRT (saat tahmini): Micron bilançosu, HBK beklentisi ~39,39 $. Micron, SMH ve SOXX'in büyük holdingi.",
+    "Çip ihracatı gündemde: ABD bazı kritik kuantum ve yarı iletken kalemlerine dünya çapında lisans şartı getirdi, Çin önlem alacağını söyledi. Hollanda da ASML'yi hedefleyen tasarıyı Trump'a taşıyor."
    ]
   },
   {
    "h": "Teknik durum",
    "items": [
-    "Alım bölgesinde: SMH 427,03 $ (bölge 421,58–424,14, stop 392,93), VRT 172,29 $ (171,06–172,09, stop 155,00).",
-    "Alım bölgesinde: IAU 69,88 $ (69,57–69,99, stop 67,64), XBI 156,33 $ (152,66–156,94, stop 142,94).",
-    "SOXX'te RSI 29 ile aşırı satım bölgesi; stop'a %3'ten yakın enstrüman yok."
-   ]
-  },
-  {
-   "h": "Beklenti → gerçekleşen",
-   "items": [
-    "Bloomberg Intelligence 2030 yapay zekâ sunucu tahminini %21 indirdi: beklenti olumsuz → fiyat beklenen yönde (AMD −%6,9, DELL −%6,8, SMH −%5,1).",
-    "Avrupa'nın ABD yapay zekâ donanım kontrollerini durdurma girişimi: beklenti olumsuz → fiyat ters yönde (ASML +%5,3).",
-    "Nvidia–Çin ihracat kısıtlamaları ekipman hisselerini sarstı: beklenti olumsuz → fiyat beklenen yönde (ASML −%4,8, SMH −%5,1, SOXX −%5,0).",
-    "TCMB faiz kararı (10 Aralık): sonuç henüz işlenmedi."
+    "SMH 14 Aralık'ta 414,88 $ ile alım bölgesinin (421,58–424,14) altına indi; stop 392,93.",
+    "11 Aralık kapanışıyla alım bölgesinde ya da hemen sınırında: IAU 69,88 $ (69,57–69,99, stop 67,64), VRT 172,29 $ (171,06–172,09, stop 155,00), XBI 156,33 $ (152,66–156,94, stop 142,94).",
+    "IAU 11 Aralık'ta stop'unun yaklaşık %3,2 üzerindeydi; altındaki dünkü düşüş nedeniyle yeni kapanış izlenmeli.",
+    "SOXX 11 Aralık'ta RSI 29 ile aşırı satım bölgesindeydi. Aşırı ısınmış enstrüman yok."
    ]
   }
  ]
