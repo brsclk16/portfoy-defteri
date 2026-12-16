@@ -1,31 +1,40 @@
 {
- "publishedAt": "2026-12-15T05:59:47Z",
- "asOf": "2026-12-11",
- "title": "Çip satışı geri geldi: SMH −%2,85; yarın perakende satışlar, Perşembe Micron",
+ "publishedAt": "2026-12-16T05:54:29Z",
+ "asOf": "2026-12-15",
+ "title": "S&P 500 %1,30 düştü, Nvidia Çin sevkiyatını durdurdu; bugün perakende satışlar",
  "sections": [
   {
    "h": "Dün",
    "items": [
-    "14 Aralık Pazartesi S&P 500 %1,15 düştü. SMH −%2,85 ile endeksin belirgin gerisinde kaldı; Nvidia yaklaşık %3 geriledi.",
-    "Metaller de zayıftı: vadeli altın −%1,53, vadeli bakır −%1,66. Bu tablo IAU ve COPX için olumsuz.",
-    "SMH dışındaki enstrümanların 14 Aralık kapanışı henüz işlenmedi. Son kayıtlı gün olan 11 Aralık'ta en iyi ASML (+%5,3), en kötü DELL (−%8,85) idi."
+    "15 Aralık Salı S&P 500 %1,30 düşüşle 6.893,46'dan kapandı; Nasdaq %0,87, Nvidia %3,6 geriledi. New York Fed Başkanı Williams enflasyonun çok yüksek olduğunu ve gelecek yıl ek sıkılaşmanın muhtemel olduğunu söyledi.",
+    "Portföy fiyatları kapanış değil: son kayıt dün 18:31 TRT, yani seansın ilk saati. O anda en iyiler CRDO (+%2,84), SLV (+%2,16) ve VRT (+%1,48); en zayıf AGNG (−%0,62) idi. SMH −%0,11, SOXX +%0,46.",
+    "Endeks günü sert düşüşle bitirdiği için bu rakamlar S&P 500 kapanışıyla doğrudan karşılaştırılamaz."
    ]
   },
   {
    "h": "Bugün",
    "items": [
-    "Bugün takvimde kayıtlı büyük olay yok. Yarın 16:30 TRT'de ABD perakende satışları var (beklenti %0,0, önceki %0,2); faiz beklentisi üzerinden çipleri ve altını ilgilendiriyor.",
-    "17 Aralık 23:30 TRT (saat tahmini): Micron bilançosu, HBK beklentisi ~39,39 $. Micron, SMH ve SOXX'in büyük holdingi.",
-    "Çip ihracatı gündemde: ABD bazı kritik kuantum ve yarı iletken kalemlerine dünya çapında lisans şartı getirdi, Çin önlem alacağını söyledi. Hollanda da ASML'yi hedefleyen tasarıyı Trump'a taşıyor."
+    "16:30 TRT: ABD perakende satışları (beklenti %0,0, önceki %0,2). Faiz beklentisi üzerinden SMH, SOXX, IAU ve SLV'yi ilgilendiriyor.",
+    "Yarın 16:30 TRT: haftalık işsizlik başvuruları (beklenti 195 bin, önceki 193 bin).",
+    "Yarın 23:30 TRT (saat tahmini): Micron bilançosu, HBK beklentisi ~39,39 $. SMH ve SOXX'in büyük holdingi; bellek fiyatları tartışması sürüyor.",
+    "Nvidia, ihracat izni olan dört yapay zeka çipinin Çin sevkiyatını durdurdu. SMH ve SOXX için izlenecek ana başlık."
    ]
   },
   {
    "h": "Teknik durum",
    "items": [
-    "SMH 14 Aralık'ta 414,88 $ ile alım bölgesinin (421,58–424,14) altına indi; stop 392,93.",
-    "11 Aralık kapanışıyla alım bölgesinde ya da hemen sınırında: IAU 69,88 $ (69,57–69,99, stop 67,64), VRT 172,29 $ (171,06–172,09, stop 155,00), XBI 156,33 $ (152,66–156,94, stop 142,94).",
-    "IAU 11 Aralık'ta stop'unun yaklaşık %3,2 üzerindeydi; altındaki dünkü düşüş nedeniyle yeni kapanış izlenmeli.",
-    "SOXX 11 Aralık'ta RSI 29 ile aşırı satım bölgesindeydi. Aşırı ısınmış enstrüman yok."
+    "Seviyeler dün 18:31 TRT fiyatlarına göre; kapanışlar işlenince değişebilir.",
+    "Alım bölgesinde: IAU 69,23 $ (69,04–69,46) ve hemen üst sınırında SOXX 129,96 $ (128,99–129,77, stop 114,41) ile VRT 173,10 $ (171,06–172,09, stop 155,31).",
+    "IAU stop'a yakın: 67,20 $ seviyesi fiyatın yaklaşık %2,9 altında.",
+    "SOXX RSI 28 ile aşırı satım bölgesinde. Aşırı ısınmış enstrüman yok."
+   ]
+  },
+  {
+   "h": "Beklenti → gerçekleşen",
+   "items": [
+    "ABD'nin ileri çip ve kuantum teknolojilerine ihracat lisansı: beklenti olumsuz → fiyat beklenen yönde (SMH −%2,9, SOXX −%3,3, ASML −%3,2).",
+    "Senatörlerin Nvidia'nın Çin ve Güneydoğu Asya satışlarını durdurma isteği: beklenti olumsuz → fiyat beklenen yönde (SMH −%2,9, SOXX −%3,3).",
+    "Çin'e çip ekipmanı kısıtlama tasarısı: beklenti olumsuz → fiyat ters yönde (ASML +%1,7). Tepki gün içi fiyatla ölçüldü, kapanışla değişebilir."
    ]
   }
  ]
