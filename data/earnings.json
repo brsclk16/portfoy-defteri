@@ -1,6 +1,58 @@
 {
- "updatedAt": "2026-12-11T05:54:51Z",
+ "updatedAt": "2026-12-18T05:59:27Z",
  "cards": [
+  {
+   "id": "MU-2027Q1",
+   "t": "MU",
+   "company": "Micron",
+   "date": "2026-12-17",
+   "quarter": "Q1 FY27",
+   "time": "piyasa sonrası",
+   "eps": {
+    "act": 39.93,
+    "est": 39.39,
+    "surprisePct": 1.4
+   },
+   "rev": {
+    "act": 63.61,
+    "est": 62.12,
+    "unit": "mlr $",
+    "yoy": 366,
+    "surprisePct": 2.4
+   },
+   "guidance": "2. çeyrek için 68 mlr $ (±1,5 mlr $) gelir öngörüldü; CNBC'ye göre beklentinin üzerinde, ancak yatırımcıları tatmin etmedi.",
+   "highlights": [
+    "Gelir yıllık %366 artışla 63,61 mlr $ oldu; net kâr %801 artışla 47,2 mlr $'a çıktı.",
+    "Hisse geri alım programına 36 mlr $ eklendi.",
+    "Beklentiler kaynağa göre değişiyor: gelir tahmini CNBC'de 62,12 mlr $, Finnhub'da 63,85 mlr $ (Finnhub'a göre gelir hafif altta).",
+    "New York eyaletinde 25 mlr $'lık HBM paketleme tesisi açıklandı; üretimin 2031'de başlaması bekleniyor."
+   ],
+   "affects": [
+    {
+     "t": "SOXX",
+     "note": "Micron fonun %8,08'i"
+    },
+    {
+     "t": "SMH",
+     "note": "Micron fonun %5,01'i"
+    }
+   ],
+   "summary": "Micron HBK ve gelirde beklentiyi aştı, rekor gelir açıkladı. Buna rağmen hisse, bu yılki sert yükselişin ardından mesai sonrası işlemlerde yaklaşık %4-6 geriledi.",
+   "sources": [
+    {
+     "title": "SEC 8-K — Micron",
+     "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm"
+    },
+    {
+     "title": "CNBC — Micron beats on earnings as revenue more than quadruples",
+     "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+    },
+    {
+     "title": "Quartz — Micron posts record revenue",
+     "url": "https://qz.com/micron-record-revenue-guidance-ai-memory-demand-121726"
+    }
+   ]
+  },
   {
    "id": "AVGO-2026Q4",
    "t": "AVGO",
