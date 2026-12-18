@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15",
+ "updatedAt": "2026-12-18",
  "note": "Büyük varlık yöneticilerinin yayımlanmış görünümlerinden derlendi. Duruş: 1 olumlu/ağırlık artır, 0 nötr, -1 olumsuz/ağırlık azalt. Her görüş kendi yayın tarihindedir; her görüşün geçerlilik tarihi (validUntil) yayının ufkuna göre konur; geçenler 'eski' sayılır ve uzlaşıya katılmaz. Kaynak bağlantıları birincil yayın ya da yayını aktaran haber/uygulayıcı sayfasıdır (tür alanında belirtilir). Bu kurumların kısa vadeli görünümleri sık yanılır; sitede her görüş, yayın tarihinden bu yana temanın gerçekte ne yaptığıyla karnelenir.",
  "themes": {
   "us_eq": {
@@ -361,68 +361,62 @@
    "id": "amundi",
    "n": "Amundi",
    "brand": "Amundi (ETF'leri çoğunlukla Avrupa borsalarında, UCITS)",
-   "pub": "Investment Research | Amundi Research Center",
-   "date": "2026-12-01",
+   "pub": "Amundi Research Center",
+   "date": "2026-12-16",
    "type": "otomatik: kaynak metninden özet",
    "url": "https://research-center.amundi.com/",
    "views": {},
    "strengths": [
-    "Sabit getirili varlıklar ve seçilmiş hisse senedi piyasalarında beklenen getirilerin iyileşmesi.",
-    "Piyasa dalgalanmalarında sabırlı ve çeşitlendirilmiş yatırım yaklaşımı."
+    "Tahvil ve hisse senetlerinde seçici fırsatlar",
+    "ABD'de enflasyonun hafiflemesi",
+    "Euro Bölgesi'nde büyüme"
    ],
    "risks": [
-    "Düzensiz ekonomik dayanıklılık.",
-    "Katı (yapışkan) enflasyon.",
-    "Merkez bankası sıkılaştırması ve teknoloji odaklı satış dalgalanmaları.",
-    "Yapay zeka (AI) yatırım endişeleri."
+    "Yapışkan enflasyon ve merkez bankalarının sıkılaşması",
+    "Eşitsiz ekonomik direnç",
+    "Japonya ekonomisinde 3. çeyrek daralması"
    ],
-   "validUntil": "2027-12-01",
+   "validUntil": "2027-12-16",
    "horizon": "2026 yıllık görünümü",
-   "context": "Metin, Amundi Research Center'ın 2026 Aralık dönemi küresel yatırım görünümünü ve ekonomik direnç, enflasyon, merkez bankası politikaları ile yapay zeka gündemini ele almaktadır.",
+   "context": "Metin, Amundi Araştırma Merkezi web sitesinin başlıklarını, geçmiş piyasa gelişmelerini ve yasal uyarılarını içeren bir açılış sayfası olup belirli varlık sınıflarına yönelik net bir yatırım duruşu veya tavsiye içermemektedir.",
    "auto": true
   },
   {
    "id": "capitalgroup",
    "n": "Capital Group",
    "brand": "Capital Group",
-   "pub": "2026 Midyear Investment Outlook | Capital Group",
-   "date": "2026-06-24",
+   "pub": "Capital Group",
+   "date": "2026-12-16",
    "type": "otomatik: kaynak metninden özet",
    "url": "https://www.capitalgroup.com/individual/insights/categories/outlook.html",
    "views": {
     "ai_semis": [
      1,
-     "Yapay zeka patlamasından faydalanan NVIDIA, Broadcom ve TSMC gibi yarı iletken şirketlerine talep artıyor."
-    ],
-    "ai_infra": [
-     1,
-     "Amazon, Alphabet, Meta, Microsoft ve Oracle gibi devlerin sermaye yatırımları Çin'in endüstriyel patlamasını aşacak hızda."
+     "Yapay zeka öncülerinin tarihi gelir büyümesi ve talebi."
     ],
     "em_eq": [
      1,
-     "Gelişmekte olan piyasalarda kurumsal kazançların bu yıl toplamda %49.2 oranında büyümesi bekleniyor."
-    ],
-    "china_eq": [
-     1,
-     "Çin hisseleri için 2026 yılı kazanç büyümesi tahmini %5.2 seviyesindedir."
+     "Gelişmekte olan piyasalarda kazanç büyümesi güçlü seyrediyor."
     ],
     "ig_credit": [
      1,
-     "Yatırımcılar cazip verimlerden ödün vermeden yüksek kaliteli tahvillerde yer alabilir."
+     "Tahviller kuşaksal zirvelerdeki getiri potansiyeli sunuyor."
     ]
    },
    "strengths": [
-    "Şirket karlarındaki güçlü büyüme hisse senedi piyasası kazançlarını desteklemektedir.",
-    "Tahviller, portföylere daha güçlü getiri potansiyeli ve daha iyi çeşitlendirme sunmaktadır.",
-    "Yüksek başlangıç getirileri getirileri desteklemeye ve dalgalanmayı tamponlamaya yardımcı olabilir."
+    "Güçlü kurumsal kazanç büyümesi majör ABD ve küresel endeksleri destekledi.",
+    "Anthropic ve OpenAI gibi yapay zeka öncüleri tarihteki en hızlı gelir büyümesine ulaştı.",
+    "Sabit getirili varlıkların getiri potansiyeli kuşaksal zirvelerde bulunuyor."
    ],
    "risks": [
-    "İran'daki savaş belirsizlik eklemekte ve enflasyon endişelerini artırmaktadır.",
-    "Yüksek petrol fiyatları piyasayı etkileyen konular arasındadır."
+    "Teknoloji sektörünün körükleyeceği ilave oynaklık olasılığı.",
+    "Yüksek faiz oranları.",
+    "Devam eden jeopolitik çatışmalar ve İran'daki savaş.",
+    "Yüksek enflasyon."
    ],
-   "validUntil": "2027-06-24",
+   "validUntil": "2027-12-16",
    "horizon": "2026 yıllık görünümü",
-   "context": "Capital Group'un 2026 Yıl Ortası Görünüm raporu; savaşlar, yapay zeka yayılımı, enflasyon, yüksek petrol fiyatları ve ABD ara seçimleri gibi piyasayı yönlendiren konuları ele alarak öz sermaye ve sabit getirili yatırım temalarını belirlemektedir.",
+   "context": "Capital Group 2027 Yatırım Görünümü raporu; teknoloji sektörü kaynaklı oynaklık, yüksek faiz oranları ve jeopolitik çatışmaların yanı sıra hisse senedi ve tahvil piyasalarındaki fırsat ve risk alanlarını değerlendirmektedir.",
    "auto": true
   },
   {
@@ -1054,34 +1048,75 @@
    "id": "vanguard",
    "n": "Vanguard",
    "archivedAt": "2026-12-15"
+  },
+  {
+   "date": "2026-12-01",
+   "pub": "Investment Research | Amundi Research Center",
+   "views": {},
+   "url": "https://research-center.amundi.com/",
+   "type": "otomatik: kaynak metninden özet",
+   "id": "amundi",
+   "n": "Amundi",
+   "archivedAt": "2026-12-18"
+  },
+  {
+   "date": "2026-06-24",
+   "pub": "2026 Midyear Investment Outlook | Capital Group",
+   "views": {
+    "ai_semis": [
+     1,
+     "Yapay zeka patlamasından faydalanan NVIDIA, Broadcom ve TSMC gibi yarı iletken şirketlerine talep artıyor."
+    ],
+    "ai_infra": [
+     1,
+     "Amazon, Alphabet, Meta, Microsoft ve Oracle gibi devlerin sermaye yatırımları Çin'in endüstriyel patlamasını aşacak hızda."
+    ],
+    "em_eq": [
+     1,
+     "Gelişmekte olan piyasalarda kurumsal kazançların bu yıl toplamda %49.2 oranında büyümesi bekleniyor."
+    ],
+    "china_eq": [
+     1,
+     "Çin hisseleri için 2026 yılı kazanç büyümesi tahmini %5.2 seviyesindedir."
+    ],
+    "ig_credit": [
+     1,
+     "Yatırımcılar cazip verimlerden ödün vermeden yüksek kaliteli tahvillerde yer alabilir."
+    ]
+   },
+   "url": "https://www.capitalgroup.com/individual/insights/categories/outlook.html",
+   "type": "otomatik: kaynak metninden özet",
+   "id": "capitalgroup",
+   "n": "Capital Group",
+   "archivedAt": "2026-12-18"
   }
  ],
  "autoRun": {
-  "at": "2026-12-15T23:39:40Z",
+  "at": "2026-12-18T10:02:10Z",
   "log": {
-   "amundi": "değişmedi: https://research-center.amundi.com/: yeni değil (2026-12-01 ≤ 2026-12-01) | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
-   "capitalgroup": "değişmedi: https://www.capitalgroup.com/individual/insights/categories/outlook.html: yeni değil (2026-06-24 ≤ 2026-06-24) | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
+   "goldman": "değişmedi: https://am.gs.com/en-us/advisors/insights/article/investment-outlook: tarih geçersiz/eski: 2027-01-01 | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
+   "statestreet": "değişmedi: https://www.ssga.com/us/en/intermediary/insights/global-market-outlook: yeni değil (2026-11-30 ≤ 2026-11-30) | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
+   "pimco": "değişmedi: https://www.pimco.com/us/en/insights/cyclical-outlook: HTTPError HTTP Error 403: Forbidden | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
+   "amundi": "güncellendi → 2026-12-16 (0 görüş)",
+   "capitalgroup": "güncellendi → 2026-12-16 (3 görüş)",
    "fidelity": "değişmedi: https://institutional.fidelity.com/advisors/insights/topics/market-commentary: tarih okunamadı | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
    "bny": "değişmedi: https://www.bny.com/assets/investments/imemea/pdfs/emea_fp_checkpoints_dec26.pdf: HTTPError HTTP Error 403: Forbidden | https://www.bny.com/assets/investments/imemea/pdfs/emea_fp_checkpoints_nov26.pdf: HTTPError HTTP Error 403: Forbidden | https://www.bny.com/assets/investments/imemea/pdfs/emea_fp_checkpoints_oct26.pdf: HTTPError HTTP Error 403: Forbidden | https://www.bny.com/assets/investments/imemea/pdfs/emea_fp_checkpoints_sep26.pdf: HTTPError HTTP Error 403: Forbidden | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
-   "blackrock": "güncellendi → 2026-12-14 (2 görüş)",
-   "vanguard": "güncellendi → 2026-12-15 (6 görüş)",
-   "jpmorgan": "değişmedi: https://am.jpmorgan.com/us/en/asset-management/adv/insights/portfolio-insights/ltcma/: tarih okunamadı | https://am.jpmorgan.com/jp/en/asset-management/institutional/insights/portfolio-insights/ltcma/executive-summary/: yeni değil (2026-10-01 ≤ 2026-10-01)",
-   "goldman": "süre doldu, bir sonraki çalışmaya kaldı",
-   "statestreet": "süre doldu, bir sonraki çalışmaya kaldı",
-   "pimco": "süre doldu, bir sonraki çalışmaya kaldı"
+   "blackrock": "değişmedi: https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications/weekly-commentary: yeni değil (2026-12-14 ≤ 2026-12-14) | https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary: yeni değil (2026-12-14 ≤ 2026-12-14) | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
+   "vanguard": "süre doldu, bir sonraki çalışmaya kaldı",
+   "jpmorgan": "süre doldu, bir sonraki çalışmaya kaldı"
   },
   "checked": {
-   "blackrock": "2026-12-15T23:35:56Z",
+   "blackrock": "2026-12-18T10:02:10Z",
    "vanguard": "2026-12-15T23:37:20Z",
    "jpmorgan": "2026-12-15T23:39:40Z",
-   "goldman": "2026-12-11T20:01:00Z",
-   "statestreet": "2026-12-11T20:02:12Z",
-   "pimco": "2026-12-11T20:02:48Z",
-   "amundi": "2026-12-15T23:30:43Z",
-   "capitalgroup": "2026-12-15T23:31:55Z",
-   "fidelity": "2026-12-15T23:33:55Z",
-   "bny": "2026-12-15T23:34:32Z"
+   "goldman": "2026-12-18T09:52:28Z",
+   "statestreet": "2026-12-18T09:53:17Z",
+   "pimco": "2026-12-18T09:53:53Z",
+   "amundi": "2026-12-18T09:54:24Z",
+   "capitalgroup": "2026-12-18T09:56:27Z",
+   "fidelity": "2026-12-18T09:58:08Z",
+   "bny": "2026-12-18T09:58:46Z"
   },
-  "sec": 699
+  "sec": 668
  }
 }
