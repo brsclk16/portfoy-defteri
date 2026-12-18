@@ -1,6 +1,89 @@
 {
   "reports": [
     {
+      "id": "2026-W51",
+      "weekEnd": "2026-12-18",
+      "range": "14–18 Aralık 2026",
+      "publishedAt": "2026-12-18T22:41:02Z",
+      "title": "Çip rallisi geri döndü: AMD +%22, altın ve gümüş ekside",
+      "movers": [
+        {
+          "t": "AMD",
+          "pct": 22.02
+        },
+        {
+          "t": "DELL",
+          "pct": 17.77
+        },
+        {
+          "t": "CRDO",
+          "pct": 15.86
+        },
+        {
+          "t": "VRT",
+          "pct": 11.33
+        },
+        {
+          "t": "SOXX",
+          "pct": 11.21
+        },
+        {
+          "t": "SMH",
+          "pct": 10.21
+        },
+        {
+          "t": "ASML",
+          "pct": 9.24
+        },
+        {
+          "t": "XBI",
+          "pct": 1.34
+        },
+        {
+          "t": "COPX",
+          "pct": 0.0
+        },
+        {
+          "t": "AGNG",
+          "pct": -0.87
+        },
+        {
+          "t": "IAU",
+          "pct": -1.97
+        },
+        {
+          "t": "SLV",
+          "pct": -2.06
+        }
+      ],
+      "summary": [
+        "Portföy geçen haftaki sert düşüşün ardından güçlü toparlandı: 12 enstrümanın 8'i yükseldi, COPX yatay kaldı, 3'ü geriledi. Eşit ağırlıklı ortalama yaklaşık +%7,8 ile S&P 500'ü (SPY, +%3,1) yaklaşık 4,7 puan geçti. En iyi enstrüman +%22,0 ile AMD, en zayıf -%2,1 ile SLV oldu. Hafta iki ayrı yarıdan oluştu: pazartesi ve salı Fed yetkililerinin yeni faiz artışı mesajları ve Nvidia'nın Çin sevkiyatına dair haberler satış getirdi; çarşambadan itibaren alımlar döndü ve S&P 500 üç seansta yaklaşık %5,9 yükseldi. Yine de tabloyu iki haftalık okumak gerekiyor: Dell, Credo ve Vertiv 4 Aralık seviyelerine ancak geri döndü, SPY de aynı dönemde yaklaşık yatay.",
+        "Yükselişi yarı iletken ve AI altyapısı taşıdı: AMD +%22,0, Dell +%17,8, Credo +%15,9, Vertiv +%11,3, SOXX +%11,2, SMH +%10,2, ASML +%9,2. Philadelphia Yarı İletken Endeksi çarşamba ve perşembe toplam %15,2 arttı. Öne çıkan nedenler, Çin devlet medyasının Trump'ın daha fazla çip ihracatına açık olduğunu aktarması (Beyaz Saray doğrulamadı), Micron–Apple bellek anlaşması ve iki aylık satışın ardından gelen tepki alımlarıydı. Cuma günü Micron'un %6,2 düşmesi çip endeksinin hızını kesti (+%0,1). Biyotekte XBI +%1,3 ile sınırlı artıda kaldı; Moderna–Merck aşı verisi destekledi. AGNG (-%0,9) büyük ilaç şirketlerindeki patent kaybı endişesinden etkilendi. Değerli metallerde faiz ve güçlü dolar baskısı sürdü: altın vadelisi %1,8 düşerek yaklaşık 3.675 $'a indi, IAU -%2,0 ve SLV -%2,1 ile üst üste ikinci haftayı ekside kapattı. Bakır yılın dibinden dönüp perşembe günü 12.000 $'ı aştı; COPX pazartesi kaybettiği %3,9'u geri alarak haftayı başladığı yerde, 60,99 $'da bitirdi.",
+        "Dolar/TL 51,15'ten 51,38'e çıkarak %0,45 arttı ve TL bazındaki getiriye küçük bir katkı yaptı. TL ile SPY yaklaşık +%3,6, eşit ağırlıklı portföy ortalaması yaklaşık +%8,3 getirdi; AMD +%22,6 kazandırırken SLV -%1,6 ve IAU -%1,5 kaybettirdi. Getirinin dağılımı tek taraflıydı: çip ve AI tarafındaki yedi enstrüman ortalama +%13,9 yükselirken biyotek, sağlık, altın, gümüş ve bakırdan oluşan diğer beşi ortalama -%0,7 geriledi. Çeşitlendirme bu hafta getiriyi yukarı taşımadı, yalnızca oynaklığı törpüledi. Geçen hafta 12 enstrümanın birlikte düşmesiyle yan yana konduğunda, portföyün yönünü büyük ölçüde AI temasının belirlediği görülüyor."
+      ],
+      "highlights": [
+        "AMD: Çarşamba +%9,3 ve perşembe +%11,6 ile haftayı 512,84 $'da kapattı (+%22,0). Ana tetikleyici, Çin'e çip ihracatının gevşeyebileceği beklentisiydi; hangi çiplerin kapsandığı açıklanmadı, Washington'dan resmi teyit gelmedi.",
+        "Micron (SMH ve SOXX holdingi): Çeyrek geliri 63,61 milyar $ ile rekor kırdı, hisse başına kâr 39,93 $ ile beklentinin (39,39 $) üzerinde geldi. Yeni çeyrek için 68,0 milyar $ (±1,5 milyar $) gelir öngördü; ihracat kısıtları ve Çin'deki zayıflığa dair uyarının ardından hisse cuma günü %6,2 düştü.",
+        "Oracle: Gelir %38 artışla 22,1 milyar $, bulut altyapısı geliri %146 artışla 10,04 milyar $ oldu ve 90–95 milyar $'lık yatırım harcaması hedefi korundu. Buna karşılık serbest nakit akışı -24,4 milyar $'a indi, sözleşmeli iş birikimi 664 milyar $'dan 638 milyar $'a geriledi. Sonuç, Dell, Vertiv ve Credo için talebin sürdüğünü ama finansman yükünün ağırlaştığını gösteriyor.",
+        "Credo ve Dell: Credo, Piper Sandler'ın optik bağlantı sektörünü kapsama almasının da etkisiyle perşembe +%15,7 yükseldi, cuma -%4,4 geri verdi. Dell perşembe +%8,4 arttı; aynı gün Ticaret Bakanı Lutnick'in, kaçak Nvidia çiplerinin Çin'e Dell ve Supermicro gibi sunucu üreticileri üzerinden gittiğini söylediği aktarıldı.",
+        "ASML: +%9,2 ile 1.434,43 $'a çıktı. Buna rağmen Çin'e ekipman satışını ve bakım hizmetini sınırlayabilecek MATCH Act tasarısı gündemde; Hollanda Başbakanı konuyu Trump'a taşımayı planladığını açıkladı.",
+        "Sağlık: FDA, Novo Nordisk'in iki etken maddeli obezite iğnesi Glemway'i onayladı (AGNG holdingi). Moderna ve Merck'in kişiselleştirilmiş kanser aşısı mesane kanserinde olumlu ara sonuç verdi. Pfizer'ın zayıf 2027 görünümü ise sektördeki patent kaybı endişesini artırdı."
+      ],
+      "nextWeek": [
+        "22 Aralık (Sal), 18:00 TSİ: ABD Conference Board tüketici güveni (önceki 103,3). Faiz beklentileri üzerinden IAU, SLV ve XBI'yı ilgilendiriyor.",
+        "23 Aralık (Çar), 16:30 TSİ: Kasım PCE enflasyonu. Haftanın en önemli verisi; Oxford Economics çekirdekte aylık %0,2, yıllık %3,3 bekliyor. Beklentiyi aşan bir rakam hem altın ve gümüşü hem yüksek çarpanlı çip hisselerini baskılayabilir.",
+        "23 Aralık (Çar), 16:30 TSİ: 3. çeyrek GSYH nihai verisi ve kasım dayanıklı mal siparişleri (önceki %0,2). Sanayi talebi açısından COPX, yatırım harcaması açısından VRT ve DELL için izlenecek.",
+        "24 Aralık (Per): Haftalık işsizlik başvuruları 16:30 TSİ'de açıklanacak; ABD borsaları Noel arifesi nedeniyle 21:00 TSİ'de erken kapanacak.",
+        "25 Aralık (Cum): ABD piyasaları Noel nedeniyle kapalı. Portföydeki hisselerin hiçbirinin bu hafta bilançosu yok; takvimdeki ilk bilanço 27 Ocak'ta ASML."
+      ],
+      "watch": [
+        "Rallinin dayanağı: Yükselişin önemli bölümü Çin'e çip ihracatının gevşeyeceği beklentisine dayanıyor ve bu resmi olarak doğrulanmadı. Senato'nun Nvidia soruşturması ve Kongre'deki kısıtlama girişimleri ters yönde ilerliyor; AMD, SMH, SOXX, ASML ve DELL iki yönlü habere açık.",
+        "Fed ve tahvil faizi: 10 yıllık ABD faizi %4,98 civarında ve piyasa ocak toplantısında yeni bir artışa yaklaşık %85 olasılık veriyor. Hisseler bu tabloya rağmen yükseldi; çarşamba günkü PCE verisi bu dengeyi sınayabilir.",
+        "Yoğunlaşma ve ince piyasa: 12 enstrümanın 7'si aynı AI temasına bağlı. Noel haftasında işlem hacmi düşeceği için bu grupta fiyat hareketleri iki yönde de büyüyebilir.",
+        "Toparlanma henüz kısmi: Son bir yılın en yüksek kapanışına göre Credo yaklaşık %66, Vertiv %49, Dell %40 aşağıda. Bakır ve gümüş tarafında da COPX %37, SLV %64 geride."
+      ]
+    },
+    {
       "id": "2026-W50",
       "weekEnd": "2026-12-11",
       "range": "7–11 Aralık 2026",
