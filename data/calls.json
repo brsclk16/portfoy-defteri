@@ -454,6 +454,45 @@
   ],
   "MU": [
    {
+    "q": "Q1 2027",
+    "date": "2026-12-17",
+    "tone": "olumlu",
+    "toneChg": "önceki çeyreğe göre daha temkinli",
+    "summary": "Micron mali yılın ilk çeyreğinde geliri yıllık %366, çeyreklik %17 artırarak 63,6 milyar dolara taşıdı; GAAP dışı brüt marj %87,0'da kaldı, hisse başı kâr 39,93 dolar oldu. Yönetim belleğin 2027 ve 2028'de de kıt kalacağını, HBM'de 2027 üretiminin tamamen satıldığını söyledi. Buna karşılık ihracat lisansları, veri merkezi düzenlemeleri ve finansmanı ile zayıf tüketici pazarının talep görünümünü etkilediğini de açıkça dile getirdi.",
+    "guidance": "İkinci çeyrek için gelir 68 milyar dolar (±1,5 milyar), GAAP dışı brüt marj yaklaşık %87 ve hisse başı kâr 43,50 dolar (±1,00) bekleniyor. Mali yılın ilk yarısında yatırım harcaması yaklaşık 24 milyar dolar; bu, şirketin önceki tahmininin altında.",
+    "highlights": [
+     "DRAM geliri 46,5 milyar dolar (yıllık %330 artış, fiyatlar çeyreklik yaklaşık %10 yukarıda), NAND geliri 16,6 milyar dolar (yıllık %505 artış; bit sevkiyatı hafif geriledi)",
+     "İş birimleri: Bulut Bellek ve Çekirdek Veri Merkezi 20,9'ar milyar dolar, Mobil ve İstemci 13,5 milyar dolar, Otomotiv ve Gömülü 8,3 milyar dolar",
+     "Serbest nakit akışı 36,5 milyar dolarla rekor; çeyrek başından bu yana yaklaşık 19 milyar dolarlık hisse geri alındı ve 36 milyar dolarlık ek yetki verildi",
+     "Stratejik müşteri anlaşması sayısı 29'a çıktı; kalan sözleşme yükümlülüğü yaklaşık 172 milyar dolar, müşterilerin mali taahhütleri 41 milyar dolar"
+    ],
+    "qa": [
+     "Marjın kalıcılığı: İkinci çeyrekte fiyat artışını büyük ölçüde maliyetlerin dengeleyeceği, mali yılın kalanında marjın benzer düzeyde görüldüğü ancak resmî bir hedef verilmediği belirtildi.",
+     "İhracat kısıtı ve Çin: Lisans süreci yakın dönem talebini, özellikle NAND tarafında etkiliyor; Çin'in 2027 mali yılı gelir payı tek hanede ve oradaki müşterilerle stratejik anlaşma yok.",
+     "Talep riskinin boyutu: Olumsuz etkenlerin 2027 ve 2028'de toplam sektör talebinin tek haneli bir yüzdesini etkilemesi bekleniyor. HBM fiyatları 1 Ocak 2027'de yenileniyor ve 2026'nın belirgin üzerinde.",
+     "Arz ve esneklik: 2027 mali yılı hacminin yaklaşık %80'i, 2028'in yaklaşık yarısı bağlanmış durumda; talep yavaşlarsa yatırım, ekipman zamanlaması ve ürün karması ayarlanabilecek."
+    ],
+    "risks": [
+     "İhracat lisansları, veri merkezi düzenlemeleri ve finansman koşullarının talebi zayıflatması",
+     "Tüketici tarafındaki zayıflık: PC adetlerinde 2027'de düşük çift haneli, akıllı telefonda orta tek haneli yüzde düşüş bekleniyor; etki NAND'da daha belirgin",
+     "Fiyat artışının maliyetlerle dengelenmesi nedeniyle marj genişlemesinin durması"
+    ],
+    "sources": [
+     {
+      "title": "Micron Q1 FY27 Hazırlanmış Yönetim Konuşması (PDF)",
+      "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf"
+     },
+     {
+      "title": "Micron Q1 FY2027 görüşme transkripti - ROIC.ai",
+      "url": "https://www.roic.ai/quote/MU/transcripts/2027-year/1-quarter"
+     },
+     {
+      "title": "Micron Q1 FY27 bilanço bülteni (SEC 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+     }
+    ]
+   },
+   {
     "q": "Q4 2026",
     "date": "2026-09-30",
     "tone": "olumlu",
@@ -1985,5 +2024,5 @@
    }
   ]
  },
- "updatedAt": "2026-12-10T07:50:00Z"
+ "updatedAt": "2026-12-21T07:43:35Z"
 }
