@@ -1,1 +1,41 @@
-{"publishedAt": "2026-12-21T05:55:23Z", "asOf": "2026-12-18", "title": "Senato çip ihracat paketini geçirdi; gözler bugünkü Meclis oyunda", "sections": [{"h": "Dün", "items": ["Son seans 18 Aralık Cuma. En iyiler ASML (+%2,74, 1.434,43 $), DELL (+%1,28, 354,25 $) ve AMD (+%1,12, 512,84 $).", "En zayıflar CRDO (−%4,41, 102,41 $), SLV (−%1,99, 38,51 $) ve IAU (−%1,54, 68,50 $); XBI −%1,30.", "S&P 500'ü izleyen SPY +%1,15. SMH +%0,50 ve SOXX −%0,03 ile çip fonları endeksin gerisinde kaldı; Micron bilanço sonrası %6,2 düştü."]}, {"h": "Bugün", "items": ["Senato, Çin'e çip ve çip makinesi satışını sıkılaştıran paketi pazar günü oybirliğiyle geçirdi. Temsilciler Meclisi bugün oylayabilir; üçte iki çoğunluk gerekiyor, saat belli değil. AMD, ASML, SMH ve SOXX doğrudan ilgili.", "Sabah Asya borsaları yükseldi (Tayvan +%2,9, Nikkei +%1,2); Nasdaq 100 vadelileri +%0,2.", "Yarın 18:00 TRT: CB tüketici güveni (önceki 103,3). Çarşamba 16:30 TRT: çekirdek PCE (beklenti aylık %0,2) ve GSYH son tahmini (beklenti %4,3); IAU, SLV ve çip fonları için faiz sinyali.", "Kısa hafta: ABD borsaları perşembe 21:00 TRT'de erken kapanıyor, cuma Noel nedeniyle kapalı."]}, {"h": "Teknik durum", "items": ["Alım bölgesinde: COPX 60,99 $ (60,97–61,34), stop 58,27 $.", "Bölgenin hemen üst sınırında: XBI 158,43 $ (152,86–157,98), stop 149,37 $.", "Bölgesinin üzerinde ama yakın: AGNG 39,98 $ (39,05–39,54) ve AMD 512,84 $ (482,20–505,89).", "Stop'a %3'ten yakın ya da aşırı ısınmış enstrüman yok; RSI değerleri 38–58 arasında."]}, {"h": "Beklenti → gerçekleşen", "items": ["Micron bilançosu (Q1 FY27): HBK beklenti 39,39 → 39,93 (+%1,4, beklentinin üstünde) · takip edilenler SOXX +%8,7, SMH +%8,3. Dikkat: bu yükseliş bilançodan önceki seansa ait; ertesi gün SOXX −%0,0, SMH +%0,5.", "FDA'nın Novo Nordisk'in Glemway ilacını onaylaması: beklenti olumlu → fiyat ters yönde (AGNG +%0,1, neredeyse yatay).", "Lutnick'in Dell ve Supermicro açıklaması: beklenti olumsuz → fiyat ters yönde (DELL +%8,4, SMH +%8,3, SOXX +%8,7).", "Bakır 12.000 doları aştı haberi: beklenti olumlu → fiyat beklenen yönde (COPX +%4,4)."]}]}
+{
+ "publishedAt": "2026-12-22T05:55:08Z",
+ "asOf": "2026-12-21",
+ "title": "Çip kısıtı yasası Kongre'den geçti; yarı iletkenler baskıda, gözler PCE'de",
+ "sections": [
+  {
+   "h": "Dün",
+   "items": [
+    "S&P 500 (SPY) %0,56 yükselirken portföyün çoğu geride kaldı: 12 enstrümandan yalnızca 3'ü artıda kapattı.",
+    "En iyi: VRT +%1,7, DELL +%0,4, AGNG +%0,3.",
+    "En kötü: ASML −%1,8, SLV −%1,58, AMD ve CRDO −%1,54; SMH −%0,99, SOXX −%0,82.",
+    "Yarı iletkendeki zayıflık, Çin'e çip ve ekipman satışını kısıtlayan yasa tasarısının Temsilciler Meclisi'nden de geçip Trump'a gönderilmesiyle aynı güne denk geldi."
+   ]
+  },
+  {
+   "h": "Bugün",
+   "items": [
+    "Bugün 18:00 (TRT): ABD CB tüketici güveni (Aralık; beklenti 101,6, önceki 103,3) — genel risk iştahı için izlenecek.",
+    "Yarın 16:30 (TRT): ABD çekirdek PCE (Kasım, aylık; beklenti %0,2, önceki %0,3) ve Q3 GSYH son tahmini — faiz beklentileri üzerinden IAU/SLV ile SMH, SOXX, XBI'ı ilgilendiriyor.",
+    "Çip yasası Trump'ın imzasını bekliyor; ASML, AMD ve fonlardaki NVDA ağırlığı nedeniyle SMH/SOXX haber akışına duyarlı.",
+    "Önümüzdeki 21 günde portföyde bilanço yok; ilk bilanço TSM, 13 Ocak."
+   ]
+  },
+  {
+   "h": "Teknik durum",
+   "items": [
+    "XBI alım bölgesinde: 158,12 (bölge 155,95–158,49, stop 151,87, ilk hedef 163,47).",
+    "Diğer 11 enstrüman bölgelerinin üzerinde; hiçbiri stop'a %3'ten yakın değil, aşırı ısınmış (RSI>70) enstrüman yok.",
+    "VRT (195,08) ve AMD (504,94) bölgenin hemen üzerinde ama ilk hedefe göre risk/getiri düşük (sırasıyla 0,69 ve 0,8).",
+    "SOXX RSI 38, SLV 39 ile zayıf tarafta; SLV 37,90, stop 32,50."
+   ]
+  },
+  {
+   "h": "Beklenti → gerçekleşen",
+   "items": [
+    "Singapur'un Megaspeed soruşturması ve ABD'nin Nvidia çip sızıntısı kara listesi: beklenti olumsuz → fiyat beklenen yönde (SMH −%0,7, SOXX −%0,8).",
+    "Senato'nun Çin'e çip ihracatını sıkılaştıran paketi: beklenti olumsuz → fiyat beklenen yönde (ASML −%1,8, AMD −%1,5, SMH −%0,7)."
+   ]
+  }
+ ]
+}
