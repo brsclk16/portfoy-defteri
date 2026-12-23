@@ -1,40 +1,37 @@
 {
- "publishedAt": "2026-12-22T05:55:08Z",
+ "publishedAt": "2026-12-23T05:55:30Z",
  "asOf": "2026-12-21",
- "title": "Çip kısıtı yasası Kongre'den geçti; yarı iletkenler baskıda, gözler PCE'de",
+ "title": "Çip ihracat yasası yarı iletkenleri sarstı; gözler bugünkü PCE ve GSYH'de",
  "sections": [
   {
    "h": "Dün",
    "items": [
-    "S&P 500 (SPY) %0,56 yükselirken portföyün çoğu geride kaldı: 12 enstrümandan yalnızca 3'ü artıda kapattı.",
-    "En iyi: VRT +%1,7, DELL +%0,4, AGNG +%0,3.",
-    "En kötü: ASML −%1,8, SLV −%1,58, AMD ve CRDO −%1,54; SMH −%0,99, SOXX −%0,82.",
-    "Yarı iletkendeki zayıflık, Çin'e çip ve ekipman satışını kısıtlayan yasa tasarısının Temsilciler Meclisi'nden de geçip Trump'a gönderilmesiyle aynı güne denk geldi."
+    "Kongre'nin Çin'e yönelik çip ihracat kısıtlarını onaylamasıyla yarı iletkenler sert düştü: CRDO −%7,5, VRT −%6,9, AMD −%5,8, SMH −%4,7, SOXX −%4,7, ASML −%4,2.",
+    "Ayakta kalan tek pozisyon AGNG (+%0,5); XBI −%1,7, DELL −%2,0, SLV −%1,3, COPX −%1,0, IAU −%0,5.",
+    "S&P 500 (SPY) yalnızca −%0,4 geriledi; satış endeks genelinden çok çip sepetine yoğunlaştı."
    ]
   },
   {
    "h": "Bugün",
    "items": [
-    "Bugün 18:00 (TRT): ABD CB tüketici güveni (Aralık; beklenti 101,6, önceki 103,3) — genel risk iştahı için izlenecek.",
-    "Yarın 16:30 (TRT): ABD çekirdek PCE (Kasım, aylık; beklenti %0,2, önceki %0,3) ve Q3 GSYH son tahmini — faiz beklentileri üzerinden IAU/SLV ile SMH, SOXX, XBI'ı ilgilendiriyor.",
-    "Çip yasası Trump'ın imzasını bekliyor; ASML, AMD ve fonlardaki NVDA ağırlığı nedeniyle SMH/SOXX haber akışına duyarlı.",
-    "Önümüzdeki 21 günde portföyde bilanço yok; ilk bilanço TSM, 13 Ocak."
+    "16:30 TRT: ABD çekirdek PCE (Kasım, aylık; önceki %0,3), GSYH son tahmini ve dayanıklı mal siparişleri. Faiz beklentisi üzerinden IAU/SLV ile büyüme hassası SMH, SOXX ve XBI'yi ilgilendiriyor.",
+    "Yarın 16:30 TRT haftalık işsizlik başvuruları; 25 Aralık'ta ABD piyasaları Noel nedeniyle kapalı.",
+    "Takvime eklendi: TSMC bilançosu 13 Ocak 15:30 TRT (tahmini) — SMH/SOXX'in en büyük holdinglerinden."
    ]
   },
   {
    "h": "Teknik durum",
    "items": [
-    "XBI alım bölgesinde: 158,12 (bölge 155,95–158,49, stop 151,87, ilk hedef 163,47).",
-    "Diğer 11 enstrüman bölgelerinin üzerinde; hiçbiri stop'a %3'ten yakın değil, aşırı ısınmış (RSI>70) enstrüman yok.",
-    "VRT (195,08) ve AMD (504,94) bölgenin hemen üzerinde ama ilk hedefe göre risk/getiri düşük (sırasıyla 0,69 ve 0,8).",
-    "SOXX RSI 38, SLV 39 ile zayıf tarafta; SLV 37,90, stop 32,50."
+    "Alım bölgesinde: ASML $1.350 (bölge $1.331,54–$1.343,50, stop $1.250,90), SMH $443,85 ($436,92–$441,33, stop $404,60).",
+    "Alım bölgesinde: XBI $155,50 ($152,51–$154,03, stop $147,17), AGNG $40,27 ($39,05–$40,43, stop $37,40).",
+    "Hiçbir enstrüman stop'a %3'ten yakın değil, RSI'lar 36–52 arasında; aşırı ısınan yok. SOXX RSI 36 ile en zayıf."
    ]
   },
   {
    "h": "Beklenti → gerçekleşen",
    "items": [
-    "Singapur'un Megaspeed soruşturması ve ABD'nin Nvidia çip sızıntısı kara listesi: beklenti olumsuz → fiyat beklenen yönde (SMH −%0,7, SOXX −%0,8).",
-    "Senato'nun Çin'e çip ihracatını sıkılaştıran paketi: beklenti olumsuz → fiyat beklenen yönde (ASML −%1,8, AMD −%1,5, SMH −%0,7)."
+    "Çip ihracat yasası (Kongre onayı): beklenti olumsuz → fiyat beklenen yönde (ASML −%4,2, SMH −%4,7, SOXX −%4,7); AMD haberi de beklenen yönde (AMD −%5,8).",
+    "Intel'in Çin'den 22 milyar dolarlık çip taahhüdü: beklenti olumlu → fiyat ters yönde (SMH −%4,7, SOXX −%4,7). Merck/Moderna FDA öncelikli inceleme: beklenti olumlu → belirgin tepki yok (AGNG +%0,4, XBI −%1,7)."
    ]
   }
  ]
