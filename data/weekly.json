@@ -1,6 +1,89 @@
 {
   "reports": [
     {
+      "id": "2026-W52",
+      "weekEnd": "2026-12-24",
+      "range": "21–24 Aralık 2026",
+      "publishedAt": "2026-12-25T22:39:23Z",
+      "title": "Çip yasası rallinin önünü kesti: CRDO -%8, Dell ve AGNG artıda",
+      "movers": [
+        {
+          "t": "DELL",
+          "pct": 4.36
+        },
+        {
+          "t": "AGNG",
+          "pct": 2.2
+        },
+        {
+          "t": "COPX",
+          "pct": 0.41
+        },
+        {
+          "t": "IAU",
+          "pct": -0.48
+        },
+        {
+          "t": "SLV",
+          "pct": -0.55
+        },
+        {
+          "t": "XBI",
+          "pct": -0.81
+        },
+        {
+          "t": "VRT",
+          "pct": -3.26
+        },
+        {
+          "t": "SMH",
+          "pct": -4.67
+        },
+        {
+          "t": "SOXX",
+          "pct": -4.69
+        },
+        {
+          "t": "AMD",
+          "pct": -6.19
+        },
+        {
+          "t": "ASML",
+          "pct": -6.27
+        },
+        {
+          "t": "CRDO",
+          "pct": -8.07
+        }
+      ],
+      "summary": [
+        "Bayram nedeniyle dört seansa inen haftada portföy geri adım attı: 12 enstrümanın yalnızca 3'ü (AGNG, Dell, COPX) yükseldi, 9'u geriledi. Eşit ağırlıklı ortalama yaklaşık -%2,3 oldu ve S&P 500'ün (SPY, +%1,8) yaklaşık 4,1 puan gerisinde kaldı. En iyi enstrüman +%4,4 ile Dell, en zayıf -%8,1 ile Credo. Kaybın neredeyse tamamı salı günü yaşandı: ABD Kongresi'nin Çin'e gelişmiş yapay zeka çipi ve çip üretim ekipmanı satışını sınırlayan paketi onaylayıp Beyaz Saray'a göndermesinin ardından SMH ve SOXX tek günde yaklaşık %4,7 düştü. SPY ise o gün yalnızca %0,4 geriledi ve haftayı 740,23 ile artıda kapattı; yani satış genel piyasaya değil, Çin'e açık çip şirketlerine özgü kaldı.",
+        "Yarı iletken ve AI altyapısı geçen haftaki sert yükselişin bir bölümünü geri verdi: Credo -%8,1, ASML -%6,3, AMD -%6,2, SOXX -%4,7, SMH -%4,7, Vertiv -%3,3. AMD için Çin'li müşterilerin satışlardaki payı, ASML için ise yasanın Çin'deki makinelere servis verilmesini de kısıtlayabilmesi baskıyı artırdı; S&P Global'in Nvidia'nın kredi notunu AA-'ye indirmesi de sektör algısını zayıflattı. Çarşamba günü Micron'un 2028'e kadar kapasitesinin dolu olduğu yorumları ve SpaceX'in 2027 için yaklaşık 250 milyar dolarlık Nvidia alım planı haberleriyle kısmi bir toparlanma geldi, ancak perşembe Trump'ın tasarıyı veto etmeyip imzalayacağını açıklaması ve Pekin'in misilleme uyarısı bu toparlanmayı sınırladı. Dell ayrıştı: 132 milyar dolarlık AI sipariş birikimi gündemdeyken çarşamba +%3,5, perşembe +%2,5 yükseldi. Biyotekte XBI -%0,8 ile yatay-ekside kaldı; Merck–Moderna kanser aşısına FDA'nın öncelikli inceleme vermesi destekledi ama salı günkü genel satıştan kaçamadı. AGNG ise her gün yükselerek +%2,2 ile haftanın savunma tarafını taşıdı. Ons altın -%0,8 (3.646,7 $), IAU -%0,5, SLV -%0,6 ile üçüncü haftayı da ekside bitirdi, ancak hafta sonuna doğru iki gün üst üste toparlandılar. Bakırda Şili'de Los Bronces madeninin mahkeme kararıyla durması arz kaygısını canlı tuttu; COPX +%0,4 ile sınırlı artıda kapattı.",
+        "Dolar/TL 51,38'den 51,61'e çıkarak %0,45 arttı. TL bazında SPY yaklaşık +%2,2, eşit ağırlıklı portföy ortalaması ise yaklaşık -%1,9 getirdi; AGNG +%2,7 ve Dell +%4,8 kazandırırken Credo -%7,7 ve ASML -%5,9 kaybettirdi. Bu hafta çeşitlendirme amacına uygun çalıştı: çip ve AI tarafındaki yedi enstrüman ortalama -%4,1 gerilerken biyotek, sağlık, altın, gümüş ve bakırdan oluşan beşli ortalama yaklaşık yatay (+%0,2) kaldı ve kaybın bir kısmını dengeledi. Yine de son üç haftaya bakınca portföyün yönünü belirleyen ana etkenin Çin–ABD çip politikası olduğu, savunma tarafının ise yalnızca darbeyi yumuşattığı görülüyor."
+      ],
+      "highlights": [
+        "Çip ihracat paketi: Senato'nun 20 Aralık'ta oybirliğiyle geçirdiği paket 21 Aralık'ta Temsilciler Meclisi'nden de geçti; Trump 24 Aralık'ta veto etmeyip imzalayacağını söyledi, Çin ABD'yi teknolojiyi silah olarak kullanmakla suçlayıp misilleme uyarısı yaptı ve nadir toprak ihracatını yasaklamayı değerlendirdiği bildirildi.",
+        "AMD: Salı -%5,8 ile haftanın en sert günlük düşüşlerinden birini yaşadı, haftayı 481,10 $'da -%6,2 ile kapattı. Mizuho hedef fiyatını 620 $'a yükseltti; Yahoo verilerine göre ortalama analist hedefi yaklaşık 643 $ ve 47 al / 7 tut tavsiyesi var.",
+        "ASML: -%6,3 ile 1.344,54 $'a geriledi. Şirket, yasanın Çin'deki ekipmana servis verilmesini sınırlayabileceği uyarısında bulundu ve tasarıya karşı kulis faaliyeti başlattı.",
+        "Dell: +%4,4 ile 369,71 $'a yükseldi ve portföyün en iyisi oldu; 132 milyar dolarlık AI sipariş birikimi öne çıktı. Vertiv ise Mumbai'de 30 MW'lık sıvı soğutma projesini tamamlamasına rağmen haftayı -%3,3 ile bitirdi.",
+        "Credo: -%8,1 ile 94,15 $'a indi; salı günkü -%7,5'lik düşüş belirleyici oldu. Şirket eski Intel ve LSI yöneticisi Jeff Richardson'ı bağımsız yönetim kurulu üyesi olarak atadı.",
+        "Biyotek ve sağlık: FDA, Merck–Moderna'nın kişiselleştirilmiş mRNA melanom aşısına öncelikli inceleme verdi (karar tarihi 28 Haziran 2027); Moderna–Recordati'nin mRNA-3927 çalışmasında ataklar %54, hastaneye yatışlar %52 azaldı. AbbVie'nin Raynovent ile 2,2 milyar dolarlık obezite ilacı lisansı AGNG'deki büyük ilaç şirketlerini destekledi."
+      ],
+      "nextWeek": [
+        "28 Aralık–1 Ocak: Yılbaşı nedeniyle kısa hafta; ABD piyasaları 1 Ocak'ta kapalı. Düşük hacimde fiyat hareketleri abartılı olabilir; bu, son haftalarda oynaklığı yüksek CRDO, AMD ve VRT için daha belirgin.",
+        "Trump'ın çip ihracat paketini imzalaması ve Çin'in olası misillemesi (nadir toprak ihracatı): AMD, ASML, SMH ve SOXX için haftanın ana başlığı; nadir toprak kısıtı bakır ve maden tarafında COPX'i de dolaylı ilgilendirebilir.",
+        "Hafta içinde: Fed'in aralık toplantısı tutanakları ve Çin PMI verileri takvimlerde öne çıkıyor; faiz yolu altın ve gümüş (IAU, SLV), Çin'in sanayi verisi bakır (COPX) ve çip talebi için önemli.",
+        "5–8 Ocak (sonraki hafta başı): ISM imalat (önceki 55,4) ve hizmet PMI'ları, JOLTS ve ADP, 8 Ocak'ta tarım dışı istihdam (beklenti +75 bin, işsizlik %4,1). Faiz beklentilerini en çok bu veriler değiştirecek.",
+        "13 Ocak: TSMC 4. çeyrek bilançosu, SMH ve SOXX'in en büyük bileşenlerinden biri olarak AI talebi için ilk büyük test; ASML'nin bilançosu 27 Ocak'ta."
+      ],
+      "watch": [
+        "Çin misillemesi: Pekin'in nadir toprak ihracatını tamamen yasaklaması hem çip üretim zincirini hem de AI donanım marjlarını vurabilir; ASML ve AMD Çin'e en açık pozisyonlar.",
+        "Yoğunlaşma riski: Portföyün 7 enstrümanı aynı Çin–ABD çip politikası haberine tepki veriyor; son üç haftada bu grup önce birlikte düştü, sonra birlikte yükseldi, bu hafta yine birlikte geriledi.",
+        "Değerli metaller: Ons altın üç haftadır geriliyor (3.646,7 $); SLV ve IAU hafta sonunda toparlansa da güçlü dolar ve faiz beklentileri baskıyı sürdürebilir.",
+        "Analist hedefleri düşüyor: Yahoo verilerine göre Credo'nun ortalama hedefi 1 Aralık'taki ~269 $'dan ~197 $'a, Vertiv'inki ~327 $'dan ~307 $'a indi; fiyatlar hedeflerin altında olsa da tahmin revizyonlarının yönü olumsuz."
+      ]
+    },
+    {
       "id": "2026-W51",
       "weekEnd": "2026-12-18",
       "range": "14–18 Aralık 2026",
