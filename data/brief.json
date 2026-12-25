@@ -1,38 +1,40 @@
 {
- "publishedAt": "2026-12-24T06:00:00Z",
- "asOf": "2026-12-22",
- "title": "Çip ihracat yasası sonrası sert düşüş, ertesi gün kısmi toparlanma",
+ "publishedAt": "2026-12-25T05:55:03Z",
+ "asOf": "2026-12-23",
+ "title": "Çip kısıtlaması yasalaşıyor; piyasalar Noel'de kapalı, gözler Ocak verilerinde",
  "sections": [
   {
    "h": "Dün",
    "items": [
-    "22 Aralık'ta Kongre'nin Çin'e çip ihracat kısıtlarını onaylaması yarı iletkenleri vurdu: CRDO −%7,46, VRT −%6,85, AMD −%5,8, SMH −%4,74, SOXX −%4,68, ASML −%4,16; S&P 500 (SPY) yalnızca −%0,38.",
-    "Aynı gün en iyi AGNG +%0,45; IAU −%0,49, COPX −%1,02, XBI −%1,66 ile görece sınırlı kayıp.",
-    "23 Aralık'ta tepki alımı geldi: SOXX ve SMH +%1,8, AMD +%2,5, ASML +%1,1, SLV +%1,2; SPY +%0,79."
+    "Son işlem günü (23 Aralık) tüm pozisyonlar artıda kapattı; en iyi CRDO +%3,94, DELL +%3,46 ve VRT +%2,89.",
+    "AMD +%2,52, SOXX +%1,79, SMH +%1,76; en zayıf IAU +%0,47 ve AGNG +%0,73.",
+    "Aynı gün S&P 500 (SPY) +%0,79 ile kapandı; yarı iletken ağırlıklı pozisyonlar endeksin üzerinde kaldı."
    ]
   },
   {
    "h": "Bugün",
    "items": [
-    "Bugün ABD piyasaları Noel arifesi nedeniyle kısa gün; 16:30 TRT'de haftalık işsizlik başvuruları var. Yarın (25 Aralık) ABD borsaları kapalı.",
-    "Önümüzdeki büyük olaylar: 5 Ocak 18:00 TRT ISM imalat, 8 Ocak 16:30 TRT tarım dışı istihdam (tüm pozisyonlar için faiz beklentisi) ve 13 Ocak TSMC bilançosu (SMH'de ~%9 ağırlık, ASML/AMD için talep sinyali).",
-    "Haber akışında ihracat yasası (ASML, AMD, SMH, SOXX aleyhine) ile SpaceX'in Nvidia çip alımı ve Micron'un 2028 sonuna kadar dolu olduğu haberleri (olumlu) karşı karşıya."
+    "25 Aralık Noel tatili nedeniyle ABD borsaları kapalı; önümüzdeki iki gün takvimde portföyü ilgilendiren olay yok.",
+    "Gündemin ana başlığı: Trump'ın Çin'e yönelik yapay zekâ çipi kısıtlama tasarısını imzalayacağı ve Pekin'in misilleme uyarısı — AMD, ASML, SMH ve SOXX için Çin geliri riski.",
+    "Sıradaki kritik veriler: 5 Ocak 18:00 TRT ISM imalat, 8 Ocak 16:30 TRT tarım dışı istihdam, 13 Ocak 15:30 TRT (saat tahmini) TSMC bilançosu (SMH'nin %9,16'sı)."
    ]
   },
   {
    "h": "Teknik durum",
    "items": [
-    "Alım bölgesinde: SMH $451,68 (bölge $436,92–$448,16, stop $404,75), VRT $186,97 (bölge $182,47–$186,00, stop $161,93), COPX $61,19 (bölge $60,59–$60,95, stop $57,10).",
-    "Ayrıca bölge içinde: XBI $157,14 ($151,99–$157,72, stop $147,19) ve AGNG $40,57 ($37,88–$40,60, stop $37,16).",
-    "Stop'a %3'ten yakın ya da aşırı ısınmış (RSI>70) enstrüman yok; en düşük RSI SOXX'ta (37)."
+    "Alım bölgesinde: ASML $1.344,54 (bölge $1.333,20–$1.341,27, stop $1.252), SMH $448,65 (bölge $436,92–$448,16), DELL $369,71, VRT $185,55, CRDO $94,15.",
+    "Fonlarda XBI $157,14 ve AGNG $40,86 bölge içinde/üst sınırında; SLV $38,30 (bölge $38,00–$38,23).",
+    "IAU $68,17 stop seviyesi $66,64'e %2,2 uzaklıkta — stop'a %3'ten yakın tek enstrüman.",
+    "Aşırı ısınmış enstrüman yok; en yüksek RSI AGNG'de 59."
    ]
   },
   {
    "h": "Beklenti → gerçekleşen",
    "items": [
-    "ABD GSYH (Q3, son tahmin) ve çekirdek PCE (Kasım): sayısal beklenti yok · takip edilenler SOXX +%1,8, SMH +%1,8, SLV +%1,2.",
-    "Çip ihracat kısıtı haberleri: 22 Aralık'ta beklenen yönde (ASML −%4,2, SMH −%4,7, SOXX −%4,7), 23 Aralık haberlerinde fiyat ters yönde (AMD +%2,5, SMH +%1,8, SOXX +%1,8).",
-    "Merck–Moderna mRNA kanser aşısına FDA öncelikli inceleme: beklenti olumlu → belirgin tepki yok (AGNG +%0,5, XBI −%1,7)."
+    "ABD çekirdek PCE ve Q3 GSYH (23 Aralık): sayısal beklenti yok · takip edilenler SOXX +%1,8, SMH +%1,8, SLV +%1,2.",
+    "Çip İhracat Yasası Sonrası AMD Hisseleri Geriledi: beklenti olumsuz → fiyat beklenen yönde (AMD −%5,8, SMH −%4,7, SOXX −%4,7).",
+    "SpaceX'ten 250 Milyar Dolarlık Çip Sipariş Planı: beklenti olumlu → fiyat ters yönde (SMH −%0,7, SOXX −%1,0).",
+    "Kongre'nin Çin Çip Kısıtlamaları Nedeniyle Nvidia ve AMD Hisseleri Düştü: beklenti olumsuz → fiyat ters yönde (AMD +%2,5, SMH +%1,8, SOXX +%1,8)."
    ]
   }
  ]
