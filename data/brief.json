@@ -1,40 +1,37 @@
 {
- "publishedAt": "2026-12-25T05:55:03Z",
- "asOf": "2026-12-23",
- "title": "Çip kısıtlaması yasalaşıyor; piyasalar Noel'de kapalı, gözler Ocak verilerinde",
+ "publishedAt": "2026-12-28T06:00:00Z",
+ "asOf": "2026-12-24",
+ "title": "Noel arası sonrası ilk seans: çip tarafı zayıf, 7 enstrüman alım bölgesinde",
  "sections": [
   {
    "h": "Dün",
    "items": [
-    "Son işlem günü (23 Aralık) tüm pozisyonlar artıda kapattı; en iyi CRDO +%3,94, DELL +%3,46 ve VRT +%2,89.",
-    "AMD +%2,52, SOXX +%1,79, SMH +%1,76; en zayıf IAU +%0,47 ve AGNG +%0,73.",
-    "Aynı gün S&P 500 (SPY) +%0,79 ile kapandı; yarı iletken ağırlıklı pozisyonlar endeksin üzerinde kaldı."
+    "Son işlem günü (24 Aralık, yarım gün) en iyi DELL +%2,48, SLV +%1,16 ve AGNG +%0,71 oldu.",
+    "En zayıflar CRDO −%2,93, ASML −%1,50 ve AMD −%1,34; SOXX −%0,96, SMH −%0,67 geriledi.",
+    "S&P 500 (SPY) aynı gün +%0,79 kapattı; yarı iletken ağırlıklı pozisyonlar endeksin gerisinde kaldı."
    ]
   },
   {
    "h": "Bugün",
    "items": [
-    "25 Aralık Noel tatili nedeniyle ABD borsaları kapalı; önümüzdeki iki gün takvimde portföyü ilgilendiren olay yok.",
-    "Gündemin ana başlığı: Trump'ın Çin'e yönelik yapay zekâ çipi kısıtlama tasarısını imzalayacağı ve Pekin'in misilleme uyarısı — AMD, ASML, SMH ve SOXX için Çin geliri riski.",
-    "Sıradaki kritik veriler: 5 Ocak 18:00 TRT ISM imalat, 8 Ocak 16:30 TRT tarım dışı istihdam, 13 Ocak 15:30 TRT (saat tahmini) TSMC bilançosu (SMH'nin %9,16'sı)."
+    "ABD piyasaları 25 Aralık Noel ve hafta sonunun ardından bugün açılıyor; bugün ve yarın takvimde önemli bir veri ya da bilanço yok.",
+    "Çin'e yapay zekâ çipi kısıtlaması getiren tasarının imzalanması bekleniyor; Pekin misilleme uyarısında bulundu. AMD, ASML, SMH ve SOXX için ana başlık bu.",
+    "Sıradaki önemli olaylar: ISM imalat 5 Ocak 18:00, tarım dışı istihdam 8 Ocak 16:30 ve TSMC bilançosu 13 Ocak ~15:30 (TRT, saat tahmini) — SMH ve SOXX'in en büyük holdinglerinden."
    ]
   },
   {
    "h": "Teknik durum",
    "items": [
-    "Alım bölgesinde: ASML $1.344,54 (bölge $1.333,20–$1.341,27, stop $1.252), SMH $448,65 (bölge $436,92–$448,16), DELL $369,71, VRT $185,55, CRDO $94,15.",
-    "Fonlarda XBI $157,14 ve AGNG $40,86 bölge içinde/üst sınırında; SLV $38,30 (bölge $38,00–$38,23).",
-    "IAU $68,17 stop seviyesi $66,64'e %2,2 uzaklıkta — stop'a %3'ten yakın tek enstrüman.",
-    "Aşırı ısınmış enstrüman yok; en yüksek RSI AGNG'de 59."
+    "Alım bölgesinde: ASML $1.344,54 (bölge $1.333,20–$1.341,27), DELL $369,71 ($359,08–$371,55), VRT $185,55 ($184,51–$186,00), CRDO $94,15 ($93,07–$93,64).",
+    "SMH $448,65 ($436,92–$448,16), XBI $157,14 ($153,20–$157,72), AGNG $40,86 ve SLV $38,30 da bölge sınırında; IAU $68,17 ile bölgenin hemen altında.",
+    "AMD $481,10, SOXX $141,76 ve COPX $61,24 bölgenin üzerinde; hiçbir enstrüman stop seviyesine %3'ten yakın değil, aşırı ısınma yok (en yüksek RSI 59, AGNG)."
    ]
   },
   {
    "h": "Beklenti → gerçekleşen",
    "items": [
-    "ABD çekirdek PCE ve Q3 GSYH (23 Aralık): sayısal beklenti yok · takip edilenler SOXX +%1,8, SMH +%1,8, SLV +%1,2.",
-    "Çip İhracat Yasası Sonrası AMD Hisseleri Geriledi: beklenti olumsuz → fiyat beklenen yönde (AMD −%5,8, SMH −%4,7, SOXX −%4,7).",
-    "SpaceX'ten 250 Milyar Dolarlık Çip Sipariş Planı: beklenti olumlu → fiyat ters yönde (SMH −%0,7, SOXX −%1,0).",
-    "Kongre'nin Çin Çip Kısıtlamaları Nedeniyle Nvidia ve AMD Hisseleri Düştü: beklenti olumsuz → fiyat ters yönde (AMD +%2,5, SMH +%1,8, SOXX +%1,8)."
+    "SpaceX'in 250 milyar dolarlık çip sipariş planı: beklenti olumlu → fiyat ters yönde (SMH −%0,7, SOXX −%1,0).",
+    "AMD'nin yapay zekâ yazılım rekabetinde güç kazanması: beklenti olumlu → fiyat ters yönde (AMD −%1,3)."
    ]
   }
  ]
