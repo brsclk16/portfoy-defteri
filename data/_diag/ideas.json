@@ -1,1 +1,1 @@
-{"at":"2026-12-29T12:30:01Z","sec":192,"errors":{"BOL":"HTTPError: HTTP Error 404: Not Found","GLEN":"HTTPError: HTTP Error 404: Not Found","KGH":"KeyError: 'timestamp'"},"fiyat":{"sembol":306,"gün":4272,"ilk":"2010-01-04","son":"2026-12-28"},"canliEklenen":0}
+{"at":"2026-12-30T11:52:47Z","sec":198,"errors":{"BOL":"HTTPError: HTTP Error 404: Not Found","GLEN":"HTTPError: HTTP Error 404: Not Found","KGH":"KeyError: 'timestamp'"},"fiyat":{"sembol":306,"gün":4273,"ilk":"2010-01-04","son":"2026-12-29"},"canliEklenen":0}
