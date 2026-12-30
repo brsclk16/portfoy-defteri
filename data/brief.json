@@ -1,38 +1,6 @@
-{
- "publishedAt": "2026-12-29T06:00:00Z",
- "asOf": "2026-12-28",
- "title": "Çip ihracat yasasına rağmen yarı iletkenler artıda; FOMC tutanakları yarın",
- "sections": [
-  {
-   "h": "Dün",
-   "items": [
-    "28 Aralık'ın en iyisi ASML +%4,28; ardından VRT +%1,09, SMH +%0,72 ve AMD +%0,63 geldi.",
-    "En zayıflar DELL −%3,27, SLV −%1,51, XBI −%1,17 ve IAU −%1,01 oldu.",
-    "S&P 500 (SPY) −%0,22 ile günü hafif ekside kapattı; çip tarafı endeksten iyi ayrıştı."
-   ]
-  },
-  {
-   "h": "Bugün",
-   "items": [
-    "Bugün portföyü doğrudan ilgilendiren takvimli bir olay yok; gündem Çin'e yönelik yapay zekâ çipi ihracat kısıtlarının yasalaşması ve 1 Ocak'taki yürürlük.",
-    "Yarın (30 Aralık) 22:00 TRT'de FOMC tutanakları: 2027 faiz patikası ipuçları SMH/SOXX ile IAU/SLV için önemli.",
-    "AMD, Çin'deki veri merkezi yapay zekâ çipi satışlarının önemsiz olduğunu belirtti; Intel'in zayıf tahmini SOXX'te dalgalanma yaratabilir."
-   ]
-  },
-  {
-   "h": "Teknik durum",
-   "items": [
-    "Alım bölgesinde: CRDO $93,34 ($93,08–$93,64, stop $82,21), VRT $187,58 ($184,55–$186,00, stop $162,27), SMH $451,88 ($436,92–$448,16, stop $405,23).",
-    "Ayrıca bölgede ya da hemen üzerinde: DELL $357,63 ($317,50–$354,47), XBI $155,30 ($153,20–$154,60), AGNG $40,81 ($37,88–$40,60).",
-    "Stop'a %3'ten yakın ya da aşırı ısınmış (RSI 70+) enstrüman yok; en düşük RSI SOXX'te (37)."
-   ]
-  },
-  {
-   "h": "Beklenti → gerçekleşen",
-   "items": [
-    "Çin'e yönelik çip ihracat sınırlamalarının yasalaşması: beklenti olumsuz → fiyat ters yönde (AMD +%0,6, SMH +%0,7, SOXX +%0,6).",
-    "Trump'tan çip ihracatı açıklaması: beklenti olumsuz → fiyat ters yönde (ASML +%4,3, SMH +%0,7, SOXX +%0,6)."
-   ]
-  }
- ]
-}
+{"publishedAt":"2026-12-30T06:00:00Z","asOf":"2026-12-28","title":"ASML %4,3 ile öne çıktı; bu gece FOMC tutanakları, 1 Ocak'ta çip kısıtları","sections":[
+{"h":"Dün","items":["En iyi: ASML +%4,28, VRT +%1,09, SMH +%0,72, AMD +%0,63, SOXX +%0,60.","En kötü: DELL −%3,27, SLV −%1,51, XBI −%1,17, IAU −%1,01, COPX −%0,90.","S&P 500 (SPY) aynı gün −%0,22; yarı iletken tarafı endeksin üzerinde, emtia ve biyoteknoloji altında kaldı.","Veriler 28 Aralık kapanışına ait."]},
+{"h":"Bugün","items":["FOMC tutanakları bu akşam 22:00 (TRT): faiz patikasına dair ipuçları SMH, SOXX ile altın/gümüş (IAU, SLV) için belirleyici olabilir.","ABD'nin Çin'e yönelik genişletilmiş çip ihracat kısıtları 1 Ocak'ta yürürlüğe giriyor; NVDA ağırlıklı SMH/SOXX ve AMD açısından takipte.","Micron, bellek fiyat görünümünün zayıflamasıyla %5 geriledi (SOXX'te ~%8 ağırlık); TSMC'nin 2027 başında %10 fiyat artışı yapabileceği haberi AMD marjları için izleniyor.","Takvimde sıradaki: 5 Ocak ISM imalat (18:00 TRT), 8 Ocak tarım dışı istihdam, 13 Ocak TSMC, 20 Ocak Intel bilançosu."]},
+{"h":"Teknik durum","items":["Alım bölgesinde: SMH $443,26 (bölge $433,90–445,04, stop $405,49, TP1 $472,49); COPX $59,83 ($59,55–59,91, stop $57,16, TP1 $64,76).","Alım bölgesinde: XBI $154,65 ($153,20–154,76, stop $147,29); AMD $476,87 ($442,43–472,69, stop $390,71); AGNG $40,68 ($37,88–40,60, stop $37,17).","Aşırı ısınan ya da stop'a %3'ten yakın enstrüman yok; en düşük RSI SOXX (36) ve IAU (37)."]},
+{"h":"Beklenti → gerçekleşen","items":["ABD'nin Genişletilmiş Çip Kısıtlamaları Yürürlüğe Giriyor: beklenti olumsuz → fiyat beklenen yönde (SMH −%1,7, SOXX −%1,9).","Çip ihracat sınırlamalarının yasalaşması: beklenti olumsuz → fiyat ters yönde (AMD +%0,6, SMH +%0,7, SOXX +%0,6).","Trump'tan Çip İhracatı Açıklaması: beklenti olumsuz → fiyat ters yönde (ASML +%4,3, SMH +%0,7, SOXX +%0,6)."]}
+]}
