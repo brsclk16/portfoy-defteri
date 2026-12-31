@@ -1,6 +1,41 @@
-{"publishedAt":"2026-12-30T06:00:00Z","asOf":"2026-12-28","title":"ASML %4,3 ile öne çıktı; bu gece FOMC tutanakları, 1 Ocak'ta çip kısıtları","sections":[
-{"h":"Dün","items":["En iyi: ASML +%4,28, VRT +%1,09, SMH +%0,72, AMD +%0,63, SOXX +%0,60.","En kötü: DELL −%3,27, SLV −%1,51, XBI −%1,17, IAU −%1,01, COPX −%0,90.","S&P 500 (SPY) aynı gün −%0,22; yarı iletken tarafı endeksin üzerinde, emtia ve biyoteknoloji altında kaldı.","Veriler 28 Aralık kapanışına ait."]},
-{"h":"Bugün","items":["FOMC tutanakları bu akşam 22:00 (TRT): faiz patikasına dair ipuçları SMH, SOXX ile altın/gümüş (IAU, SLV) için belirleyici olabilir.","ABD'nin Çin'e yönelik genişletilmiş çip ihracat kısıtları 1 Ocak'ta yürürlüğe giriyor; NVDA ağırlıklı SMH/SOXX ve AMD açısından takipte.","Micron, bellek fiyat görünümünün zayıflamasıyla %5 geriledi (SOXX'te ~%8 ağırlık); TSMC'nin 2027 başında %10 fiyat artışı yapabileceği haberi AMD marjları için izleniyor.","Takvimde sıradaki: 5 Ocak ISM imalat (18:00 TRT), 8 Ocak tarım dışı istihdam, 13 Ocak TSMC, 20 Ocak Intel bilançosu."]},
-{"h":"Teknik durum","items":["Alım bölgesinde: SMH $443,26 (bölge $433,90–445,04, stop $405,49, TP1 $472,49); COPX $59,83 ($59,55–59,91, stop $57,16, TP1 $64,76).","Alım bölgesinde: XBI $154,65 ($153,20–154,76, stop $147,29); AMD $476,87 ($442,43–472,69, stop $390,71); AGNG $40,68 ($37,88–40,60, stop $37,17).","Aşırı ısınan ya da stop'a %3'ten yakın enstrüman yok; en düşük RSI SOXX (36) ve IAU (37)."]},
-{"h":"Beklenti → gerçekleşen","items":["ABD'nin Genişletilmiş Çip Kısıtlamaları Yürürlüğe Giriyor: beklenti olumsuz → fiyat beklenen yönde (SMH −%1,7, SOXX −%1,9).","Çip ihracat sınırlamalarının yasalaşması: beklenti olumsuz → fiyat ters yönde (AMD +%0,6, SMH +%0,7, SOXX +%0,6).","Trump'tan Çip İhracatı Açıklaması: beklenti olumsuz → fiyat ters yönde (ASML +%4,3, SMH +%0,7, SOXX +%0,6)."]}
-]}
+{
+ "publishedAt": "2026-12-31T06:05:00Z",
+ "asOf": "2026-12-29",
+ "title": "Çipler geri çekildi, DELL ve XBI alım bölgesinde; ISM 5 Ocak'ta",
+ "sections": [
+  {
+   "h": "Dün",
+   "items": [
+    "Portföyün tamamı ekside kapattı; en az düşen DELL (−%0,13), ardından XBI (−%0,37) ve AGNG (−%0,55).",
+    "En sert düşüş CRDO'da (−%4,08); VRT −%2,2, ASML −%1,91, SOXX −%1,85, SMH −%1,74.",
+    "S&P 500 (SPY) aynı gün −%0,33 ile portföydeki çip ve emtia pozisyonlarından daha az geriledi; IAU −%1,45, SLV −%1,7, COPX −%1,47."
+   ]
+  },
+  {
+   "h": "Bugün",
+   "items": [
+    "Bugün yılın son işlem günü; 1 Ocak'ta ABD piyasaları kapalı. Takvimde bugün/yarın için önemli bir olay yok.",
+    "Sıradaki büyük veri 5 Ocak 18:00 TRT'de ABD ISM imalat (önceki 55,4); 8 Ocak'ta tarım dışı istihdam — faiz beklentileri üzerinden tüm risk pozisyonlarını, özellikle SMH/SOXX'i ilgilendiriyor.",
+    "Haber akışı çip tarafında yoğun: SK Hynix'in ASML'den ~7 milyar $'lık ekipman siparişi ve Oracle'ın OpenAI çipleri için Broadcom'dan finansman araması ASML, SMH ve SOXX'i ilgilendiriyor."
+   ]
+  },
+  {
+   "h": "Teknik durum",
+   "items": [
+    "DELL alım bölgesinde: $359,36 (bölge $344,16–$360,19), stop $319,51, TP1 $387,96.",
+    "XBI alım bölgesinde: $152,63 (bölge $151,65–$153,2), stop $147,27 (~%3,5 uzakta), TP1 $158,42.",
+    "AGNG bölgenin üst sınırında: $40,13 (bölge $37,88–$40,13), stop $37,15, TP1 $41,28.",
+    "Aşırı ısınan ya da stop'a %3'ten yakın enstrüman yok; RSI'ı en düşük olanlar IAU (35), SOXX (35), SLV (36)."
+   ]
+  },
+  {
+   "h": "Beklenti → gerçekleşen",
+   "items": [
+    "FOMC tutanakları (Aralık toplantısı): sayısal beklenti yok · takip edilenler SLV −%1,8, SMH −%1,6, SOXX −%1,5",
+    "Dell'in yapay zeka sipariş defteri haberi: beklenti olumlu → fiyat beklenen yönde (DELL +%0,6)",
+    "SK Hynix'in ASML siparişi: beklenti olumlu → belirgin tepki yok (ASML −%0,6, SMH −%1,6, SOXX −%1,5)",
+    "Oracle'ın Broadcom kredisi: beklenti olumlu → fiyat ters yönde (SMH −%1,6, SOXX −%1,5)"
+   ]
+  }
+ ]
+}
