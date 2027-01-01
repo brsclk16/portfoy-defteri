@@ -1,6 +1,89 @@
 {
   "reports": [
     {
+      "id": "2026-W53",
+      "weekEnd": "2026-12-31",
+      "range": "28–31 Aralık 2026",
+      "publishedAt": "2027-01-01T22:40:01Z",
+      "title": "Çip kısıtlaması yasalaştı, yıl ekside kapandı; bakır +%2,7",
+      "movers": [
+        {
+          "t": "COPX",
+          "pct": 2.66
+        },
+        {
+          "t": "ASML",
+          "pct": 0.73
+        },
+        {
+          "t": "SLV",
+          "pct": -0.7
+        },
+        {
+          "t": "IAU",
+          "pct": -1.61
+        },
+        {
+          "t": "AGNG",
+          "pct": -2.01
+        },
+        {
+          "t": "AMD",
+          "pct": -3.06
+        },
+        {
+          "t": "XBI",
+          "pct": -3.26
+        },
+        {
+          "t": "DELL",
+          "pct": -3.28
+        },
+        {
+          "t": "SMH",
+          "pct": -3.93
+        },
+        {
+          "t": "SOXX",
+          "pct": -4.3
+        },
+        {
+          "t": "VRT",
+          "pct": -5.08
+        },
+        {
+          "t": "CRDO",
+          "pct": -6.87
+        }
+      ],
+      "summary": [
+        "Yılbaşı nedeniyle dört seansa inen yılın son haftasında portföyde 12 enstrümandan yalnızca ikisi yükseldi: COPX (+%2,7) ve ASML (+%0,7). Eşit ağırlıklı ortalama yaklaşık -%2,6 oldu; S&P 500 (SPY) da dört seansın dördünde gerileyerek -%2,3 ile haftayı 723,41'de kapattı, yani portföy endeksin yaklaşık 0,3 puan gerisinde kaldı. Haftanın en iyisi bakır madencileri fonu COPX, en zayıfı -%6,9 ile Credo oldu. Geçen hafta satışın Çin'e açık çip şirketleriyle sınırlı kaldığını görmüştük; bu hafta ise düşüş genel piyasaya yayıldı ve yıl sonu kâr realizasyonu ile düşük hacim tabloyu ağırlaştırdı. SPY 2026'yı yaklaşık +%6,1 ile tamamladı.",
+        "Yarı iletken ve AI altyapısında belirleyici gelişme, Çin'e gelişmiş yapay zeka çipi ve üretim ekipmanı satışını kısıtlayan paketin başkanın imzası olmadan yasalaşması ve 1 Ocak'ta yürürlüğe girmesi oldu. SOXX -%4,3, SMH -%3,9, AMD -%3,1; altyapı tarafında Vertiv -%5,1 ve Credo -%6,9 ile daha sert etkilendi. Bellek fiyatlarında soğuma sinyalleri (TrendForce'un NAND fiyat öngörüsü sonrası Micron'un sekiz günlük düşüş serisi) sektöre ek baskı yaptı. ASML ise pazartesi SK Hynix'in yaklaşık 6,9 milyar dolarlık DUV siparişi haberiyle +%4,3 yükseldi ve bu sayede haftayı artıda bitiren tek çip enstrümanı oldu. Dell, geçen haftaki yükselişin ardından pazartesi -%3,3 geri çekildi ve haftayı -%3,3 ile kapattı. Biyotekte XBI -%3,3, yaşlanan nüfus temalı AGNG -%2,0 geriledi; Moderna'nın 1,3 milyar dolarlık patent davasında temyizi kazanması ve obezite ilaçlarındaki fiyat rekabeti gündemdeydi ama genel satışı dengelemedi. Değerli metaller ilk üç gün düştü, son gün toparlandı: ons altın -%1,6 (3.588,9 $), IAU -%1,6, SLV -%0,7 (perşembe +%4,4). Bakırda ise ABD'nin işlenmiş bakır ithalatına gümrük vergisi getirmesi ve oranın 2028'de %30'a çıkacağının açıklanması New York bakır fiyatını %18'in üzerinde sıçrattı; COPX üç günlük düşüşün ardından perşembe +%7,3 yükselerek haftayı artıya çevirdi.",
+        "Dolar/TL 51,61'den 51,83'e çıkarak %0,4 arttı. TL bazında SPY yaklaşık -%1,9, eşit ağırlıklı portföy ise yaklaşık -%2,2 getirdi; COPX +%3,1 ve ASML +%1,2 ile TL bazında artıda kalırken Credo -%6,5 ve Vertiv -%4,7 kaybettirdi. Çeşitlendirme bu hafta kısmen çalıştı: çip ve AI tarafındaki yedi enstrüman ortalama -%3,7 gerilerken biyotek, sağlık, altın, gümüş ve bakırdan oluşan beşli ortalama -%1,0 ile kaybı sınırladı. Ancak bu dengelemenin neredeyse tamamı son güne, bakır tarifesi ve metallerdeki toparlanmaya bağlı; haftanın ilk üç gününde savunma tarafı da çip tarafıyla birlikte düştü."
+      ],
+      "highlights": [
+        "Çip ihracat yasası: Trump paketi imzalamayacağını ama ilerlemesine izin vereceğini söyledi; yasa imzasız yürürlüğe girdi ve 1 Ocak itibarıyla geçerli. Nvidia CEO'su Huang, yeni kısıtlamaların yapay zeka yarışında dengeleri değiştirebileceği uyarısında bulundu. AMD ise Çin'deki veri merkezi AI çipi satışlarının önemsiz düzeyde olduğunu belirtti.",
+        "ASML: SK Hynix, 2028'e kadar teslim edilecek yaklaşık 6,9 milyar dolarlık DUV litografi siparişi verdi; böylece şirketin 2026'da ASML'ye verdiği siparişler yaklaşık 15 milyar dolara ulaştı. Hisse pazartesi +%4,3 ile 1.402,11 $'a çıktı, haftayı 1.354,29 $'da +%0,7 ile bitirdi.",
+        "Broadcom–Oracle: Broadcom'un, Oracle'ın OpenAI için özel çip alımlarını finanse etmek üzere %5,25 sabit faizle 15,7 milyar dolara kadar kredi sağladığı bildirildi. Broadcom ve Marvell'in bazı AI çiplerinde teslim sürelerinin iki yıla çıkması, optik DSP pazarında Credo için pay fırsatı olarak yorumlandı; buna rağmen Credo -%6,9 ile 87,68 $'a geriledi ve iki haftalık kaybı -%14,4'e ulaştı.",
+        "Bakır: ABD'nin işlenmiş bakır ithalatına getirdiği tarife ve 2028'de %30'a çıkacak oran New York bakırını %18'in üzerinde yükseltti; Freeport-McMoRan ve Southern Copper sert yükseldi, COPX perşembe +%7,3 ile 62,87 $'a çıktı.",
+        "Obezite ilaçları: Eli Lilly, Novo Nordisk'in yeni ilacı Glemway ile rekabet için Zepbound'un ilk iki aylık fiyatını 100 dolar düşürdü ve yeni bir tasarruf programı başlattı; Novo ise Wegovy talebiyle 2026 beklentisini yükseltti. AGNG'nin büyük ilaç ağırlığı açısından fiyat rekabeti marjlar için izlenecek bir başlık.",
+        "Biyotek: Moderna, Arbutus/Genevant patent davasında temyizi kazanarak 1,3 milyar dolara varabilecek ödemeden kurtuldu; Eisai ve Biogen Alzheimer ilacı Leqembi'yi Çin'de satışa sundu. XBI yine de dört seansın dördünde gerileyerek -%3,3 ile 152,01 $'da kapattı."
+      ],
+      "nextWeek": [
+        "5 Ocak Salı: ABD ISM imalat endeksi (önceki 55,4) ve JOLTS iş ilanları (önceki 7,74 milyon). Sanayi döngüsü COPX, SMH ve SOXX için; bakırdaki tarife sıçramasının talep tarafından desteklenip desteklenmediğini gösterecek.",
+        "5 Ocak Salı: CES öncesi AMD basın toplantısı (Jack Huynh, 21:00 TSİ) ve Intel keynote'u; fuar 6–9 Ocak'ta Las Vegas'ta. AMD için yeni ürün yol haritası, SOXX'in en büyük holdinglerinden Intel ve PC tarafında Dell için önemli.",
+        "6 Ocak Çarşamba: ADP özel sektör istihdamı (önceki 76 bin) ve ISM hizmet endeksi (önceki 55,8).",
+        "8 Ocak Cuma: Aralık tarım dışı istihdam (beklenti +75 bin, işsizlik %4,1). Fed'in faiz yolu beklentileri üzerinden altın/gümüş (IAU, SLV) ve değerlemesi yüksek çip hisseleri için haftanın ana verisi.",
+        "Yılın ilk işlem haftası: Çip ihracat kurallarının yürürlüğe girmesinin ardından Pekin'in olası misillemesi (nadir toprak ihracatı dahil) ASML, AMD, SMH ve SOXX'i doğrudan ilgilendiriyor. Bir sonraki büyük test 13 Ocak'taki TSMC bilançosu."
+      ],
+      "watch": [
+        "Çin misillemesi: Pekin'in nadir toprak ihracatını kısıtlama seçeneği ve ABD–Çin arasındaki altı aylık ticaret ateşkesinin bozulma riski; çip ekipmanı (ASML) ve Çin'e açık tasarımcılar (AMD) en hassas pozisyonlar.",
+        "Bellek döngüsü: NAND fiyatlarında düşüş öngörüsü ve Samsung'un 2027'de HBM payını artırmasının beklenmesi, AI talebine rağmen bellek tarafında fiyat baskısı ihtimalini gündeme getiriyor; SMH/SOXX'teki bellek ağırlığı nedeniyle izlenmeli.",
+        "Bakırda tek günlük sıçrama: COPX'in haftalık artısı tamamen perşembe günkü tarife haberinden geldi; tarife kaynaklı fiyat farklarının (New York–Londra) geri kapanması ya da ithalat öncesi stok birikiminin çözülmesi oynaklığı artırabilir.",
+        "AI altyapısında zayıflık: Vertiv ve Credo iki haftadır sırasıyla -%8,2 ve -%14,4 geriledi; AI finansmanının kredi ve tedarikçi finansmanına kayması (Broadcom–Oracle örneği) sektördeki risk algısını etkileyen bir başlık."
+      ]
+    },
+    {
       "id": "2026-W52",
       "weekEnd": "2026-12-24",
       "range": "21–24 Aralık 2026",
