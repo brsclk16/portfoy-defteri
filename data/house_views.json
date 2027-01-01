@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22",
+ "updatedAt": "2027-01-01",
  "note": "Büyük varlık yöneticilerinin yayımlanmış görünümlerinden derlendi. Duruş: 1 olumlu/ağırlık artır, 0 nötr, -1 olumsuz/ağırlık azalt. Her görüş kendi yayın tarihindedir; her görüşün geçerlilik tarihi (validUntil) yayının ufkuna göre konur; geçenler 'eski' sayılır ve uzlaşıya katılmaz. Kaynak bağlantıları birincil yayın ya da yayını aktaran haber/uygulayıcı sayfasıdır (tür alanında belirtilir). Bu kurumların kısa vadeli görünümleri sık yanılır; sitede her görüş, yayın tarihinden bu yana temanın gerçekte ne yaptığıyla karnelenir.",
  "themes": {
   "us_eq": {
@@ -256,51 +256,54 @@
    "id": "goldman",
    "n": "Goldman Sachs AM",
    "brand": "Goldman Sachs",
-   "pub": "2026 Investment Outlook: Seeking Catalysts Amid Complexity",
-   "date": "2025-11-18",
-   "type": "birincil",
-   "url": "https://am.gs.com/en-se/advisors/news/press-release/2025/goldman-sachs-asset-management-releases-2026-investment-outlook",
+   "pub": "Investment Outlook 2027: Up and Over",
+   "date": "2027-01-01",
+   "type": "otomatik: kaynak metninden özet",
+   "url": "https://am.gs.com/en-us/advisors/insights/article/investment-outlook",
    "views": {
-    "us_eq": [
+    "ai_infra": [
      1,
-     "Büyük AI şirketlerinin kazanç gücü sürüyor"
-    ],
-    "europe_eq": [
-     1,
-     "Yatırım harcaması, maliye esnekliği ve yeniden sanayileşme"
-    ],
-    "industrials_def": [
-     1,
-     "Avrupa'da savunma, enerji ve finans"
-    ],
-    "japan_eq": [
-     1,
-     "Kurumsal reformlar ve istikrarlı para politikası"
+     "Güç, şebeke ekipmanı, optik ağ ve vasıflı iş gücü eksikliklerine sahip olunması."
     ],
     "em_eq": [
      1,
-     "ABD'ye göre %40 iskonto; daralması bekleniyor"
+     "Yapısal büyüme için ülke bazında gelişmekte olan piyasa hisseleri seçilmektedir."
     ],
     "infrastructure": [
      1,
-     "AI, enerji üretimi ve iletimi, yaşlanan varlıkların yenilenmesi"
+     "Su, atık, savunma ve güç şebekeleri gibi esansiyel altyapılar desteklenmektedir."
+    ],
+    "em_debt": [
+     1,
+     "Yapısal büyüme için ülke bazında gelişmekte olan piyasa borçlanma araçları seçilmektedir."
+    ],
+    "ig_credit": [
+     1,
+     "Potansiyel kalıcı gelir için kamu ve özel kredi piyasaları tercih edilmektedir."
     ],
     "high_yield": [
      1,
-     "Gelir fırsatı (seçici)"
+     "Sıkı teminatlarla güvence altına alınmış varlığa dayalı finansman dahil kamu ve özel krediler desteklenmektedir."
+    ],
+    "healthcare": [
+     1,
+     "Değerin piyasa yönüyle değil klinik dönüm noktalarıyla belirlendiği sermaye verimli ilaç programları desteklenmektedir."
     ]
    },
    "strengths": [
-    "Hiper ölçekli şirketlerin AI yatırımı 2026'da sürüyor",
-    "Kurumsal AI kullanımı yaygınlaşıyor"
+    "ABD büyümede liderlik ediyor ve kazançlar artmaya devam ediyor.",
+    "Kredi alanında bağlayıcı sözleşmelere ve sert varlıklara karşı borç verme yapıları kuruluyor.",
+    "Güçlü downside savunması, potansiyel yukarı yönlü fırsatlara hızlı hareket etme imkanı tanıyor."
    ],
    "risks": [
-    "AI yatırımlarında sert geri dönüş",
-    "Kredi döngüsünün dönmesi",
-    "ABD, Fransa ve Japonya'da maliye riskleri"
+    "Enflasyon önceki döngüye göre daha yüksek seyrediyor.",
+    "Orantılı ve büyüme şokları riski bulunuyor.",
+    "Gelişmekte olan piyasa yatırımları; yetersiz düzenlemeler, dalgalı piyasalar ve olumsuz kur oranları gibi risklere tabidir."
    ],
-   "validUntil": "2026-12-31",
-   "horizon": "2026 yıllık görünümü"
+   "validUntil": "2028-01-01",
+   "horizon": "2026 yıllık görünümü",
+   "context": "Goldman Sachs Asset Management, risk alma çıtasının yükseldiği, büyümenin ayrıştığı ve faizlerin yüksek kaldığı 2027 yatırım ortamını ele almaktadır.",
+   "auto": true
   },
   {
    "id": "statestreet",
@@ -362,29 +365,25 @@
    "n": "Amundi",
    "brand": "Amundi (ETF'leri çoğunlukla Avrupa borsalarında, UCITS)",
    "pub": "Amundi Research Center",
-   "date": "2026-12-21",
+   "date": "2026-12-29",
    "type": "otomatik: kaynak metninden özet",
    "url": "https://research-center.amundi.com/",
    "views": {
     "gold": [
      1,
-     "Volak yılların ardından orta vadede altın fiyatlarında yükseliş için alan görülmektedir ve çeşitlendirilmiş portföylerde altının rolü devam etmektedir."
+     "Dalgalı bir yılın ardından orta vadede altın fiyatlarında yükseliş potansiyeli ve çeşitlendirilmiş portföylerde süregelen bir rol öngörülmektedir."
     ]
    },
    "strengths": [
-    "Çeşitlendirilmiş portföylerde altının rolünün sürdürülmesi",
-    "Orta vadede altın fiyatlarında yükseliş beklentisi",
-    "Seçici tahvil ve hisse senedi fırsatlarının vurgulanması"
+    "Altın fiyatlarında orta vadeli yükseliş alanı ve portföy çeşitlendirmesindeki devam eden rolü"
    ],
    "risks": [
-    "Düzensiz ekonomik dayanıklılık",
-    "Katı enflasyon",
-    "Merkez bankası sıkılaştırması",
-    "Piyasa oynaklığı"
+    "Geçmiş yılda yaşanan piyasa oynaklığı",
+    "Ekonomileri ve piyasaları yeniden şekillendiren küresel güçlerin yarattığı maliyetler ve ödünleşimler"
    ],
-   "validUntil": "2027-12-21",
+   "validUntil": "2027-12-29",
    "horizon": "2026 yıllık görünümü",
-   "context": "Metin, düzensiz ekonomik dayanıklılık, katı enflasyon, merkez bankası sıkılaştırması ve yapay zeka sıfırlamasını değerlendirirken, altın için orta vadede yükseliş alanı öngörmektedir.",
+   "context": "Metin, Amundi Araştırma Merkezi'nin çeşitli yayın özetlerini içermekte olup açık bir duruş olarak yalnızca orta vadede altının yükseliş potansiyeline ve çeşitlendirme rolüne yer vermektedir.",
    "auto": true
   },
   {
@@ -1105,34 +1104,88 @@
    "id": "amundi",
    "n": "Amundi",
    "archivedAt": "2026-12-22"
+  },
+  {
+   "date": "2025-11-18",
+   "pub": "2026 Investment Outlook: Seeking Catalysts Amid Complexity",
+   "views": {
+    "us_eq": [
+     1,
+     "Büyük AI şirketlerinin kazanç gücü sürüyor"
+    ],
+    "europe_eq": [
+     1,
+     "Yatırım harcaması, maliye esnekliği ve yeniden sanayileşme"
+    ],
+    "industrials_def": [
+     1,
+     "Avrupa'da savunma, enerji ve finans"
+    ],
+    "japan_eq": [
+     1,
+     "Kurumsal reformlar ve istikrarlı para politikası"
+    ],
+    "em_eq": [
+     1,
+     "ABD'ye göre %40 iskonto; daralması bekleniyor"
+    ],
+    "infrastructure": [
+     1,
+     "AI, enerji üretimi ve iletimi, yaşlanan varlıkların yenilenmesi"
+    ],
+    "high_yield": [
+     1,
+     "Gelir fırsatı (seçici)"
+    ]
+   },
+   "url": "https://am.gs.com/en-se/advisors/news/press-release/2025/goldman-sachs-asset-management-releases-2026-investment-outlook",
+   "type": "birincil",
+   "id": "goldman",
+   "n": "Goldman Sachs AM",
+   "archivedAt": "2027-01-01"
+  },
+  {
+   "date": "2026-12-21",
+   "pub": "Amundi Research Center",
+   "views": {
+    "gold": [
+     1,
+     "Volak yılların ardından orta vadede altın fiyatlarında yükseliş için alan görülmektedir ve çeşitlendirilmiş portföylerde altının rolü devam etmektedir."
+    ]
+   },
+   "url": "https://research-center.amundi.com/",
+   "type": "otomatik: kaynak metninden özet",
+   "id": "amundi",
+   "n": "Amundi",
+   "archivedAt": "2027-01-01"
   }
  ],
  "autoRun": {
-  "at": "2026-12-29T11:32:11Z",
+  "at": "2027-01-01T11:39:20Z",
   "log": {
+   "jpmorgan": "değişmedi: https://am.jpmorgan.com/us/en/asset-management/adv/insights/portfolio-insights/ltcma/: tarih okunamadı | https://am.jpmorgan.com/jp/en/asset-management/institutional/insights/portfolio-insights/ltcma/executive-summary/: yeni değil (2026-09-30 ≤ 2026-10-01) | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
+   "goldman": "güncellendi → 2027-01-01 (7 görüş)",
+   "statestreet": "değişmedi: https://www.ssga.com/us/en/intermediary/insights/global-market-outlook: yeni değil (2026-11-30 ≤ 2026-11-30) | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
    "pimco": "değişmedi: https://www.pimco.com/us/en/insights/cyclical-outlook: HTTPError HTTP Error 403: Forbidden | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
-   "amundi": "değişmedi: https://research-center.amundi.com/: yeni değil (2026-12-01 ≤ 2026-12-21) | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
+   "amundi": "güncellendi → 2026-12-29 (1 görüş)",
    "capitalgroup": "değişmedi: https://www.capitalgroup.com/individual/insights/categories/outlook.html: yeni değil (2026-12-16 ≤ 2026-12-16) | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
    "fidelity": "değişmedi: https://institutional.fidelity.com/advisors/insights/topics/market-commentary: tarih okunamadı | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
-   "bny": "değişmedi: https://www.bny.com/assets/investments/imemea/pdfs/emea_fp_checkpoints_dec26.pdf: HTTPError HTTP Error 403: Forbidden | https://www.bny.com/assets/investments/imemea/pdfs/emea_fp_checkpoints_nov26.pdf: HTTPError HTTP Error 403: Forbidden | https://www.bny.com/assets/investments/imemea/pdfs/emea_fp_checkpoints_oct26.pdf: HTTPError HTTP Error 403: Forbidden | https://www.bny.com/assets/investments/imemea/pdfs/emea_fp_checkpoints_sep26.pdf: HTTPError HTTP Error 403: Forbidden | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
-   "blackrock": "değişmedi: https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications/weekly-commentary: yeni değil (2026-12-14 ≤ 2026-12-14) | https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/weekly-commentary: yeni değil (2026-12-14 ≤ 2026-12-14) | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
-   "vanguard": "değişmedi: https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/vemo-return-forecasts.html: RuntimeError gemini-3.8-flash: TimeoutError The read operation timed out | gemini-flash-latest: HTTPError HTTP Error 503: Service Una | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
-   "jpmorgan": "süre doldu, bir sonraki çalışmaya kaldı",
-   "goldman": "süre doldu, bir sonraki çalışmaya kaldı",
-   "statestreet": "süre doldu, bir sonraki çalışmaya kaldı"
+   "bny": "değişmedi: https://www.bny.com/assets/investments/imemea/pdfs/emea_fp_checkpoints_jan27.pdf: HTTPError HTTP Error 403: Forbidden | https://www.bny.com/assets/investments/imemea/pdfs/emea_fp_checkpoints_dec26.pdf: HTTPError HTTP Error 403: Forbidden | https://www.bny.com/assets/investments/imemea/pdfs/emea_fp_checkpoints_nov26.pdf: HTTPError HTTP Error 403: Forbidden | https://www.bny.com/assets/investments/imemea/pdfs/emea_fp_checkpoints_oct26.pdf: HTTPError HTTP Error 403: Forbidden | arama: RuntimeError grounding başarısız: HTTP Error 429: Too Many Requests",
+   "blackrock": "değişmedi: https://www.blackrock.com/corporate/insights/blackrock-investment-institute/publications/weekly-commentary: RuntimeError gemini-3.8-flash: TimeoutError The read operation timed out | gemini-flash-latest: TimeoutError The read operation timed",
+   "vanguard": "süre doldu, bir sonraki çalışmaya kaldı"
   },
   "checked": {
-   "blackrock": "2026-12-29T11:29:58Z",
+   "blackrock": "2027-01-01T11:39:20Z",
    "vanguard": "2026-12-29T11:32:11Z",
-   "jpmorgan": "2026-12-25T10:58:06Z",
-   "goldman": "2026-12-25T10:59:18Z",
-   "statestreet": "2026-12-25T11:01:00Z",
-   "pimco": "2026-12-29T11:21:02Z",
-   "amundi": "2026-12-29T11:23:02Z",
-   "capitalgroup": "2026-12-29T11:25:02Z",
-   "fidelity": "2026-12-29T11:27:02Z",
-   "bny": "2026-12-29T11:27:39Z"
+   "jpmorgan": "2027-01-01T11:30:32Z",
+   "goldman": "2027-01-01T11:32:41Z",
+   "statestreet": "2027-01-01T11:33:56Z",
+   "pimco": "2027-01-01T11:34:32Z",
+   "amundi": "2027-01-01T11:34:48Z",
+   "capitalgroup": "2027-01-01T11:35:45Z",
+   "fidelity": "2027-01-01T11:36:33Z",
+   "bny": "2027-01-01T11:37:11Z"
   },
-  "sec": 700
+  "sec": 725
  }
 }
